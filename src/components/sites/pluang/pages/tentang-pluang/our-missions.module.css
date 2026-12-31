@@ -1,0 +1,14 @@
+.gridContainer { display: grid; grid-template-columns: repeat(2,1fr); grid-gap: 60px; gap: 60px; }
+.gridItemLeft, .gridItemRight, .missionHeading { width: 100%; }
+.missionHeading img { margin-top: 40px; width: 320px; height: 320px; }
+.headingText { display: block; font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-52); font-family: var(--font-family-display); }
+.missionContainer { border: 1px solid #e6e9e8; padding: 16px 20px; border-radius: 12px; width: 100%; margin-bottom: 16px; display: flex; flex-direction: column; }
+.missionTitle { display: block; font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-26); }
+.missionDescription { display: block; margin-top: 8px; font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-28); }
+@media (max-width:900px) {
+  .gridContainer { grid-template-columns: 1fr; gap: 64px; }
+  .missionHeading { text-align: center; }
+  .missionHeading img { width: 180px; height: 180px; margin-top: 24px; }
+  .missionTitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .missionDescription { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); margin-top: 8px; }
+}

@@ -1,0 +1,182 @@
+/* Design tokens and base styles for the inner pluang.com pages. The homepage does not use them. */
+.pluang-page {
+  --color-black-50: #1a1a1a;
+  --color-common-white: #fff;
+  --color-error-main: #ff4c25;
+  --color-green-300: #cefe06;
+  --color-secondary-dark: #6f6f6f;
+  --color-success-main: #1fc62a;
+  --content-40: #d5d7dc;
+  --content-60: #a0a4ab;
+  --content-80: #7e8288;
+  --content-black: #000;
+  --content-white: #fff;
+  --danger-main: #ff504b;
+  --font-family-default: var(--font-geist-neue), sans-serif;
+  --font-family-display: var(--font-lora), serif;
+  --light-grey: #f3f4f5;
+  --line-secondary: #e6e9e8;
+  --pl-font-size-10: 0.625rem;
+  --pl-font-size-11: 0.6875rem;
+  --pl-font-size-12: 0.75rem;
+  --pl-font-size-13: 0.8125rem;
+  --pl-font-size-14: 0.875rem;
+  --pl-font-size-15: 0.9375rem;
+  --pl-font-size-16: 1rem;
+  --pl-font-size-17: 1.0625rem;
+  --pl-font-size-18: 1.125rem;
+  --pl-font-size-19: 1.1875rem;
+  --pl-font-size-20: 1.25rem;
+  --pl-font-size-22: 1.375rem;
+  --pl-font-size-28: 1.75rem;
+  --pl-font-size-32: 2rem;
+  --pl-font-size-34: 2.125rem;
+  --pl-font-size-36: 2.25rem;
+  --pl-font-size-40: 2.5rem;
+  --pl-font-size-44: 2.75rem;
+  --pl-font-size-64: 4rem;
+  --pl-font-size-8: 0.5rem;
+  --pl-font-weight-bold: var(--pl-font-weight-semibold);
+  --pl-font-weight-medium: 500;
+  --pl-font-weight-regular: 400;
+  --pl-font-weight-semibold: 600;
+  --pl-header-height: 64px;
+  --pl-line-height-12: 12px;
+  --pl-line-height-14: 14px;
+  --pl-line-height-16: 16px;
+  --pl-line-height-18: 18px;
+  --pl-line-height-20: 20px;
+  --pl-line-height-22: 22px;
+  --pl-line-height-24: 24px;
+  --pl-line-height-26: 26px;
+  --pl-line-height-28: 28px;
+  --pl-line-height-30: 30px;
+  --pl-line-height-32: 32px;
+  --pl-line-height-36: 36px;
+  --pl-line-height-38: 38px;
+  --pl-line-height-48: 48px;
+  --pl-line-height-52: 52px;
+  --pl-line-height-74: 74px;
+  --pl-line-height-ratio-1: 1;
+  --pl-line-height-ratio-1-2: 1.2;
+  --pl-line-height-ratio-1-43: 1.43;
+  --pl-line-height-ratio-1-5: 1.5;
+  --pl-type-button-lg-font-size: var(--pl-font-size-16);
+  --pl-type-button-lg-line-height: var(--pl-line-height-24);
+  --pl-type-button-sm-font-size: var(--pl-font-size-14);
+  --pl-type-button-sm-line-height: var(--pl-line-height-20);
+  --primary-background: #eef2ff;
+  --primary-disable: #e8e8e8;
+  --primary-light: #ecebff;
+  --primary-main: #463cff;
+  --primary-main-dark: #342dbf;
+  --success-background: #d8f4d1;
+  --success-line: #bceebf;
+  width: 100%;
+  background: #fff;
+  color: #000;
+  font-family: var(--font-family-default);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.pluang-page[data-app="academy"] {
+  --additional-primary: #9ba2a8;
+  --additional-secondary: #e6e9e8;
+  --animation-color: #00000033;
+  --content-dark: #25282b;
+  --light-grey: #000;
+  --lightblue: #eef2ff;
+  --lighter-grey-bg: #7e8288;
+  --primary-dark: #342dbf;
+  --primary-light: #eef2ff;
+  --secondary-dark: #385149;
+  --success-main: #1fc62a;
+  font-size: 16px;
+  line-height: 24px;
+}
+@media (max-width:1023.98px) {
+  .pluang-page {
+    --pl-header-height: 60px;
+  }
+}
+
+@media (max-width: 900px) {
+  .pluang-page { font-size: 16px; }
+}
+
+/* The source has no CSS reset: undo Tailwind's preflight here so browser defaults apply. */
+@layer base {
+  .pluang-page *, .pluang-page ::before, .pluang-page ::after { all: revert-layer; box-sizing: border-box; }
+}
+:where(.pluang-page) :is(button, input, optgroup, select, textarea) { font-family: inherit; }
+:where(.pluang-page) :is(b, h1, h2, h3, h4, h5, h6, strong, th) { font-weight: var(--pl-font-weight-bold); }
+:where(.pluang-page[data-app="academy"]) :is(b, strong) { font-weight: 600; }
+:where(.pluang-page) a { text-decoration: none; }
+
+/* Shared layout and type helpers from the source stylesheet. */
+:where(.pluang-page) .section-container { width: 100%; max-width: 1440px; margin: 0 auto; padding: 60px 80px; overflow: hidden; }
+:where(.pluang-page) .body-container { width: 100%; max-width: 1160px; margin: 0 auto; padding: 60px 48px; overflow: hidden; }
+:where(.pluang-page) .main-container { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+:where(.pluang-page) .lora-font { font-family: var(--font-family-display); }
+:where(.pluang-page) .title-4 { margin: 0; font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: 400; line-height: var(--pl-line-height-52); letter-spacing: 0.00735em; }
+:where(.pluang-page) .title-5 { margin: 0; font-size: var(--pl-font-size-28); font-weight: 600; line-height: var(--pl-line-height-38); letter-spacing: 0.00735em; }
+:where(.pluang-page) .subtitle-1 { font-size: var(--pl-font-size-18); font-weight: 400; line-height: var(--pl-line-height-26); letter-spacing: 0; }
+:where(.pluang-page) .subtitle-2 { font-size: var(--pl-font-size-18); font-weight: 400; line-height: var(--pl-line-height-26); }
+:where(.pluang-page) .caption-text { font-size: var(--pl-font-size-14); font-weight: 400; line-height: var(--pl-line-height-20); }
+:where(.pluang-page) .body-text { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+:where(.pluang-page) .body-text-2 { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+:where(.pluang-page) .font-bold { font-weight: 600; }
+:where(.pluang-page) .secure-body { padding: 0 0 60px; }
+:where(.pluang-page) .table-faqs { width: 100%; overflow-x: scroll; }
+:where(.pluang-page) .nativeImage { display: flex; justify-content: center; }
+:where(.pluang-page) .cursor { cursor: pointer; }
+:where(.pluang-page) .lineClamp1 { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+:where(.pluang-page) .hide-scrollbar { scrollbar-width: none; }
+.pluang-page .hide-small-block { display: block !important; }
+.pluang-page .show-small, .pluang-page .show-medium { display: none !important; }
+.pluang-page .hide-small, .pluang-page .hide-medium { display: flex !important; }
+.pluang-page .faq-box table { margin-top: 16px; border: 1px solid #e6e9e8; border-collapse: collapse; border-radius: 8px; }
+.pluang-page .faq-box :is(td, th) { padding: 12px 24px; border: 0; color: #6f6f6f; font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); text-align: left; }
+.pluang-page .faq-box th { border-bottom: 1px solid #e6e9e8; font-weight: 600; }
+@media (max-width: 900px) {
+  :where(.pluang-page) .section-container { padding: 32px 48px; }
+  :where(.pluang-page:not([data-app="academy"])) .body-container { padding: 40px 20px; }
+  :where(.pluang-page) .title-4 { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  :where(.pluang-page) .title-5 { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-28); }
+  :where(.pluang-page) .subtitle-2 { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+  :where(.pluang-page) .secure-body { padding: 0 0 32px; }
+  .pluang-page .show-medium { display: flex !important; }
+  .pluang-page .hide-medium { display: none !important; }
+}
+@media (max-width: 600px) {
+  :where(.pluang-page) .section-container { padding: 32px 20px; }
+  .pluang-page .show-small { display: flex !important; }
+  .pluang-page .hide-small, .pluang-page .hide-small-block { display: none !important; }
+}
+
+.pluang-page-spaced { padding-top: var(--pl-header-height); }
+@media (max-width: 900px) {
+  .pluang-page-spaced[data-app="academy"] { padding-top: 0; }
+}
+
+/* Slider controls */
+.pluang-page .splideContainer .splide__arrows button { width: 49px; height: 49px; background: url("/sites/pluang/pages/sliderButtonRight.webp") center / 49px no-repeat; }
+.pluang-page .splideContainer .splide__arrows button:hover { background-image: url("/sites/pluang/pages/sliderButtonRightGrey.webp"); }
+.pluang-page .splideContainer .splide__arrows button svg { display: none; }
+.pluang-page .splideContainer .splide__arrows .splide__arrow--next { margin-right: 40px; }
+.pluang-page .splideContainer .splide__arrows .splide__arrow--prev { margin-left: 40px; background-image: url("/sites/pluang/pages/sliderButtonLeft.webp"); }
+.pluang-page .splideContainer .splide__arrows .splide__arrow--prev:hover { background-image: url("/sites/pluang/pages/sliderButtonLeftGrey.webp"); }
+.pluang-page .splideContainer .splide__pagination { bottom: -35px; }
+.pluang-page .splideContainer .splide__pagination__page { width: 6px; height: 6px; background: #d5d7dc; }
+.pluang-page .splideContainer .splide__pagination__page.is-active { background: #000; transform: scale(1); }
+@media (max-width: 900px) {
+  .pluang-page .splideContainer .splide__arrows button { display: none; }
+  .pluang-page .splideContainer .splide__pagination { bottom: -24px; }
+}
+
+/* Shows where a page is shorter or narrower than its content, as on the source. */
+body:has(.pluang-page) { background: #fff; }
+
+/* Sections reached through a link stop below the fixed header. */
+html:has(.pluang-page) { scroll-padding-top: 100px; }

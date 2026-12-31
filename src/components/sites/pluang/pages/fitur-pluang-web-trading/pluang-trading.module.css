@@ -1,0 +1,62 @@
+.faqContainer { max-width: 1160px; width: 100%; margin: 80px auto 120px; padding-right: 20px; padding-left: 20px; }
+.faqWrapper { margin: 50px 0; }
+.faqTitle { text-align: center; }
+.faqButtonWrapper { display: flex; justify-content: center; margin-top: 50px; }
+.faqButtonWrapper .faqLink { border-radius: 48px; padding: 13px 24px 15px; text-transform: capitalize; font-size: var(--pl-font-size-16); box-shadow: none; height: 52px; color: #fff; background-color: #463cff; }
+@media (max-width:900px) {
+  .whyTradingInner { margin: 40px 0; }
+  .faqContainer { margin-top: 32px; margin-bottom: 60px; }
+}
+@media (max-width:600px) {
+  .faqWrapper { margin: 32px 0; }
+  .faqButtonWrapper { margin-top: 32px; }
+}
+.whyTrading { max-width: 1440px; margin: 60px auto; padding-left: 160px; padding-right: 160px; }
+.whyTradingInner { margin-top: 32px; }
+.whyTradingGrid { display: flex; flex-wrap: nowrap; justify-content: center; }
+.whyTradingCardWrap { flex: 1 1; min-width: 0; }
+.whyTradingCard { display: block; border-radius: 24px; padding-left: 16px; padding-right: 16px; text-align: center; background: transparent; }
+.whyTradingCardImage { width: 80px; height: 80px; margin: 0 auto; background-size: contain; background-position: 50%; background-repeat: no-repeat; }
+.whyTradingCardImage img { width: 80px; height: 80px; object-fit: contain; display: block; }
+.whyTradingCardTitle { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); margin: 16px 0 4px; letter-spacing: 0; }
+@media (max-width:900px) {
+  .whyTradingCardTitle { font-size: var(--pl-font-size-32); }
+}
+.whyTradingCardDescription { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); margin: 8px 0 0; }
+@media (max-width:900px) {
+  .whyTradingCardDescription { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}
+.whyTradingTile { display: none; flex-direction: row; align-items: center; margin-top: 12px; margin-bottom: 12px; }
+.whyTradingTileImage { width: 48px; height: 48px; flex-shrink: 0; }
+.whyTradingTileImage img { width: 48px; height: 48px; object-fit: contain; display: block; }
+.whyTradingTileContent { display: flex; flex-direction: column; justify-content: center; margin-left: 16px; padding-right: 20px; }
+.whyTradingTileTitle { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-ratio-1-5); margin: 0 0 8px; }
+.whyTradingTileDescription { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-ratio-1-5); margin: 0; }
+@media (max-width:900px) {
+  .whyTradingTileDescription { font-size: var(--pl-font-size-16); }
+  .whyTradingCardImage, .whyTradingCardImage img { width: 60px; height: 60px; }
+  .whyTrading { margin-top: 40px; margin-bottom: 40px; padding-left: 20px; padding-right: 20px; }
+}
+@media (max-width:600px) {
+  .whyTradingGrid { flex-direction: column; flex-wrap: wrap; }
+  .whyTradingCard { display: none; }
+  .whyTradingTile { display: flex; }
+  .whyTradingTileTitle { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-28); font-weight: var(--pl-font-weight-regular); }
+}
+.tradingVideo { max-width: 1440px; padding-left: 160px; padding-right: 160px; margin: 60px auto; }
+.tradingVideoInner { display: flex; flex-direction: column; align-items: center; justify-content: center; margin-top: 60px; margin-bottom: 60px; }
+.tradingVideoTitle { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-52); margin: 0 0 32px; }
+.tradingVideoFrameWrap { width: 72.92%; overflow: hidden; border-radius: 24px; position: relative; display: flex; justify-content: center; align-items: center; flex-direction: column; }
+.tradingVideoFrameWrap img { height: auto; display: block; }
+.tradingVideoPlayLink { position: absolute; display: block; }
+.tradingVideoPlayLink img { display: block; }
+@media (max-width:900px) {
+  .tradingVideo { padding-left: 32px; padding-right: 32px; }
+  .tradingVideoInner { margin-top: 40px; margin-bottom: 40px; }
+}
+@media (max-width:600px) {
+  .tradingVideo { padding-left: 20px; padding-right: 20px; }
+  .tradingVideoInner { margin-top: 0; margin-bottom: 0; }
+  .tradingVideoTitle { margin-bottom: 24px; font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); font-weight: var(--pl-font-weight-regular); }
+  .tradingVideoFrameWrap { width: 100%; border-radius: 16px; }
+}

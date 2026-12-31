@@ -1,0 +1,24 @@
+.heading { margin: 0; font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-52); font-weight: var(--pl-font-weight-regular); text-align: center; font-family: var(--font-family-display); color: var(--content-black); }
+.cardsSection { margin-top: 50px; display: flex; justify-content: space-between; }
+.card { width: 100%; border-radius: 24px; text-align: center; padding: 0 16px 24px; box-sizing: border-box; }
+.cardMedia { background-size: contain; width: 120px; height: 120px; margin: 0 auto; }
+.cardContent { display: flex; flex-direction: column; align-items: center; }
+.cardTitle { margin-top: 16px; margin-bottom: 4px; font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); font-weight: var(--pl-font-weight-regular); color: var(--content-black); }
+.cardDescription, .cardSecondDescription { margin-top: 8px; font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); color: var(--content-black); }
+.cardSecondDescription { color: var(--content-60); font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); margin-top: 32px; }
+@media (max-width:900px) {
+  .heading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-36); }
+  .cardMedia { width: 60px; height: 60px; }
+  .cardTitle { font-size: var(--pl-font-size-22); line-height: var(--pl-line-height-28); }
+  .cardDescription, .cardSecondDescription { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); margin-top: 24px; }
+  .cardSecondDescription { font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); }
+}
+@media (max-width:600px) {
+  .cardsSection { flex-direction: column; margin-top: 20px; }
+  .card { display: flex; flex-direction: row; align-items: flex-start; justify-content: flex-start; padding: 12px 0; background-color: #fff; text-align: left; }
+  .cardMedia { width: 48px; height: 48px; margin: 0 16px 0 0; }
+  .cardContent { align-items: flex-start; }
+  .cardTitle { margin-top: 0; }
+  .cardDescription, .cardSecondDescription { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); margin-top: 12px; }
+  .cardSecondDescription { font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-20); margin-top: 0; }
+}

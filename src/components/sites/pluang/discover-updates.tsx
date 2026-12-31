@@ -3,7 +3,7 @@
 import { useRef } from "react";
 import { AssetImage } from "./asset-image";
 import { SliderCaretIcon } from "./icons";
-import { sourceUrl } from "./links";
+import { PageLink } from "./shared/page-link";
 import styles from "./discover.module.css";
 
 const UPDATES = [
@@ -39,7 +39,7 @@ export function DiscoverUpdates() {
       </div>
       <div ref={scrollerRef} className={styles.scroller}>
         {UPDATES.map((update) => (
-          <a key={update.file} href={sourceUrl(update.path)} className={styles.card}>
+          <PageLink key={update.file} href={update.path} className={styles.card}>
             <AssetImage file={update.file} width={280} height={240} className={styles.media} />
             <span className={styles.name}>{update.title}</span>
             <span className={styles.description}>{update.description}</span>
@@ -47,7 +47,7 @@ export function DiscoverUpdates() {
               {update.action}
               <AssetImage file="arrowRightNeon.webp" width={46} height={33} />
             </span>
-          </a>
+          </PageLink>
         ))}
       </div>
       <div className={styles.navMobile}>{buttons}</div>

@@ -1,0 +1,18 @@
+.container { max-width: 1128px; margin: 0 auto; padding: 0 24px 48px; }
+@media (max-width:620px) {
+  .container { padding: 0 16px 40px; }
+}
+.crumb { padding: 20px 0 4px; font-size: var(--pl-font-size-13); color: #a0a4ab; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-feature-settings: "tnum"; font-variant-numeric: tabular-nums; }
+.crumb a { color: #a0a4ab; text-decoration: none; }
+.crumb a:hover { color: #7e8288; }
+.crumb b { color: #7e8288; font-weight: var(--pl-font-weight-regular); }
+.crumbSep { color: #a0a4ab; }
+.hero { padding: 6px 0 14px; }
+.title { font-size: var(--pl-font-size-28); line-height: 1.15; font-weight: var(--pl-font-weight-semibold); letter-spacing: -.015em; margin: 0 0 6px; text-wrap: balance; color: #000; }
+@media (max-width:620px) {
+  .title { font-size: 21px; }
+}
+.subtitle { margin: 0 0 4px; font-size: var(--pl-font-size-12); color: #7e8288; line-height: var(--pl-line-height-ratio-1-5); }
+@media (max-width:900px) {
+  .subtitle { font-size: var(--pl-font-size-14); }
+}

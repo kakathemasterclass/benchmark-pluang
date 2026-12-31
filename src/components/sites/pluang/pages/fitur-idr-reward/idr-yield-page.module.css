@@ -1,0 +1,46 @@
+.hero { position: relative; isolation: isolate; overflow: hidden; background: #0a0824; }
+.heroBannerWrapper { position: relative; z-index: 1; padding-top: 60px !important; padding-bottom: 0 !important; }
+.heroImage { display: flex; justify-content: center; }
+.heroImage img { -webkit-mask-image: linear-gradient(180deg,#000 81%,rgba(0,0,0,.8) 82%,transparent 98%); mask-image: linear-gradient(180deg,#000 81%,rgba(0,0,0,.8) 82%,transparent 98%); }
+.heroBannerImage { width: 100% !important; height: auto !important; }
+.heroContent p { color: #b3b3b3; }
+@media (min-width:1000px) {
+  .heroContent h1 { font-size: var(--pl-font-size-64); }
+  .heroContent p { max-width: 360px; margin-top: 16px; margin-bottom: 16px; }
+}
+.heroDownload { display: inline-block; }
+.heroDownloadButton {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  height: 52px;
+  margin: 0 !important;
+  padding: 0 32px !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: #d4ff00 !important;
+  box-shadow: none !important;
+  font-size: var(--pl-font-size-16) !important;
+  font-weight: var(--pl-font-weight-regular);
+  color: #0b0b0b !important;
+  line-height: var(--pl-line-height-24) !important;
+}
+.heroDownloadButton:hover { background: #c4ec00 !important; }
+.idrYieldPage { width: 100%; overflow-x: hidden; background-color: #000; color: #fff; }
+@media (min-width:901px) {
+  .idrYieldPage :global(.body-container) { max-width: 1280px; }
+}
+@media (min-width:901px)and (max-width:1327px) {
+  .faq { --yield-faq-padding: 60px 24px; }
+  .idrYieldPage .otherFeatures :global(.body-container) { padding-left: 24px; padding-right: 24px; }
+}
+@media (max-width:999px) {
+  .heroBannerWrapper { padding-top: 52px !important; }
+  .heroImage { justify-content: center; }
+  .heroBannerImage { width: 340px !important; }
+  .heroDownload, .heroDownload a { display: block; width: 100%; }
+}
+@media (max-width:600px) {
+  .heroDownloadButtonPc { display: none !important; }
+  .heroDownloadButton { width: 100%; }
+}

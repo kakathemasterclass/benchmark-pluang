@@ -1,0 +1,15 @@
+.heroBannerLeverage { padding-top: 60px !important; padding-bottom: 96px !important; background-image: url("/sites/pluang/pages/tradeBgImage.webp"); background-position: 50% 50%; background-size: cover; }
+.titleSection { color: #000 !important; }
+.cardSection { border: 1px solid #e6e9e8 !important; }
+.cardSection:hover { border: 1px solid #463cff !important; background-color: #ecebff !important; }
+.cardText, .cardText p { color: #000 !important; }
+.learnMore { color: #463cff !important; }
+.sliderWrapper :global(.splide__arrow) { background-color: #fff !important; border: 1px solid #e6e9e8 !important; }
+.sliderWrapper :global(.splide__arrow):hover { background-color: #ecebff !important; }
+.heroTitle span { font-weight: var(--pl-font-weight-semibold); }
+.articleContainer { padding-left: 20px; padding-right: 20px; }
+@media (max-width:900px) {
+  .heroBannerLeverage { padding-top: 40px !important; padding-bottom: 0 !important; overflow: hidden; }
+  .heroImageSection { margin-bottom: -60px; }
+  .articleContainer { padding-left: 0; padding-right: 0; }
+}

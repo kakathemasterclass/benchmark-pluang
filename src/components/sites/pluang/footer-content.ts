@@ -100,10 +100,10 @@ export const FOOTER_MENU: { title: string; links: FooterLink[] }[] = [
   },
 ];
 
-export const SEO_PARAGRAPHS = [
-  "Pluang adalah super app trading dan investasi multi aset dalam satu platform. Tersedia di iOS, Android, dan web trading (desktop), Anda bisa trading saham Indonesia (IDX/IHSG), saham AS & global, crypto, crypto futures, US stock options, reksa dana, emas & perak dengan grafik real-time TradingView.",
-  "Anda bisa belajar trading, menyelesaikan KYC digital, top up saldo, dan download Pluang di iOS, Android, maupun web. Coba dulu lewat akun demo, konversi saldo USD untuk beli saham AS, lalu mulai day trading atau investasi jangka panjang sesuai gaya Anda.",
-  "Pluang aman dan tepercaya, berizin OJK & Bappebti. Nikmati fitur pro seperti grafik canggih dan eksekusi order cepat untuk trading maupun investasi jangka panjang, semua dalam satu aplikasi multi aset yang lengkap dan andal di Indonesia.",
+export const HOME_SEO = [
+  { text: "Pluang adalah super app trading dan investasi multi aset dalam satu platform. Tersedia di iOS, Android, dan web trading (desktop), Anda bisa trading saham Indonesia (IDX/IHSG), saham AS & global, crypto, crypto futures, US stock options, reksa dana, emas & perak dengan grafik real-time TradingView." },
+  { text: "Anda bisa belajar trading, menyelesaikan KYC digital, top up saldo, dan download Pluang di iOS, Android, maupun web. Coba dulu lewat akun demo, konversi saldo USD untuk beli saham AS, lalu mulai day trading atau investasi jangka panjang sesuai gaya Anda." },
+  { text: "Pluang aman dan tepercaya, berizin OJK & Bappebti. Nikmati fitur pro seperti grafik canggih dan eksekusi order cepat untuk trading maupun investasi jangka panjang, semua dalam satu aplikasi multi aset yang lengkap dan andal di Indonesia." },
 ];
 
 export const COMPANY_DESCRIPTION =

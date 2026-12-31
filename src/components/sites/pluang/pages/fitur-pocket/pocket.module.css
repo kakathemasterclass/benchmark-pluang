@@ -1,0 +1,42 @@
+.videoSection { max-width: 1120px; width: 100%; margin: 0 auto; display: flex; justify-content: center; }
+.videoContainer { height: 420px; width: 72%; margin: 60px 0; border-radius: 12px; overflow: hidden; }
+.faqsTitle { margin-bottom: 32px; text-align: center; }
+.faqsLinkContainer { display: flex; justify-content: center; margin-top: 40px; }
+.faqsLink { display: inline-flex; align-items: center; box-sizing: border-box; height: 52px; border-radius: 32px; background-color: #463cff; color: #fff; font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); padding: 0 24px; line-height: var(--pl-line-height-24); }
+@media (max-width:899.98px) {
+  .faqsLink { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}
+.faqsWrapper { width: 100%; max-width: 1160px; padding: 0 20px; margin: 20px auto 0; }
+.sliderBox { margin-bottom: 60px; }
+.sliderBox :global(.overFlowPadding) { padding-bottom: 80px; overflow: hidden; }
+.sliderBox &:global(.splide):global(.splide--loop) { position: relative; }
+.sliderBox :global(.splide__arrows) { position: absolute; bottom: -60px; width: 110px; left: 36%; }
+@media (min-width:600px) {
+  .sliderBox :global(.splide__arrows) { left: 45%; }
+}
+@media (min-width:900px) {
+  .sliderBox :global(.splide__arrows) { left: 48%; }
+}
+.sliderBox :global(.splide__arrow) { background: #fff; border: 1px solid transparent; border-radius: 50%; height: 36px; width: 36px; }
+.sliderBox :global(.splide__arrow) svg { fill: transparent; height: auto; background: url("/sites/pluang/pages/nextSlideIcon.webp"); background-size: 7px; background-repeat: no-repeat; background-position: 50%; }
+.sliderBox :global(.splide__arrow):hover { border: 1px solid #463cff; }
+.sliderBox :global(.splide__arrow):hover :not(:disabled) svg, .sliderBox :global(.splide__arrow):hover svg { fill: transparent !important; }
+.sliderBox :global(.splide__arrow--next):hover, .sliderBox :global(.splide__arrow--prev):hover { background-color: #e8e7ff; border: 1px solid #463cff; border-radius: 50%; }
+.sliderContainer { width: 100%; max-width: 1160px; padding: 0 20px; margin: 60px auto; }
+.cardContent { margin-top: 8px; }
+.tabsContainer { display: flex; justify-content: center; margin-top: 32px; max-width: 100%; }
+.heading { margin-bottom: 20px; text-align: center; width: 100%; }
+.slideDescription { margin-bottom: 8px; }
+.sliderTitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); font-weight: var(--pl-font-weight-semibold); }
+@media (max-width:900px) {
+  .videoSection { margin: 40px 0; padding: 0 20px; }
+  .videoContainer { height: 325px; width: 80%; margin: 0 0 20px; }
+}
+@media (max-width:600px) {
+  .videoContainer { height: 200px; width: 100%; }
+  .sliderContainer { margin-top: 40px; margin-bottom: 40px; }
+  .sliderTitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .sliderBox { margin-bottom: 40px; width: 100%; min-width: 0; padding: 0 20px; box-sizing: border-box; }
+  .sliderBox :global(.overFlowPadding), .sliderBox :global(.splide) { width: 100%; min-width: 0; }
+  .sliderBox :global(.splide__slide) { min-height: 1px; visibility: visible; }
+}

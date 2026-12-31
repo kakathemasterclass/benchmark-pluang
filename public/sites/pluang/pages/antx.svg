@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+<g id="ticker_v1">
+<g id="icon-placement">
+<mask id="mask0_23_3" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
+<path id="mask" d="M31.9132 16.0003C31.9132 24.7903 24.7876 31.9161 15.9977 31.9161C7.20762 31.9161 0.0819702 24.7903 0.0819702 16.0003C0.0819702 7.21033 7.20762 0.0846788 15.9977 0.0846788C24.7875 0.0846788 31.9132 7.21033 31.9132 16.0003" fill="#5A6480"/>
+</mask>
+<g mask="url(#mask0_23_3)">
+<g id="change-here"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 56 56" fill="black" stroke="none" color="black" x="0" y="0" preserveAspectRatio="xMidYMid meet"><path fill="#F0F3FA" d="M0 0h56v56H0z"/><path d="m25.93 15 9.48 24h-5.3l-1.94-5h-9.93l-1.94 5H11l9.49-24h5.44Zm9.58 0L45 39h-5.2L30.3 15h5.2ZM19.77 30h6.9l-3.46-8.93L19.77 30Z"/></svg></g>
+</g>
+</g>
+</g>
+</svg>

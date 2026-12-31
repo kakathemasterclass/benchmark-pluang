@@ -1,0 +1,28 @@
+.container { padding: 60px 160px; }
+.faqTitle { color: #fff; }
+.titleFaq { justify-content: center; width: 100%; display: flex; }
+.titleFaq h4 { color: #fff; }
+.faqConatiner { margin-top: 40px; padding: 0; }
+.faqConatiner table { width: 720px; }
+.faqConatiner table tr th { font-size: var(--pl-font-size-12); font-style: normal; font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-18); color: #b3b3b3; padding: 12px 40px 12px 12px; }
+.faqConatiner table tr th:first-child p { width: 42px; }
+.faqConatiner table tr th:last-child { padding-right: 0; }
+.faqConatiner table tr th p { width: 110px; margin: 0; text-align: left; }
+@media (max-width:900px) {
+  .faqConatiner table tr th { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}
+.faqConatiner table tr td { font-size: var(--pl-font-size-16); font-style: normal; font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-24); color: #fff; padding: 12px; border-top: 1px solid #202224; }
+@media (max-width:900px) {
+  .faqConatiner table tr td { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+}
+.arrowIcon { filter: brightness(.5) invert(1); }
+.faqBackgroundColor { background-color: #000 !important; border-bottom: 1px solid #2c2e30 !important; }
+.faqBackgroundColor .title { color: #fff; }
+.faqBackgroundColor .descriptionColor { color: #b3b3b3; }
+.faqBackgroundColor .descriptionColor a { color: #cefe06 !important; }
+@media (max-width:900px) {
+  .container { padding: 40px 32px; }
+}
+@media (max-width:600px) {
+  .container { padding: 40px 20px; }
+}

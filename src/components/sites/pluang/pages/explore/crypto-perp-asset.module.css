@@ -1,0 +1,56 @@
+.container { padding-right: 40px; }
+.tableContainer { width: 100%; overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; }
+.tableHeader { font-size: var(--pl-font-size-12); font-weight: var(--pl-font-weight-regular); line-height: 1.429; color: #666; padding: 16px 0 8px; border: none; text-align: left; }
+.tableBody td { border-bottom: 1px solid #e0e0e0; padding: 0; font-size: var(--pl-font-size-16); line-height: 1.429; font-weight: var(--pl-font-weight-regular); color: #1a1a1a; }
+.tableBody td a { display: block; all: unset; cursor: pointer; }
+.tableRow { cursor: pointer; }
+.tableRow:hover { background-color: #f0f7ff; border-radius: 12px; }
+.nameCell { width: 266px; }
+.symbolContainer { display: flex; align-items: center; gap: 16px; flex-wrap: nowrap; padding: 12px 0; }
+.avatar { width: 40px; height: 40px; border-radius: 50%; background-color: #9e9e9e; object-fit: cover; }
+.symbolDetails { display: flex; flex-direction: column; }
+.symbolName { max-width: 240px; color: #666; font-size: var(--pl-font-size-14); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.symbolText { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); line-height: 1.429; }
+.symbolNameContainer { display: flex; align-items: center; padding: 2px 0; gap: 4px; }
+.perpTag { font-size: var(--pl-font-size-11); line-height: var(--pl-line-height-18); border: 1px solid #90ceff; color: #008eff; background-color: #cde9ff; border-radius: 4px; padding: 1px 8px; margin-left: 4px; white-space: nowrap; }
+@media (max-width:900px) {
+  .perpTag { font-size: var(--pl-font-size-12); }
+}
+.sparklineMobile { display: none; }
+.priceCell { width: 170px; }
+.priceCellDesktopOnly { display: table-cell; text-align: left; }
+.priceText { font-size: var(--pl-font-size-16); }
+@media (max-width:900px) {
+  .priceText { font-size: var(--pl-font-size-14); }
+}
+.priceMobileWrapper { display: none; align-items: center; justify-content: flex-end; }
+.percentageContent { display: flex; align-items: center; justify-content: flex-start; }
+.red { color: red; }
+.red svg { transform: rotate(0); }
+.green { color: #00c333; }
+.green svg { transform: rotate(180deg); }
+.changesCell { display: table-cell; }
+.chartCell { width: 94px; display: table-cell; }
+.buyCell { width: 124px; padding: 0; text-align: right; display: table-cell; }
+.priceDesktopHeader { display: table-cell; }
+.priceMobileHeader { display: none; text-align: right; }
+@media (max-width:1200px) {
+  .chartCell { display: none; }
+}
+@media (max-width:900px) {
+  .container { padding-right: 16px; }
+  .tableHeader { font-size: var(--pl-font-size-12); }
+  .tableBody td { font-size: var(--pl-font-size-14); }
+  .symbolName { max-width: 90px; }
+  .buyCell, .changesCell, .priceCellDesktopOnly { display: none; }
+  .sparklineMobile { display: table-cell; }
+  .priceMobileWrapper { display: flex; }
+  .priceMobileHeader { display: table-cell; }
+  .priceDesktopHeader { display: none; }
+  .percentageContent { justify-content: flex-end; }
+}
+@media (max-width:600px) {
+  .container { padding-right: 0; }
+  .nameCell, .priceCell { width: auto; }
+}

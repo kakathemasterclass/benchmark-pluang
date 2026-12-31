@@ -1,0 +1,38 @@
+.container { display: flex; flex-wrap: wrap; margin-top: 48px; gap: 16px; }
+.cardItem { width: calc(25% - 12px); cursor: pointer; }
+.teamBox { border-radius: 12px; border: 1px solid #e0e0e0; background-color: #fff; padding: 32px 24px; width: 100%; transition: border-color .3s ease-in-out,background-color .3s ease-in-out; position: relative; }
+.teamBox:hover { border-color: #4f46e5; background-color: #eef2ff; }
+.teamBox:hover .cardTitle { color: #4f46e5; }
+.teamBox:hover .arrowBox { opacity: 1; right: 0; transition: right .3s ease; }
+.numberBadge { width: 32px; height: 32px; border-radius: 50%; background-color: #4f46e5; line-height: var(--pl-line-height-32); text-align: center; }
+.numberText { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); color: #fff; }
+.cardContent { display: flex; flex-direction: row; justify-content: space-between; align-items: center; margin-top: 16px; height: 76px; position: relative; }
+.titleContainer { flex: 1 1; }
+.cardTitle { font-size: var(--pl-font-size-28); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-38); color: #000; transition: color .3s ease-in-out; }
+.arrowBox { height: 76px; position: absolute; top: 0; right: 30px; display: flex; align-items: center; opacity: 0; }
+.arrowImage, .arrowImage img { width: 17px; height: 12px; }
+.modalRoot { width: 100%; }
+.modalHeader { text-align: center; }
+.modalTitle { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-26); color: #000; }
+.tabWrapper { margin-top: -16px; }
+.contentWrapper { padding: 20px; }
+.descriptionText { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); color: #000; padding-bottom: 32px; }
+.descriptionText:last-of-type { padding-bottom: 0; }
+@media (max-width:900px) {
+  .cardTitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .teamBox { padding: 10px; }
+  .arrowBox { height: auto; position: inherit; right: 0; opacity: 1; }
+}
+@media (max-width:600px) {
+  .container { margin-top: 64px; }
+  .cardItem { width: 100%; }
+  .teamBox { padding: 24px 16px; }
+  .numberText { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .cardContent { height: auto; }
+  .cardTitle { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-28); }
+  .arrowBox { height: auto; position: inherit; right: 0; opacity: 1; }
+  .modalTitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .tabWrapper { margin-top: 24px; }
+  .contentWrapper { font-size: var(--pl-font-size-18); }
+  .descriptionText { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}

@@ -1,0 +1,19 @@
+.tabContainer { background-color: #fff; text-align: center; display: flex; margin-top: 32px; }
+.tabsFlexContainer { display: flex; overflow-y: auto; overflow-x: auto; -ms-overflow-style: none; scrollbar-width: none; }
+.tabsFlexContainer::-webkit-scrollbar { display: none; }
+.tabButton { height: 48px; padding: 0 20px; margin-right: 12px; min-height: auto; border: 1px solid #25282b; border-radius: 80px; color: #000; font-weight: var(--pl-font-weight-regular); font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); background-color: transparent; cursor: pointer; transition: all .3s ease-in-out; white-space: nowrap; flex-shrink: 0; outline: none; }
+.tabButton:last-of-type { margin-right: 0; }
+.tabButton:hover { border-color: #463cff; color: #463cff; }
+.tabButton:focus-visible { outline: 2px solid #463cff; outline-offset: 2px; }
+@media (max-width:900px) {
+  .tabButton { font-size: var(--pl-font-size-18); }
+}
+.tabButtonSelected { background-color: #e6ecff; font-weight: var(--pl-font-weight-regular); color: #463cff; border: 1px solid #463cff; }
+.tabButtonSelected:hover { background-color: #e6ecff; border-color: #463cff; color: #463cff; }
+.tabLabel { display: inline-block; font-size: inherit; font-weight: inherit; color: inherit; line-height: inherit; font-size: var(--pl-font-size-16); }
+@media (max-width:900px) {
+  .tabContainer { margin-top: 16px; }
+  .tabsFlexContainer { padding: 0 20px; }
+  .tabLabel { font-size: var(--pl-font-size-14); }
+  .tabButton { height: 36px; padding: 0 16px; margin-right: 8px; line-height: var(--pl-line-height-24); }
+}

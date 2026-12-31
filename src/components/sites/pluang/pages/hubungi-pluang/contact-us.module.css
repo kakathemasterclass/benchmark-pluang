@@ -1,0 +1,41 @@
+.contentSection { margin-top: 60px; margin-bottom: 120px; }
+.headerSection { display: flex; flex-direction: column; }
+.heading { font-family: var(--font-family-display); font-size: 72px; line-height: 86px; }
+.heading, .subheading { font-weight: var(--pl-font-weight-regular); color: var(--content-black); display: block; }
+.subheading { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); margin-top: 12px; }
+.cardsSection { margin-top: 64px; }
+.cardsGrid { display: grid; grid-template-columns: repeat(3,1fr); grid-gap: 16px; gap: 16px; width: 100%; }
+.cardItem { display: flex; cursor: pointer; color: inherit; }
+.cardBox { border-radius: 4px; width: 100%; border: 1px solid transparent; padding: 32px 24px; background-color: transparent; transition: border-color .3s ease-in-out,background-color .3s ease-in-out; display: flex; flex-direction: column; }
+.cardBox:hover { border-color: var(--primary-main); background-color: var(--primary-light); }
+.cardContent { min-height: 152px; display: flex; flex-direction: column; }
+.cardHeader { display: flex; align-items: center; }
+.cardIcon { width: 60px; height: 60px; display: flex; }
+.cardTitle { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); margin-left: 16px; }
+.cardDescription, .cardTitle { font-weight: var(--pl-font-weight-regular); color: var(--content-black); }
+.cardDescription { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); margin-top: 16px; display: block; }
+.cardActionDesktop { margin-top: 24px; display: flex; align-items: center; }
+.linkText { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-24); letter-spacing: .25px; color: var(--primary-main); }
+.arrowIcon { margin-left: 4px; height: 8px; width: auto; }
+.consumerProtection { margin-top: 80px; display: flex; flex-direction: column; }
+.protectionTitle { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-24); color: var(--content-black); display: block; }
+@media (max-width:900px) {
+  .protectionTitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+}
+.protectionNumber { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-24); color: var(--content-black); display: block; }
+@media (max-width:900px) {
+  .protectionNumber { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+}
+@media (max-width:900px) {
+  .contentSection { margin-top: 40px; margin-bottom: 40px; }
+  .heading { font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-48); }
+  .subheading { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .cardsSection { margin-top: 24px; }
+  .cardsGrid { grid-template-columns: 1fr; gap: 12px; }
+  .cardIcon { width: 40px; height: 40px; }
+  .cardTitle { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-32); margin-left: 12px; }
+  .cardDescription { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .cardContent { min-height: auto; }
+  .consumerProtection { margin-top: 40px; }
+  .cardBox { padding: 24px 16px; }
+}

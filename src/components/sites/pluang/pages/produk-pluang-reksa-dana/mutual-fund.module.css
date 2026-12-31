@@ -1,0 +1,5 @@
+.featureSection { margin: 60px 0; }
+.heroBannerBackground { background: linear-gradient(155deg,#04457b,#04457b 22%,#2a618f 65%,#2a618f); }
+@media (max-width:900px) {
+  .featureSection { margin: 40px 0; }
+}

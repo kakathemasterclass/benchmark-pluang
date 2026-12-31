@@ -1,0 +1,12 @@
+.sectionWrapper { width: 100%; }
+.wrapper { padding-top: 0; padding-bottom: 120px; }
+.heading { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-52); color: #000; }
+.subtitle { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); color: #000; margin-top: 8px; }
+.buttonContainer { text-align: center; margin-top: 50px; }
+.buttonContainer button { padding: 13px 24px 15px !important; }
+@media (max-width:900px) {
+  .heading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-36); }
+  .subtitle { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+  .buttonContainer { margin-top: 32px; }
+  .wrapper { padding-bottom: 80px; padding-top: 40px !important; }
+}

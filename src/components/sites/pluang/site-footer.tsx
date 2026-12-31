@@ -1,10 +1,11 @@
+import { Fragment } from "react";
+import { cn } from "@/lib/utils";
 import { AssetImage } from "./asset-image";
 import {
   COMPANY_DESCRIPTION,
   FOOTER_MENU,
   LICENCE_NOTES,
   RISK_NOTES,
-  SEO_PARAGRAPHS,
   TRADING_RULES,
 } from "./footer-content";
 import {
@@ -17,7 +18,8 @@ import {
   TwitterIcon,
   YoutubeIcon,
 } from "./icons";
-import { APP_URL, FOOTER_ID, sourceUrl } from "./links";
+import { APP_URL, FOOTER_ID } from "./links";
+import { PageLink } from "./shared/page-link";
 import { NewsletterForm } from "./newsletter-form";
 import styles from "./site-footer.module.css";
 
@@ -43,15 +45,32 @@ const LEGAL_LINKS = [
 
 const LETTERS = [..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
 
-export function SiteFooter() {
+export interface SeoSection {
+  title?: string;
+  text: string;
+}
+
+interface SiteFooterProps {
+  /** Page-specific copy above the footer. Most pages have none. */
+  seo?: SeoSection[];
+  /** Akademi and promo pages: more room between lines and no glow along the top. */
+  academy?: boolean;
+}
+
+export function SiteFooter({ seo, academy = false }: SiteFooterProps) {
   return (
-    <footer id={FOOTER_ID} className={styles.wrap}>
-      <section className={styles.seo}>
-        <h2>Trading dan Investasi dengan Super App Investasi #1</h2>
-        {SEO_PARAGRAPHS.map((paragraph) => (
-          <p key={paragraph}>{paragraph}</p>
-        ))}
-      </section>
+    <footer id={FOOTER_ID} className={cn(styles.wrap, academy ? styles.academy : styles.glow)}>
+      {seo && (
+        <section className={styles.seo}>
+          <div className={styles.seoHeading}>Trading dan Investasi dengan Super App Investasi #1</div>
+          {seo.map(({ title, text }) => (
+            <Fragment key={text}>
+              {title && <h2>{title}</h2>}
+              <p>{text}</p>
+            </Fragment>
+          ))}
+        </section>
+      )}
       <div className={styles.main}>
         <div className={styles.container}>
           <div className={styles.brand}>
@@ -75,7 +94,7 @@ export function SiteFooter() {
                 <ul>
                   {group.links.map((link) => (
                     <li key={link.label}>
-                      {link.path ? <a href={sourceUrl(link.path)}>{link.label}</a> : <span>{link.label}</span>}
+                      {link.path ? <PageLink href={link.path}>{link.label}</PageLink> : <span>{link.label}</span>}
                     </li>
                   ))}
                 </ul>
@@ -109,9 +128,9 @@ export function SiteFooter() {
           <div className={styles.legal}>
             <div className={styles.legalLinks}>
               {LEGAL_LINKS.map((link) => (
-                <a key={link.path} href={sourceUrl(link.path)}>
+                <PageLink key={link.path} href={link.path}>
                   {link.label}
-                </a>
+                </PageLink>
               ))}
             </div>
             <div className={styles.assets}>
@@ -119,7 +138,7 @@ export function SiteFooter() {
               <ul className={styles.letters}>
                 {LETTERS.map((letter) => (
                   <li key={letter}>
-                    <a href={sourceUrl(`/explore/search?query=${letter}`)}>{letter}</a>
+                    <PageLink href={`/explore/search?query=${letter}`}>{letter}</PageLink>
                   </li>
                 ))}
               </ul>
@@ -140,13 +159,13 @@ export function SiteFooter() {
               <h3>Peraturan Perdagangan menurut Kelas Aset:</h3>
               {TRADING_RULES.map((rule, index) => (
                 <span key={rule.path}>
-                  {rule.prefix} <a href={sourceUrl(rule.path)}>{rule.label}</a>
+                  {rule.prefix} <PageLink href={rule.path}>{rule.label}</PageLink>
                   {index === TRADING_RULES.length - 1 ? "." : ", "}
                 </span>
               ))}
             </div>
             <p className={styles.riplay}>
-              Baca <a href={sourceUrl("/tnc/bsc-riplay-general")}>Ringkasan Informasi Produk Dan/Atau Layanan (RIPLAY)</a> untuk PT Bumi Santosa Cemerlang.
+              Baca <PageLink href="/tnc/bsc-riplay-general">Ringkasan Informasi Produk Dan/Atau Layanan (RIPLAY)</PageLink> untuk PT Bumi Santosa Cemerlang.
             </p>
             <address className="not-italic">
               The Plaza Office Tower Lantai 15 Unit 15B-C, Jl. MH Thamrin Kav 28-30, Gondangdia, Menteng, Jakarta Pusat, DKI Jakarta, 10350

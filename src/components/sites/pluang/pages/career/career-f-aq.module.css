@@ -1,0 +1,7 @@
+.faqSection { width: 100%; }
+.faqSection :global(.openModal), .faqSection :global(.openModal2) { cursor: pointer; color: #463cff; }
+.faqTitle { font-size: var(--pl-font-size-34); font-weight: var(--pl-font-weight-regular); line-height: 42px; margin-bottom: 40px; color: #000; }
+@media (max-width:900px) {
+  .faqTitle { margin-bottom: 32px; }
+  .faqSection { padding-left: 20px; padding-right: 20px; }
+}

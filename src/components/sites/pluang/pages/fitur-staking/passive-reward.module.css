@@ -1,0 +1,24 @@
+.passiveRewardContainer { display: flex; flex-direction: column; align-items: center; width: 100%; position: relative; }
+.passiveRewardTitle { font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-52); font-weight: var(--pl-font-weight-regular); color: #fff; font-family: var(--font-family-display); }
+.passiveRewardDescription { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); font-weight: var(--pl-font-weight-regular); color: #fff; margin-top: 24px; }
+.passiveRewardImage { position: relative; width: 100%; display: flex; justify-content: center; align-items: center; }
+.passiveRewardImage:after { content: ""; position: absolute; bottom: 0; left: 0; right: 0; height: 30%; background: linear-gradient(0deg,#000 50%,transparent); pointer-events: none; }
+.passiveRewardImage img { height: auto; object-fit: contain; }
+.passiveRewardContent { position: absolute; bottom: 0; display: flex; flex-direction: column; align-items: center; }
+.passiveRewardFooter { font-size: var(--pl-font-size-11); line-height: var(--pl-line-height-16); font-weight: var(--pl-font-weight-regular); color: gray; text-align: center; }
+@media (max-width:900px) {
+  .passiveRewardFooter { font-size: var(--pl-font-size-12); }
+}
+.linearGradientBottom { height: 4px; background: var(--Staking-Linear,linear-gradient(81deg,#6a138d 2.14%,#962bbd 20.55%,#955acf 41.72%,#671e85 63.8%,#e3b5d8 84.97%)); width: 180px; border-radius: 20px; margin-top: 40px; }
+.passiveRewardSection { position: relative; overflow: hidden; width: 100%; }
+.ellipseBg { position: absolute; top: 28px; left: 0; width: 100%; z-index: 0; pointer-events: none; line-height: 0; }
+.ellipseBgImage { display: block; width: 100%; height: auto; object-fit: cover; }
+.passiveRewardSection>:global(.body-container) { position: relative; z-index: 1; }
+@media (max-width:900px) {
+  .passiveRewardTitle { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); text-align: center; }
+  .passiveRewardDescription { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); text-align: center; }
+  .passiveRewardImage img { height: auto; }
+}
+@media (max-width:600px) {
+  .passiveRewardImage img { width: 100%; height: auto; }
+}

@@ -1,0 +1,37 @@
+.stakingSliderWrapper { width: 100%; background-image: url("/sites/pluang/pages/hand-stackCoin-bg.webp"); background-size: auto; background-repeat: no-repeat; background-position: 0; }
+.sliderWrapper { display: flex; flex-direction: row; align-items: center; }
+.imageHolder { display: flex; justify-content: center; align-items: center; width: 45%; }
+.imageHolder .sliderImage { width: 100%; max-width: 328px; height: auto; border-radius: 20px; transition: opacity .4s ease-in-out; }
+.stepsColumn { width: 50%; margin-left: 5%; }
+.sectionTitle { font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #fff; margin: 0 0 40px; font-family: var(--font-family-display); }
+.stepsList { display: flex; flex-direction: column; gap: 16px; }
+.stepCard { position: relative; cursor: pointer; padding: 24px; border-radius: 8px; overflow: hidden; transition: background-color .3s ease; }
+.stepCard.active { background: #131415; }
+.progressBar { position: absolute; top: 0; left: 0; height: 3px; width: 100%; background: transparent; overflow: hidden; }
+.progressBar .progressFill { height: 100%; width: 0; background: linear-gradient(81deg,#6a138d 2.14%,#962bbd 20.55%,#955acf 41.72%,#671e85 63.8%,#e3b5d8 84.97%); border-radius: 2px; }
+.progressBar .progressFill.fullWidth { width: 100%; animation: staking-progress 5s linear forwards; }
+.progressBar .progressFill.hideWidth { width: 0; animation: none; }
+.stepTitle { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-26); color: #fff; }
+.stepDescription { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); color: #b3b3b3; margin-top: 4px; }
+.titleBlock { display: none; }
+.titleBlock2 { display: block; }
+@media (max-width:900px) {
+  .stakingSliderWrapper { background-image: none; }
+  .mobileStepHidden { display: none; }
+  .sectionTitle { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); text-align: center; margin-bottom: 24px; }
+  .titleBlock { display: block; padding: 0 20px; }
+  .titleBlock2 { display: none; }
+  .stepTitle { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-26); }
+  .stepDescription { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); margin-top: 8px; }
+  .sliderWrapper { flex-direction: column; align-items: stretch; }
+  .imageHolder { width: 100%; padding: 0 20px; }
+  .stepsColumn { width: 100%; margin-left: 0; }
+  .stepsList { margin-top: 24px; overflow: hidden; }
+  .stepCard { width: 100%; background: #131415; padding: 24px; border-radius: 0; }
+  .stepCard.active { background: #131415; }
+  .stakingSliderContainer { padding: 40px 0 0; }
+}
+@keyframes staking-progress {
+  0% { width: 0; }
+  to { width: 100%; }
+}

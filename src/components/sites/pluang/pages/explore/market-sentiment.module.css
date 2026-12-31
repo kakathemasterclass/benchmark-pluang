@@ -1,0 +1,16 @@
+.wrapper { position: relative; display: flex; align-items: center; width: fit-content; }
+.trigger { display: block; font-weight: var(--pl-font-weight-regular); line-height: inherit; cursor: pointer; }
+.popover { position: fixed; z-index: 99; width: 350px; padding: 15px 12px 12px; border-radius: 16px; background: #fff; box-shadow: 0 0 10px 0 rgba(0, 0, 0, .12); animation: appear .2s; }
+/* Keeps the pointer inside while it moves from the label to the popover. */
+.popover::before { content: ""; position: absolute; right: 0; bottom: 100%; left: 0; height: 8px; }
+.content { display: flex; flex-direction: column; align-items: center; margin-top: 16px; text-align: left; white-space: normal; }
+.content img { width: 100%; }
+.title { margin-bottom: 4px; color: #000; font-size: var(--pl-font-size-12); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-18); }
+.description, .readMore { color: #7e8288; font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); }
+.description { margin-bottom: 4px; }
+.readMore { align-self: flex-start; text-decoration: underline dotted; }
+.confirm { width: 100%; height: 48px; margin-top: 16px; border: 0; border-radius: 48px; background: var(--primary-main); color: #fff; font-size: var(--pl-font-size-14); cursor: pointer; }
+@media (max-width: 900px) {
+  .title, .description, .readMore { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}
+@keyframes appear { from { opacity: 0; } }

@@ -1,0 +1,27 @@
+.section { padding: 80px 0; }
+.section>:global(.body-container) { padding: 0 0 32px; }
+.heading { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: 46px; color: #fff; }
+.row { border-top: 1px solid #131314; border-bottom: 1px solid #131314; }
+.track { display: grid; grid-template-columns: repeat(4,1fr); border-left: 1px solid #131314; }
+.row>:global(.body-container) { padding: 0; }
+.card { display: flex; flex-direction: column; gap: 12px; min-height: 120px; padding: 32px 24px; border-right: 1px solid #131314; outline: 1px solid transparent; outline-offset: -1px; text-decoration: none; transition: outline-color .2s ease; }
+.card:focus-visible, .card:hover { outline-color: #fff; }
+.card:focus-visible .cardArrow, .card:hover .cardArrow { opacity: 1; transform: translateX(0); }
+.cardTitle { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-26); color: #fff; }
+.cardCta { display: inline-flex; align-items: center; gap: 8px; font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); color: var(--yield-cta-color,#d8ff3a); }
+.cardArrow { display: inline-flex; width: 20px; height: 20px; opacity: 0; transform: translateX(-4px); transition: opacity .2s ease,transform .2s ease; }
+.cardArrow svg { width: 20px; height: 20px; }
+.controls { display: none; }
+@media (max-width:900px) {
+  .section { padding: 40px 0; }
+  .section>:global(.body-container) { padding-bottom: 24px; padding-left: var(--yield-gutter-mobile,20px); padding-right: var(--yield-gutter-mobile,20px); }
+  .heading { font-size: var(--pl-font-size-28); line-height: var(--yield-heading-line-mobile,var(--pl-line-height-38)); }
+  .row>:global(.body-container) { overflow-x: auto; padding: 0 var(--yield-gutter-mobile,20px); scroll-padding: 0 20px; }
+  .track { display: flex; scroll-snap-type: x mandatory; scrollbar-width: none; border-left: 0; }
+  .track::-webkit-scrollbar { display: none; }
+  .card { flex: 0 0 76%; padding: 24px; scroll-snap-align: start; }
+  .card:first-child { border-left: 1px solid #131314; }
+  .controls { display: flex; justify-content: center; gap: 12px; margin-top: 24px; }
+  .control { display: grid; place-items: center; width: 40px; height: 40px; padding: 8px; border: 1px solid #131314; border-radius: 50%; background: transparent; color: #fff; cursor: pointer; }
+  .cardTitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+}

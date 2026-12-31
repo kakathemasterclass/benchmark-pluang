@@ -1,0 +1,10 @@
+.banner { width: 100%; position: relative; overflow: hidden; background: url("/sites/pluang/pages/diversityBg.webp"); background-size: cover; background-position: 50%; background-repeat: no-repeat; height: 270px; margin-bottom: 60px; }
+.container { padding-left: 20px; padding-right: 20px; text-align: center; padding-bottom: 0 !important; }
+.heading { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #000; margin: 0 0 24px; }
+.description { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); font-weight: var(--pl-font-weight-regular); color: #000; }
+.description span { font-weight: var(--pl-font-weight-semibold); }
+@media (max-width:900px) {
+  .banner { height: auto; padding: 20px 0; margin-bottom: 40px; }
+  .heading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .description { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+}

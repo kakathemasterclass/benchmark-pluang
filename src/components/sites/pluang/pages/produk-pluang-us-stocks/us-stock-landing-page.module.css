@@ -1,0 +1,5 @@
+.proTradersSection { padding: 60px 0; }
+.bannerBackgroundColor { background: linear-gradient(90deg,#463cff,#3c36bf); padding-bottom: 172px !important; }
+@media (max-width:900px) {
+  .proTradersSection { padding: 40px 0; }
+}

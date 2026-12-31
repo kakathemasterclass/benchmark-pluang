@@ -1,0 +1,16 @@
+.durationHolder button { border: 0; background: none; font-family: inherit; font-weight: inherit; }
+.durationHolder { display: flex; align-items: center; justify-content: center; width: 100%; }
+.durationHolder .durationItem, .durationHolder .selectedDurationItem { color: #7e8288; transition: color .2s; font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-22); -webkit-user-select: none; -moz-user-select: none; user-select: none; padding: 0 6px; -webkit-tap-highlight-color: rgba(0,0,0,0); }
+.durationHolder .durationItem:hover, .durationHolder .selectedDurationItem:hover { cursor: pointer; color: #000; }
+@media (max-width:900px) {
+  .durationHolder .durationItem, .durationHolder .selectedDurationItem { font-size: var(--pl-font-size-16); }
+}
+.durationHolder .selectedDurationItem { color: #000; border-radius: 4px; background: #f3f4f5; font-weight: var(--pl-font-weight-semibold); }
+.durationHolder .switchActive { display: flex; align-items: center; width: 56px; height: 28px; background: #f3f4f5; border-radius: 14px; padding: 2px; justify-content: space-between; margin-right: 12px; position: relative; -webkit-user-select: none; -moz-user-select: none; user-select: none; -webkit-tap-highlight-color: rgba(0,0,0,0); }
+.durationHolder .switchActive:hover { cursor: pointer; }
+.durationHolder .durationItem, .durationHolder .selectedDurationItem { margin: 0 2.5px; }
+@media (max-width:600px) {
+  .durationHolder .durationItem, .durationHolder .selectedDurationItem { margin: 0 2.5px; font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+  .durationHolder .switchActive { margin-right: 8px; }
+  .durationHolder .switchActive:hover { cursor: unset; }
+}

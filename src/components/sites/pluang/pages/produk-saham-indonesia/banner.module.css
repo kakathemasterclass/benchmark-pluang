@@ -1,0 +1,37 @@
+.banner { width: 100%; background-image: url("/sites/pluang/pages/idss-banner-bg.webp"); background-size: cover; text-align: center; padding-bottom: 140px; position: relative; overflow: hidden; }
+.banner:before { content: ""; position: absolute; bottom: 0; left: 0; width: 100%; height: 60%; background: linear-gradient(180deg,transparent,#000 36%); z-index: 4; }
+.dektopBanner, .mobileBanner { width: 100%; padding: 110px 20px 0; display: flex; flex-direction: column; display: none; }
+.dektopBanner h1, .mobileBanner h1 { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #fff; padding: 0; margin: 0; }
+.dektopBanner p, .mobileBanner p { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); margin: 16px 0; color: #fff; padding: 0; }
+@media (max-width:900px) {
+  .dektopBanner p, .mobileBanner p { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-28); }
+}
+.dektopBanner img, .mobileBanner img { width: 100%; height: auto; }
+.bannerDownloadBtn { display: flex; justify-content: center; margin-top: 32px; margin-bottom: 60px; }
+.bannerDownloadBtn button { width: 170px; }
+.dektopBanner { width: 100%; display: flex; flex-direction: column; align-items: center; padding: 0; }
+.dektopBanner h1 { font-size: 72px; font-weight: var(--pl-font-weight-regular); line-height: 86px; }
+.dektopBanner p { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+.bannerImage { width: 100%; padding-top: 130px; }
+.bannerImage img { width: 100%; height: auto; }
+.bannerText { width: 70%; margin-top: -18%; text-align: center; z-index: 5; }
+.bannerDesktopDownloadBtn { display: flex; justify-content: center; margin-top: 24px; }
+.bannerDesktopDownloadBtn button { display: flex !important; width: 170px !important; background-color: #fff !important; color: #463cff !important; }
+.bannerDesktopDownloadBtn button:hover { background-color: #eef2ff !important; color: #463cff !important; }
+.bannerImageDesktop { display: block; }
+.bannerImageMobile { display: none; }
+@media (max-width:900px) {
+  .bannerText { width: 80%; padding: 0 20px; margin-top: -25%; }
+  .dektopBanner { padding: 0; }
+  .dektopBanner h1 { font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-52); }
+  .dektopBanner p { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-28); }
+  .bannerImageDesktop { display: none; }
+  .bannerImageMobile { display: block; }
+  .banner { padding-bottom: 140px; }
+}
+@media (max-width:600px) {
+  .mobileBanner { display: block; }
+  .dektopBanner { display: none; }
+  .banner { padding-bottom: 0; background-image: url("/sites/pluang/pages/idss-mobile-bg.webp"); }
+  .banner:before { height: 20%; background: linear-gradient(180deg,transparent,#000 60%); }
+}

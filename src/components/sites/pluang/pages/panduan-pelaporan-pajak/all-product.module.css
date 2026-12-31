@@ -1,0 +1,37 @@
+.heading { font-family: var(--font-family-display); margin-bottom: 26px; font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-52); }
+.tableHeader { border-bottom: 1px solid #e0e0e0; padding-top: 48px; padding-bottom: 24px; display: flex; }
+.headerLabel { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); width: 240px; color: #000; }
+@media (max-width:900px) {
+  .headerLabel { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}
+.productRow { border-bottom: 1px solid #e0e0e0; padding-top: 40px; padding-bottom: 40px; display: flex; align-items: center; }
+.productRow:last-child { padding-bottom: 0; border: none; }
+.productInfo { display: flex; align-items: center; width: 240px; }
+.productIcon { width: 64px; height: 64px; }
+.productName { margin-left: 16px; font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-semibold); line-height: 40px; color: #000; }
+.taxCell { width: 75%; }
+.taxPercentage { margin-bottom: 16px; font-weight: var(--pl-font-weight-semibold); }
+.taxDescription, .taxPercentage { display: block; font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); color: #000; }
+.taxDescription { font-weight: var(--pl-font-weight-regular); }
+.taxBold { font-weight: var(--pl-font-weight-semibold); }
+.descriptionList { margin: 0; }
+.descriptionList ul { margin: 0; padding-left: 20px; }
+.listTitle { display: block; }
+.listItem, .listTitle { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-24); color: #000; }
+.listItem { margin-bottom: 4px; }
+.listItem:last-child { margin-top: 0; }
+.footerNote { display: block; margin: 0; color: #6b7073; font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); }
+@media (max-width:900px) {
+  .footerNote { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}
+.footerNoteFirst { display: block; color: #6b7073; margin-top: 24px; font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); }
+@media (max-width:900px) {
+  .footerNoteFirst { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+  .productRow { flex-direction: column; align-items: normal; padding-top: 20px; padding-bottom: 20px; }
+  .taxCell { width: 100%; }
+  .productInfo { margin-bottom: 16px; }
+  .footerNoteFirst, .footerNote, .listItem, .listTitle, .taxBold, .taxDescription { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); color: #000; }
+  .heading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-36); }
+  .tableHeader { display: none; }
+  .productIcon { width: 48px; height: 48px; }
+}

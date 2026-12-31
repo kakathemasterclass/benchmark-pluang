@@ -1,0 +1,20 @@
+.academySection { width: 100%; background: transparent; }
+.accordion { box-shadow: none; background: transparent; min-height: auto; border: none; }
+.accordionSummary { display: flex; align-items: center; justify-content: space-between; min-height: auto; padding: 0; margin: 0; cursor: pointer; -webkit-user-select: none; -moz-user-select: none; user-select: none; background: transparent; border: none; outline: none; }
+.summaryContent { display: flex; flex-direction: row; flex-wrap: wrap; align-items: baseline; flex: 1 1; min-width: 0; background: transparent; }
+.captionText { color: var(--content-black); white-space: nowrap; margin-right: 4px; }
+.captionText { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); }
+.listArticleWrapper { flex: 1 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; background: transparent; }
+.listArticleWrapperHidden { display: none; background: transparent; }
+.listArticle { color: var(--primary-main); font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); }
+.expandIcon { display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; flex-shrink: 0; margin-left: 12px; transition: transform .15s cubic-bezier(.4,0,.2,1); transform: rotate(0deg); }
+.expandIcon svg { width: 24px; height: 24px; fill: var(--content-black); }
+.expandIconExpanded { display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; flex-shrink: 0; margin-left: 12px; transition: transform .15s cubic-bezier(.4,0,.2,1); transform: rotate(180deg); }
+.expandIconExpanded svg { width: 24px; height: 24px; fill: #6f6f6f; }
+.accordionDetails { max-height: 0; }
+.accordionDetailsExpanded, .accordionDetails { overflow: hidden; transition: max-height .3s cubic-bezier(.4,0,.2,1); padding: 0; background: transparent; }
+.accordionDetailsExpanded { max-height: 1000px; }
+.detailsInner { padding: 0; background: transparent; }
+.linksContainer { display: flex; flex-direction: column; margin-top: 8px; background: transparent; }
+.articleLink { color: var(--primary-main); font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); margin-bottom: 8px; text-decoration: none; }
+.articleLink:last-of-type { margin-bottom: 0; }

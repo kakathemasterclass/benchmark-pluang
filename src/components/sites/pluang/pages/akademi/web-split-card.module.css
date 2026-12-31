@@ -1,0 +1,18 @@
+.newsCardBox { display: flex; align-items: center; margin-bottom: 24px; }
+.newsCardBox:hover .newsTitle { color: var(--primary-main); }
+.contentItem { width: 79.17%; padding-right: 16px; }
+.tagDateContainer { display: flex; align-items: center; margin-bottom: 4px; }
+.tagItem { border-radius: 4px; border: 1px solid var(--content-40); margin-right: 8px; padding-left: 8px; padding-right: 8px; height: 22px; line-height: var(--pl-line-height-22); display: flex; align-items: center; }
+.tagText { color: var(--content-black); }
+.newsDateAlt, .tagText { font-size: var(--pl-font-size-12); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-18); }
+.newsDateAlt { color: var(--content-dark); }
+.newsTitle { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); font-weight: var(--pl-font-weight-regular); color: var(--content-black); overflow: hidden; }
+.imageItem { width: 20.83%; }
+.cardImage { width: 100%; object-fit: cover; border-radius: 4px; }
+.imageItem img { border-radius: 4px; }
+@media (max-width:900px) {
+  .contentItem { width: 70.83%; }
+  .imageItem { width: 29.17%; }
+  .newsDateAlt, .tagText { font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); }
+  .newsTitle { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}

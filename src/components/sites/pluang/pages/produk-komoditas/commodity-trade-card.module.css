@@ -1,0 +1,19 @@
+.container { flex-direction: row; width: 100%; margin-top: 35px; }
+.wrapperBody { max-width: 1160px !important; padding-right: 20px !important; padding-left: 20px !important; }
+.statsSection { width: 100%; }
+.statsTitle { color: #fff; margin: 0 0 24px; font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); font-family: var(--font-family-display); text-align: center; }
+.statsDescription { color: #fff; margin-bottom: 40px; font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); display: block; text-align: center; }
+.statsContainer { display: flex; flex-direction: row; gap: 48px; padding: 16px 0; }
+.statItem { text-align: center; }
+.statValue { margin-bottom: 8px; color: #fff; font-weight: var(--pl-font-weight-semibold); font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+.statDescription { color: #b3b3b3; font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); font-weight: var(--pl-font-weight-regular); }
+.tradeCard { display: flex; flex-direction: column; align-items: center; }
+.cardImage { margin-bottom: 24px; }
+@media (max-width:900px) {
+  .container { flex-direction: column; margin-top: 0; }
+  .statsSection { padding-top: 40px; padding-bottom: 0; }
+  .statsTitle { margin-bottom: 32px; font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .statsContainer { flex-direction: column; margin: 0; gap: 24px; }
+  .statItem { width: 100%; padding: 0; margin-bottom: 32px; }
+  .statDescription { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}

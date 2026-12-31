@@ -1,0 +1,21 @@
+.container { display: flex; align-items: center; max-width: 1440px; margin-left: auto; margin-right: auto; padding-left: 160px; padding-right: 160px; padding-top: 40px; }
+.blackBg { display: flex; justify-content: space-between; align-items: center; background-color: #0d121a; color: #fff; border-radius: 20px; overflow: hidden; gap: 32px; width: 100%; margin-top: -160px; background-image: url("/sites/pluang/pages/etfBackground.webp"); background-size: contain; background-repeat: no-repeat; background-position: 50%; }
+.leftContent { padding: 24px 20px 24px 50px; }
+.leftContent a { height: 52px; background-color: #d6ff00; display: inline-flex; color: #000; border-radius: 50px; font-weight: var(--pl-font-weight-regular); text-decoration: none; align-items: center; padding: 0 24px; }
+.leftContent a:hover { background-color: #b8eb00; }
+.title { display: block; font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-52); font-weight: var(--pl-font-weight-regular); color: #fff; margin: 0 0 16px; }
+.rightContent { display: flex; justify-content: center; }
+.rightContent img { height: 240px; object-fit: contain; }
+.rightContentMobile { display: none; }
+@media (max-width:1280px) {
+  .container { padding-left: 40px; padding-right: 40px; }
+}
+@media (max-width:900px) {
+  .container { padding-left: 40px; padding-right: 40px; }
+  .blackBg { flex-direction: column; background-size: cover; margin-top: -145px; position: relative; }
+  .leftContent { padding: 30px 20px; width: 100%; text-align: center; z-index: 2; }
+  .title { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .rightContent { display: none; }
+  .rightContentMobile { display: flex; position: absolute; top: 0; width: 100%; text-align: center; padding-top: 20px; z-index: 1; }
+  .rightContentMobile img { width: 70%; margin: 0 auto; }
+}

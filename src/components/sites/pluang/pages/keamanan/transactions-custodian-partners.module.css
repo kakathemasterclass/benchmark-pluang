@@ -1,0 +1,43 @@
+.wrapper { background-color: #eef2ff; }
+.heading { font-family: var(--font-family-display); font-size: 48px; font-weight: var(--pl-font-weight-medium); line-height: 56px; margin: 0 0 50px; }
+.headerRow { display: flex; border-bottom: 1px solid rgba(0,0,0,.12); padding: 12px 0; align-items: center; }
+.headerAssetType { flex: 0 0 25%; max-width: 25%; }
+.headerTransactions { flex: 0 0 33.333333%; max-width: 33.333333%; }
+.headerCustodian { flex: 0 0 41.666667%; max-width: 41.666667%; }
+.headerText { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); }
+@media (max-width:900px) {
+  .headerText { font-size: var(--pl-font-size-16); }
+}
+.assetRow { display: flex; border-bottom: 1px solid rgba(0,0,0,.12); padding: 12px 0; align-items: center; }
+.assetRow:last-child { border: none; }
+.assetTypeCol { flex: 0 0 25%; max-width: 25%; }
+.assetTypeContent { display: flex; align-items: center; }
+.assetTitleWrapper { width: 204px; padding-right: 40px; display: flex; }
+.assetTitle { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-22); margin-left: 16px; }
+.detailsCol { flex: 0 0 75%; max-width: 75%; }
+.detailsContent { display: flex; align-items: center; gap: 40px; }
+.detailItemTrans { flex: 0 0 41.666667%; max-width: 41.666667%; }
+.detailItemCust { flex: 0 0 58.333333%; max-width: 58.333333%; }
+.mobileTitle { display: none; }
+.mobileTitleText { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-20); }
+@media (max-width:900px) {
+  .mobileTitleText { font-size: var(--pl-font-size-16); }
+}
+.detailText { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); }
+.detailText a { color: #463cff; text-decoration: none; }
+@media (max-width:900px) {
+  .detailText { font-size: var(--pl-font-size-16); }
+  .wrapper { margin-top: 40px; }
+  .heading { margin-bottom: 16px; }
+  .assetRow { flex-direction: column; align-items: flex-start; }
+  .assetTypeCol { flex: 0 0 100%; max-width: 100%; width: 100%; }
+  .assetTypeContent { margin-bottom: 12px; }
+  .assetTitleWrapper { width: 245px; padding-right: 0; }
+  .assetTitle { margin-left: 12px; }
+  .detailsCol { flex: 0 0 100%; max-width: 100%; width: 100%; }
+  .detailsContent { flex-direction: column; gap: 12px; align-items: flex-start; }
+  .detailItemCust, .detailItemTrans { flex: 0 0 100%; max-width: 100%; width: 100%; }
+  .mobileTitle { display: block; }
+  .headerRow { display: none; }
+  .heading { font-size: var(--pl-font-size-28); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-32); }
+}

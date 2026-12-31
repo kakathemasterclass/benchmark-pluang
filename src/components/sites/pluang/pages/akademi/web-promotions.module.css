@@ -1,0 +1,22 @@
+.titleWrapper { width: 100%; margin-top: 40px; margin-bottom: 16px; }
+.blogCard:last-of-type { padding-right: 32px; }
+.blogsContainer { display: flex; flex-wrap: nowrap; gap: 12px; overflow: auto; }
+.blogsContainer::-webkit-scrollbar { display: none; }
+.blogCardAlt { position: relative; }
+.blogCardWrapper { max-width: 240px; width: 240px; }
+.seeMoreWrapper { width: 100%; margin-top: 32px; display: none; justify-content: center; }
+.seeMoreWrapper a { height: 36px; padding-left: 16px; padding-right: 16px; border: 1px solid var(--primary-main); border-radius: 25px; display: flex; align-items: center; text-decoration: none; color: var(--primary-main); }
+.seeMoreWrapper a:hover { background-color: var(--lightblue); }
+@media (max-width:899px) {
+  .seeMoreWrapper { display: flex; }
+}
+@media (min-width:600px) {
+  .seeMoreWrapper a { height: 48px; }
+}
+@media (min-width:900px) {
+  .titleWrapper { margin-top: 20px; }
+  .blogCard:last-of-type { padding-right: 48px; }
+  .blogsContainer { gap: 16px; }
+  .blogCardWrapper { max-width: 268px; width: 268px; }
+  .seeMoreWrapper a { height: 53px; padding-left: 24px; padding-right: 24px; }
+}

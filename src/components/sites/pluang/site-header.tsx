@@ -8,6 +8,7 @@ import { AssetImage } from "./asset-image";
 import { ButtonArrowIcon, ChevronIcon, FlagEnIcon, FlagIdIcon, LogoIcon, MenuDotsIcon, ScanIcon } from "./icons";
 import { APP_URL, TRADE_URL, sourceUrl } from "./links";
 import { NAV_ITEMS, type NavEntry, type NavGroup } from "./nav-content";
+import { PageLink } from "./shared/page-link";
 import styles from "./header.module.css";
 
 function MenuEntry({ entry }: { entry: NavEntry }) {
@@ -28,9 +29,9 @@ function MenuEntry({ entry }: { entry: NavEntry }) {
   );
   if (!entry.path) return <div className={cn(styles.entry, styles.upcoming)}>{content}</div>;
   return (
-    <a href={sourceUrl(entry.path)} className={styles.entry}>
+    <PageLink href={entry.path} className={styles.entry}>
       {content}
-    </a>
+    </PageLink>
   );
 }
 
@@ -90,7 +91,15 @@ function ScanQr() {
   );
 }
 
-export function SiteHeader() {
+/** "dark": over dark pages. "overlay": over a coloured hero, light panels. "solid": white bar. */
+export type HeaderTheme = "dark" | "overlay" | "solid";
+
+interface SiteHeaderProps {
+  theme?: HeaderTheme;
+  language?: boolean;
+}
+
+export function SiteHeader({ theme = "dark", language = true }: SiteHeaderProps) {
   const [scrolled, setScrolled] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const [drawerOpen, setDrawerOpen] = useState(false);
@@ -131,6 +140,8 @@ export function SiteHeader() {
   return (
     <header
       className={cn(styles.shell, (scrolled || drawerOpen) && styles.scrolled)}
+      data-theme={theme}
+      data-opaque={!language || undefined}
       onMouseLeave={() => setOpenMenu(null)}
     >
       <div className={styles.desktop}>
@@ -141,9 +152,9 @@ export function SiteHeader() {
           <nav className={styles.items} aria-label="Utama">
             {NAV_ITEMS.map((item) =>
               item.kind === "link" ? (
-                <a key={item.label} href={sourceUrl(item.path)} className={styles.link} onMouseEnter={() => setOpenMenu(null)}>
+                <PageLink key={item.label} href={item.path} className={styles.link} onMouseEnter={() => setOpenMenu(null)}>
                   {item.label}
-                </a>
+                </PageLink>
               ) : (
                 <button
                   key={item.id}
@@ -164,12 +175,12 @@ export function SiteHeader() {
                 </button>
               ),
             )}
-            <a href={sourceUrl("/pluang-plus")} className={styles.plus} onMouseEnter={() => setOpenMenu(null)}>
+            <PageLink href="/pluang-plus" className={styles.plus} onMouseEnter={() => setOpenMenu(null)}>
               Pluang+
-            </a>
+            </PageLink>
           </nav>
           <div className={styles.actions}>
-            <LanguageLink />
+            {language && <LanguageLink />}
             <ScanQr />
             <a href={TRADE_URL} target="_blank" rel="noreferrer" className={styles.trade}>
               Trading di Web
@@ -186,9 +197,9 @@ export function SiteHeader() {
           {NAV_ITEMS.map((item) => {
             if (item.kind === "link") {
               return (
-                <a key={item.label} href={sourceUrl(item.path)} className={styles.drawerRow}>
+                <PageLink key={item.label} href={item.path} className={styles.drawerRow}>
                   {item.label}
-                </a>
+                </PageLink>
               );
             }
             const expanded = openSection === item.id;
@@ -212,9 +223,9 @@ export function SiteHeader() {
               </div>
             );
           })}
-          <a href={sourceUrl("/pluang-plus")} className={styles.drawerRow}>
+          <PageLink href="/pluang-plus" className={styles.drawerRow}>
             Pluang+
-          </a>
+          </PageLink>
           <a href={APP_URL} target="_blank" rel="noreferrer" className={styles.download}>
             Download Aplikasi
             <ButtonArrowIcon />
@@ -226,7 +237,7 @@ export function SiteHeader() {
           <LogoIcon className={styles.logo} />
         </Link>
         <div className={styles.actions}>
-          <LanguageLink />
+          {language && <LanguageLink />}
           <a href={TRADE_URL} target="_blank" rel="noreferrer" className={styles.trade}>
             Trading di Web
           </a>

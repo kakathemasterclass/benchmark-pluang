@@ -1,0 +1,26 @@
+.heading { font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); font-family: var(--font-family-display); line-height: var(--pl-line-height-52); text-align: center; color: #dcbe91; }
+.founder { width: 100%; display: flex; margin-top: 72px; justify-content: space-between; }
+.founder .founderSectionTwo { width: 33.66%; justify-content: flex-end; text-align: right; letter-spacing: 0; }
+.founder .founderSectionOne { width: 68%; display: flex; align-items: center; letter-spacing: 0; }
+.founder .founderOneContaint, .founder .founderTwoContaint { width: 360px; color: #fff; font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); letter-spacing: 0; }
+.founder .founderTwoContaint { text-align: right; }
+.founder .founderName { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-26); color: #fff; margin-top: 40px; }
+.founder .founderName span { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); display: block; }
+.founder .founderPic { padding: 0 60px; overflow: hidden; }
+.founder .founderPic img { border-radius: 25px; }
+.founder .lineSection { display: none; }
+.verticlLineSection { width: 100%; display: flex; justify-content: center; padding: 60px 0; }
+.verticlLine { background: linear-gradient(90deg,#000,#dcbe91 50.35%,#000); width: 100px; height: 1px; rotate: 90deg; }
+@media (max-width:900px) {
+  .heading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .founder { margin-top: 52px; flex-direction: column; }
+  .founder .founderSectionOne { flex-direction: column-reverse; width: 100%; }
+  .founder .founderSectionTwo { width: 100%; text-align: center; }
+  .founder .founderOneContaint, .founder .founderTwoContaint { width: 100%; text-align: center; font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .founder .founderTwoContaint { margin-top: 24px; }
+  .founder .founderName { margin: 24px 0; font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .founder .founderName span { font-size: var(--pl-font-size-14); }
+  .founder .lineSection { width: 100%; display: flex; justify-content: center; margin: 20px 0; }
+  .founder .lineSection .horizontalLine { background: linear-gradient(90deg,#000,#dcbe91 50.35%,#000); height: 1px; width: 100px; }
+  .founder .founderPic { margin-bottom: 14px; }
+}

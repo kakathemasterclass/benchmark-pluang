@@ -1,6 +1,6 @@
 import { AssetImage } from "./asset-image";
 import { ArrowIcon, CheckIcon } from "./icons";
-import { sourceUrl } from "./links";
+import { PageLink } from "./shared/page-link";
 import { ShaderCanvas } from "./shader-canvas";
 import { FEE_THREADS } from "./shaders";
 import styles from "./trust-sections.module.css";
@@ -53,9 +53,9 @@ export function ExclusiveBenefits() {
               </li>
             ))}
           </ul>
-          <a href={sourceUrl("/pluang-plus")} className={styles.button}>
+          <PageLink href="/pluang-plus" className={styles.button}>
             Pelajari tentang Pluang+
-          </a>
+          </PageLink>
         </div>
       </div>
     </section>
@@ -73,10 +73,10 @@ export function TransparentFees() {
           dan kompetitif
         </h2>
         <p>Tanpa biaya tersembunyi. Pengguna baru dapat menikmati biaya transaksi 0%.</p>
-        <a href={sourceUrl("/biaya")} className={styles.link}>
+        <PageLink href="/biaya" className={styles.link}>
           Pelajari lebih lanjut
           <ArrowIcon />
-        </a>
+        </PageLink>
       </div>
     </section>
   );
@@ -101,9 +101,9 @@ export function MoneyProtected() {
             </li>
           ))}
         </ul>
-        <a href={sourceUrl("/keamanan")} className={styles.button}>
+        <PageLink href="/keamanan" className={styles.button}>
           Pelajari Tentang Keamanan Kami
-        </a>
+        </PageLink>
       </div>
     </section>
   );

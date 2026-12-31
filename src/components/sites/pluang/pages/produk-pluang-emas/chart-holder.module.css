@@ -1,0 +1,9 @@
+.chartContainer { height: 420px; border-radius: 12px; padding: 16px 40px; position: relative; }
+.durationContainer { display: flex; align-items: center; justify-content: space-between; }
+@media (max-width:900px) {
+  .chartContainer { height: 400px; margin: 12px 0; padding: 12px; }
+}
+@media (max-width:600px) {
+  .chartContainer { height: 280px; padding: 0 12px; border: none; width: 100%; }
+  .durationContainer { flex-direction: column; }
+}

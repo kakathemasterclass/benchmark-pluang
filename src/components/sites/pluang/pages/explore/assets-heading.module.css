@@ -1,0 +1,6 @@
+.assetsHeadingContainer { display: flex; flex-wrap: nowrap; align-items: center; gap: 12px; }
+.pageTitle { margin: 0; font-size: var(--pl-font-size-20); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-28); }
+.pageDescription { margin: 8px 0 0; font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-ratio-1-5); color: #6f6f6f; }
+@media (max-width:900px) {
+  .pageDescription { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}

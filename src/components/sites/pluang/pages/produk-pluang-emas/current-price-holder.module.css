@@ -1,0 +1,29 @@
+.currentPriceHolder { padding: 8px 40px 0; display: flex; align-items: center; justify-content: space-between; min-height: 48px; }
+.currentPriceHolder .priceContainer { width: 100%; display: flex; flex-direction: row; gap: 16px; align-items: center; }
+.currentPriceHolder .currentPrice, .currentPriceHolder .goldWeight { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); font-weight: var(--pl-font-weight-semibold); }
+.currentPriceHolder .goldWeight { margin-left: 2px; }
+@media (max-width:900px) {
+  .currentPriceHolder .goldWeight { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-30); }
+}
+.currentPriceHolder .singlePriceContainer { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); display: flex; }
+.currentPriceHolder .singlePriceContainer .durationTitle { margin-left: 4px; color: #000; }
+.currentPriceHolder .singlePriceContainer .profitText { color: #00c333; }
+.currentPriceHolder .singlePriceContainer .lossText { color: #ff4c25; }
+@media (max-width:900px) {
+  .currentPriceHolder .singlePriceContainer { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}
+.priceSection { width: 100%; display: flex; }
+.priceSection>*+* { margin-left: 16px; }
+@media (max-width:900px) {
+  .currentPriceHolder { padding: 12px 16px 0; }
+  .currentPriceHolder .currentPrice { font-size: var(--pl-font-size-20); }
+}
+@media (max-width:600px) {
+  .currentPriceHolder { padding: 8px 16px 0; align-items: end; }
+  .priceContainer { flex-direction: column; align-items: flex-start !important; }
+  .priceContainer .priceSection { flex-direction: column; align-items: flex-start; margin-left: 0; }
+  .priceContainer .priceSection>*+* { margin-left: 0; margin-top: 0; }
+  .currentPriceHolder { min-height: 74px; }
+  .currentPriceHolder .priceContainer { flex-direction: column; gap: 0; }
+  .singlePriceContainer { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}

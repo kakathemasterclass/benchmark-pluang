@@ -1,0 +1,13 @@
+.smallSteps { text-align: center; padding: 30px 0 40px; }
+.smallSteps .heading { font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #dcbe91; font-family: var(--font-family-display); }
+.smallSteps .description { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); color: #fff; margin-top: 32px; }
+.smallStepsBanner { text-align: center; }
+.smallStepsBanner .img { width: 100%; height: auto; object-fit: contain; }
+.gradientBackground { position: relative; width: 100%; }
+.gradientBackground:before { content: ""; background: #000; background: linear-gradient(1turn,rgba(0,0,0,.93),transparent); height: 50px; position: absolute; top: -50px; left: 0; width: 100%; z-index: 99; }
+@media (max-width:900px) {
+  .smallSteps { padding: 0 0 32px; }
+  .smallSteps .heading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .smallSteps .description { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); padding: 0; margin-top: 12px; }
+}
+.stepSection { padding-top: 0; }

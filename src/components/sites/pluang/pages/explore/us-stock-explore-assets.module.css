@@ -1,0 +1,59 @@
+.container { padding-right: 40px; }
+.tableContainer { width: 100%; overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; }
+.tableHeader { font-size: var(--pl-font-size-12); font-weight: var(--pl-font-weight-regular); line-height: 1.429; color: #666; padding: 16px 0 8px; border: none; text-align: left; }
+.tableBody td { border-bottom: 1px solid #e0e0e0; padding: 0; font-size: var(--pl-font-size-16); line-height: 1.429; font-weight: var(--pl-font-weight-regular); color: #1a1a1a; }
+.tableBody td a { display: block; all: unset; cursor: pointer; }
+.tableRow { cursor: pointer; }
+.tableRow:hover { background-color: #f0f7ff; border-radius: 12px; }
+.nameCell { width: 266px; }
+.assetInfo { display: flex; align-items: center; gap: 16px; flex-wrap: nowrap; padding: 12px 0; }
+.avatar { width: 40px; height: 40px; border-radius: 50%; background-color: #9e9e9e; object-fit: cover; }
+.assetDetails { display: flex; flex-direction: column; width: 140px; }
+.assetSymbol { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); line-height: 1.429; color: #1a1a1a; }
+.assetName { font-size: var(--pl-font-size-14); color: #666; width: 140px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.priceCell { width: 170px; }
+.priceCellDesktopOnly { display: table-cell; text-align: left; }
+.priceText { font-size: var(--pl-font-size-16); padding: 12px 0; }
+@media (max-width:900px) {
+  .priceText { font-size: var(--pl-font-size-14); }
+}
+.priceMobileWrapper { display: none; text-align: right; padding: 12px 0; }
+.percentageContent { display: flex; align-items: center; justify-content: flex-start; padding: 12px 0; }
+.red { color: red; }
+.marketCapCell { width: 120px; display: table-cell; }
+.marketCapWrapper { display: flex; align-items: center; padding: 12px 0; gap: 16px; }
+.marketCapText { font-size: var(--pl-font-size-16); }
+@media (max-width:900px) {
+  .marketCapText { font-size: var(--pl-font-size-14); }
+}
+.chartCell { width: 94px; display: table-cell; }
+.sparklineMobile { display: none; }
+.buyCell { width: 124px; padding: 0; text-align: right; display: table-cell; }
+.priceDesktopHeader { display: table-cell; text-align: left; }
+.priceMobileHeader { display: none; text-align: right; }
+.changesCell { display: table-cell; }
+@media (max-width:1200px) {
+  .chartCell { display: none; }
+}
+@media (max-width:900px) {
+  .container { padding-right: 16px; }
+  .tableHeader { font-size: var(--pl-font-size-12); display: none; }
+  .tableBody td { font-size: var(--pl-font-size-14); }
+  .nameCell { width: auto; }
+  .assetDetails, .assetName { width: 80px; }
+  .buyCell, .changesCell, .priceCellDesktopOnly { display: none; }
+  .sparklineMobile { display: table-cell; }
+  .priceMobileWrapper { display: block; padding: 0; }
+  .priceMobileHeader { display: table-cell; display: none; }
+  .priceDesktopHeader { display: none; }
+  .percentageContent { justify-content: flex-end; padding: 0; }
+}
+@media (max-width:600px) {
+  .container { padding-right: 0; }
+  .priceCell { width: auto; }
+  .marketCapWrapper { justify-content: flex-end; }
+  .marketCapMobile { display: none; }
+  .marketCapCell { width: auto; }
+  .tableContainer { margin-top: 20px; }
+}

@@ -1,0 +1,21 @@
+.imgBox img { border-radius: 8px; }
+.imageWrapper { position: relative; }
+.topContainer { position: absolute; top: 8px; left: 8px; display: flex; flex-direction: row; }
+.levelItem { width: 50%; }
+.levelWrapper { display: flex; justify-content: space-between; width: auto; }
+.classTag { border-radius: 4px; padding-left: 8px; padding-right: 8px; text-align: center; height: 22px; display: flex; align-items: center; justify-content: center; }
+.beginnerLevel { border-color: #bceebf; background-color: #d8f4d1; }
+.beginnerLevel span { color: #1fc62a; line-height: var(--pl-line-height-20); }
+.contentWrapper { margin-top: 4px; display: flex; flex-direction: column; }
+.contentWrapper:hover .newsTitle { color: var(--primary-main); }
+.newsTitle { line-height: var(--pl-line-height-24); color: var(--content-black); font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); }
+.articleCount { font-size: var(--pl-font-size-14); color: var(--content-black); }
+.articleCount, .levelText { font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); }
+.levelText { text-transform: capitalize; font-size: var(--pl-font-size-12); }
+@media (min-width:900px) {
+  .levelText { line-height: var(--pl-line-height-16); }
+}
+@media (max-width:900px) {
+  .classTag { height: 20px; }
+  .beginnerLevel span { line-height: var(--pl-line-height-18); }
+}

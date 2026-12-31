@@ -1,0 +1,40 @@
+.container { padding-top: 80px; position: relative; border-top: 1px solid #e6e9e8; border-bottom: 1px solid #e6e9e8; }
+.backgroundWrapper { position: absolute; top: 40%; left: 0; right: 0; z-index: -1; }
+.backgroundImage { position: relative; width: auto; min-height: 200px; z-index: 99; overflow: hidden; margin-left: 0; background-position: 50%; background-size: cover; background-repeat: no-repeat; }
+.innerContainer { max-width: 1400px; margin: 0 auto; padding-left: 160px; padding-right: 160px; }
+.titleWrapper { text-align: center; }
+.title { font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-ratio-1-2); font-weight: var(--pl-font-weight-semibold); margin: 0; font-family: var(--font-family-display); }
+.desktopGrid { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; }
+.cardWrapper { position: relative; width: calc(25% - 18px); margin: 0; }
+.card { padding: 32px 24px; border-radius: 12px; border: 1px solid #e6e9e8; background-color: #fff; min-height: 412px; position: relative; transition: border-color .3s ease-in-out,background-color .3s ease-in-out; pointer-events: none; }
+.cardContent { position: relative; }
+.cardDescription { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+.cardImageWrapper { width: calc(100% - 64px); position: absolute; bottom: 32px; }
+.cardImage { margin-top: 16px; height: 180px; width: 264px; margin-left: auto; margin-right: auto; display: block; max-width: 100%; object-fit: contain; }
+.mobileScrollContainer { margin-top: 100px; padding-left: 104px; overflow: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; -ms-overflow-style: none; display: none; }
+.mobileScrollContainer::-webkit-scrollbar { display: none; }
+.mobileScrollWrapper { display: flex; flex-wrap: nowrap; gap: 24px; }
+.mobileCardWrapper { position: relative; flex-shrink: 0; }
+.mobileCardWrapper:last-child { padding-right: 24px; }
+.mobileCard { padding: 32px 24px; border-radius: 12px; border: 1px solid #e6e9e8; background-color: #fff; width: 280px; min-height: 412px; position: relative; transition: border-color .3s ease-in-out,background-color .3s ease-in-out; pointer-events: auto; }
+.mobileCardWrapper:hover .mobileCard { border-color: #06f; background-color: #f5f9ff; }
+@media (max-width:900px) {
+  .wraper { padding: 0 20px; }
+  .container { padding-top: 40px; padding-bottom: 40px; }
+  .backgroundImage { min-height: 150px; }
+  .innerContainer { padding-left: 20px; padding-right: 20px; }
+  .title { font-size: var(--pl-font-size-32); }
+  .mobileScrollContainer { margin-top: 32px; padding-left: 24px; }
+  .mobileScrollWrapper { gap: 16px; }
+  .mobileCard { padding: 24px 16px; width: 240px; min-height: 300px; }
+  .mobileCardWrapper:last-child { padding-right: 24px; }
+  .cardDescription { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .cardImage { height: 140px; width: auto; max-width: 100%; }
+  .cardImageWrapper { width: auto; }
+  .backgroundImage { min-height: 100px; }
+  .mobileScrollContainer { display: block; }
+  .desktopGrid { display: none; }
+}
+@media (max-width:600px) {
+  .backgroundImage { min-height: 100px; }
+}

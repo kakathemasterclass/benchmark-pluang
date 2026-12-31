@@ -1,0 +1,16 @@
+.containerMaxWidth { max-width: 100%; margin: 0 auto; padding-left: 0; padding-right: 0; padding-top: 0; }
+.academyCardSlide { margin-bottom: 60px; }
+.titleWrapper { padding-left: 20px; padding-right: 20px; }
+.scrollContainer { padding-left: 20px; padding-right: 20px; overflow: auto; }
+.scrollContainer::-webkit-scrollbar { display: none; }
+.coursesContainer { display: flex; flex-wrap: nowrap; padding-top: 32px; gap: 12px; }
+.courseItem { position: relative; }
+.courseLink { text-decoration: none; }
+.courseCardWrapper { max-width: 240px; width: 240px; }
+@media (min-width:900px) {
+  .containerMaxWidth { max-width: 1160px; }
+  .academyCardSlide { margin-bottom: 120px; }
+  .scrollContainer, .titleWrapper { padding-left: 20px; padding-right: 20px; }
+  .coursesContainer { gap: 16px; justify-content: center; }
+  .courseCardWrapper { max-width: 268px; width: 268px; }
+}

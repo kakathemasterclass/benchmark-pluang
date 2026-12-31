@@ -1,0 +1,29 @@
+.heading { margin: 0; font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); text-align: center; font-family: var(--font-family-display); }
+.container { width: 100%; display: flex; align-items: center; margin-top: 24px; }
+.container .whyInvestPoint { width: auto; margin-left: 48px; }
+.container .point { display: flex; border-bottom: 1px solid #e6e9e8; padding-bottom: 48px; margin-bottom: 48px; align-items: center; }
+.container .point .iconArea { width: 88px; }
+.container .point .description { width: -12px; margin-left: 24px; }
+.container .point .description .descriptionText { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-24); color: #7e8288; }
+.container .point .description .descriptionText a { color: #463cff; text-decoration: none; }
+@media (max-width:900px) {
+  .container .point .description .descriptionText { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+}
+.container .point .description .title { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-26); display: block; color: #000; }
+@media (max-width:900px) {
+  .container .point .description .title { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-28); }
+}
+.container .point:last-child { border-bottom: 0 !important; padding-bottom: 0 !important; }
+.mainContainer { padding-top: 80px; }
+@media (max-width:900px) {
+  .heading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .container { margin-top: 40px; flex-direction: column-reverse; }
+  .container .whyInvestPoint { margin-left: 0; }
+  .container .point { border-bottom: none; padding-bottom: 0; margin-bottom: 40px; flex-direction: column; text-align: center; align-items: center; }
+  .container .point .description { margin-left: 0; }
+  .container .point:last-child { margin-bottom: 40px; border-bottom: 0; padding-bottom: 0; }
+  .mainContainer { padding-top: 60px; padding-bottom: 40px; }
+}
+@media (max-width:600px) {
+  .investImage { width: 250px; height: auto; }
+}

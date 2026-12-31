@@ -1,0 +1,12 @@
+.wrap { display: flex; flex-direction: column; gap: 4px; }
+.label { margin: 0; font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); color: var(--chat-text-muted); }
+.grid { display: grid; grid-template-columns: 1fr 1fr; grid-gap: 8px; gap: 8px; }
+.icon { display: flex; flex: none; width: 24px; height: 24px; }
+.tile { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; padding: 12px; border-radius: 8px; border: 1px solid var(--chat-border); background: var(--chat-card); color: var(--chat-text); font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-20); text-align: left; cursor: pointer; }
+.tile:hover { border-color: var(--chat-border-strong); }
+@media (min-width:901px) {
+  .wrap { gap: 8px; }
+  .label { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+  .grid { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; }
+  .tile { flex-direction: row; align-items: center; padding: 20px 16px; font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}

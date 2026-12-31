@@ -1,0 +1,2 @@
+.changePositive { color: var(--color-success-main); }
+.changeNegative { color: var(--danger-main,#ff504b); }

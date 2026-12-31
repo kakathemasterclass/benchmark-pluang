@@ -1,0 +1,21 @@
+.accordionWrapper { width: 100%; }
+.accordion { border-bottom: 1px solid #e0e0e0; overflow: hidden; background-color: #fff; transition: box-shadow .3s ease; }
+.accordionHeader { width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 16px 0; background: transparent; border: none; cursor: pointer; text-align: left; transition: background-color .2s ease; outline: none; -webkit-tap-highlight-color: rgba(0,0,0,0); }
+.accordionHeader:focus { outline: none; }
+.accordionHeader:focus-visible { outline: 2px solid #1976d2; outline-offset: 2px; }
+.accordionTitle { margin: 0; font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); color: #000; line-height: var(--pl-line-height-26); padding-right: 16px; }
+.accordionIcon { display: flex; align-items: center; justify-content: center; transition: transform .3s ease; flex-shrink: 0; }
+.accordionIcon.expanded { transform: rotate(180deg); }
+.accordionContent { overflow: hidden; transition: height .4s cubic-bezier(.4,0,.2,1),opacity .3s ease; opacity: 0; will-change: height,opacity; }
+.accordionContent.expanded { opacity: 1; }
+.accordionDetails { padding: 0 20px 16px 0; margin: 0; font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); color: #6f6f6f; line-height: var(--pl-line-height-24); }
+.accordionDetails a { color: var(--primary-main); text-decoration: none; }
+.accordionDetails a:hover { text-decoration: underline; }
+.accordionDetails strong { font-weight: var(--pl-font-weight-semibold); color: #333; }
+.accordionDetails ol, .accordionDetails ul { margin: 8px 0; padding-left: 20px; }
+.accordionDetails li { margin: 4px 0; }
+@media (max-width:900px) {
+  .accordionHeader { padding: 12px 0; }
+  .accordionTitle { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+  .accordionDetails { padding-bottom: 14px; font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}

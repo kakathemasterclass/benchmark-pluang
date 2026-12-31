@@ -1,0 +1,16 @@
+.linkWrapperContainer a, .linkWrapper a { text-decoration: none; }
+.downloadButtonMobile { height: 52px; box-shadow: none; padding-left: 24px; padding-right: 24px; margin-right: 16px; background-color: #fff !important; color: #463cff !important; border: 1px solid #fff !important; border-radius: 50px; }
+.downloadButtonMobile:hover { background-color: #eef2ff; border-color: #eef2ff; box-shadow: none !important; color: inherit !important; }
+.downloadButtonDesktop { height: 52px; color: #fff !important; border: 1px solid #fff !important; background: transparent !important; }
+.downloadButtonDesktop:hover { background: transparent !important; border: 1px solid var(--primary-background) !important; color: var(--primary-background) !important; }
+.downloadButtonDesktop { display: block !important; }
+.downloadButtonMobileLink { display: none !important; }
+@media (max-width:600px) {
+  .container { width: 100%; }
+  .downloadButtonMobile { width: 100%; box-shadow: none !important; color: #463cff; margin-right: 0; }
+  .linkWrapper { width: 100%; }
+  .downloadButtonDesktop { display: none !important; }
+  .downloadButtonMobileLink { display: block !important; }
+  .outlineBtn { background: transparent !important; border: 1px solid var(--content-white) !important; color: var(--content-white) !important; padding: 6px 16px; border-radius: 32px; height: 52px; font-size: var(--pl-font-size-16) !important; line-height: var(--pl-line-height-24) !important; }
+  .outlineBtn:hover { background: transparent !important; border: 1px solid var(--primary-background) !important; color: var(--primary-background) !important; }
+}

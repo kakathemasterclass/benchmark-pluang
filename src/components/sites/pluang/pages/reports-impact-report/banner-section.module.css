@@ -1,0 +1,15 @@
+.banner { text-align: center; position: relative; padding-top: 90px; width: 100%; background: url("/sites/pluang/pages/impactBannerBg.webp") no-repeat 50%/cover; background-position: 50% 110%; padding-bottom: 130px; }
+.banner .bannerContainer { padding-bottom: 60px; }
+.banner .title { font-size: var(--pl-font-size-28); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-38); color: gray; }
+.banner .heading { font-size: 72px; font-weight: var(--pl-font-weight-regular); line-height: 86px; color: #dcbe91; font-family: var(--font-family-display); margin: 20px 0; }
+.banner .description { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); color: #fff; margin-bottom: 20px; }
+.banner .note { font-size: var(--pl-font-size-12); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-18); color: #b3b3b3; }
+.banner .btnView a { width: auto; padding: 13px 24px 15px; background-color: #cefe06; border-radius: 100px; margin-top: 40px; display: inline-block; font-size: var(--pl-font-size-16); color: #000; }
+.viewBtn { background-color: transparent !important; padding: 0 !important; color: #000 !important; outline: 0 !important; border: none; cursor: pointer; font-size: var(--pl-font-size-16) !important; line-height: var(--pl-line-height-24) !important; }
+@media (max-width:900px) {
+  .banner { padding-top: 40px; }
+  .banner .title { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-28); }
+  .banner .heading { margin: 8px 0; font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-52); }
+  .banner .description { margin-bottom: 8px; font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .banner .note { font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); }
+}

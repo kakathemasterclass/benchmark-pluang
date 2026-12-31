@@ -1,0 +1,3 @@
+.assetBuyButton { border-radius: 48px; padding: 13px 24px 15px; text-transform: capitalize; font-size: var(--pl-font-size-14); box-shadow: none; width: auto; color: #fff; font-weight: var(--pl-font-weight-regular); cursor: pointer; background-color: #463cff; transition: background-color .2s ease,opacity .2s ease; border: 0; }
+.assetBuyButton:active:not(:disabled), .assetBuyButton:hover:not(:disabled) { background-color: #342dbf; }
+.assetBuyButton:disabled { cursor: not-allowed; opacity: .6; }

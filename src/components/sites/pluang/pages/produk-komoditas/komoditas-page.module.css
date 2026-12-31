@@ -1,0 +1,33 @@
+.komoditasContainer { background-color: #000; }
+.bannerBackgroundColor { padding-bottom: 0 !important; }
+.bannerContentSection { width: 48% !important; }
+.bannerContentSection h1 span { background: linear-gradient(90deg,#463cff,#fff); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; display: inline-block; font-family: var(--font-family-display); }
+.bannerContentSection p { margin-top: 12px; margin-bottom: 40px; font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); color: #fff; }
+.bannerImageSection { width: 52% !important; line-height: 0; justify-content: center; display: flex; }
+.regulatedBox { margin-top: 40px; }
+.regulatedBox img { width: auto; height: 36px; }
+.licenseTitle { color: #b3b3b3; margin-bottom: 16px; font-size: var(--pl-font-size-12); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-18); }
+.whiteColor { color: #fff !important; background-color: #000 !important; }
+.termsApply { color: #fff; font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-ratio-1-5); margin-top: -22px; margin-bottom: 40px; }
+.termsApply a { color: #cefe06; }
+.cciHeroContainer { padding-top: 0 !important; }
+.neonTradeBtn, .tradeBtnMobile { background-color: #cefe06 !important; color: #000 !important; border: 1px solid #cefe06 !important; height: 52px !important; padding: 0 24px !important; }
+.neonTradeBtn svg, .tradeBtnMobile svg { filter: invert(1) brightness(0); margin-left: 4px; }
+.cardWrapper:hover { border: 1px solid #fff !important; background: #131415 !important; }
+.cardWrapper:hover .cardTitle { color: #fff !important; }
+@media (max-width:999px) {
+  .bannerContentSection, .bannerImageSection { width: 100% !important; }
+  .cciHeroContainer { padding-top: 40px !important; }
+}
+@media (max-width:900px) {
+  .regulatedBox { margin-top: 32px; }
+  .regulatedBox img { height: 28px; }
+  .licenseTitle { margin-bottom: 20px; }
+  .bannerImageSection img { width: 360px; height: auto; }
+  .termsApply { margin-bottom: 24px; }
+  .articleContainer { padding-left: 0; padding-right: 0; }
+  .articleContainer button { background-color: transparent !important; }
+}
+@media (max-width:600px) {
+  .neonTradeBtn { display: none !important; }
+}

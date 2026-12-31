@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import { AssetImage } from "./asset-image";
 import { ArrowIcon, SliderCaretIcon } from "./icons";
-import { sourceUrl } from "./links";
+import { PageLink } from "./shared/page-link";
 import styles from "./start-trading.module.css";
 
 const STEPS = [
@@ -51,7 +51,7 @@ export function StartTrading() {
           </div>
           <div className={styles.steps} onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)}>
             {STEPS.map((step, index) => (
-              <a key={step.title} href={sourceUrl(step.path)} className={cn(styles.step, index === active && styles.active)}>
+              <PageLink key={step.title} href={step.path} className={cn(styles.step, index === active && styles.active)}>
                 {index === active && (
                   <span className={cn(styles.progress, (!visible || hovered) && styles.paused)} onAnimationEnd={() => move(1)} />
                 )}
@@ -65,7 +65,7 @@ export function StartTrading() {
                   <div className={styles.description}>{step.description}</div>
                 </div>
                 {index === active && <ArrowIcon className={styles.go} />}
-              </a>
+              </PageLink>
             ))}
           </div>
         </div>

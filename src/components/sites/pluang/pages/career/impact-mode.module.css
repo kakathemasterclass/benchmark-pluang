@@ -1,0 +1,27 @@
+.impactWrapper { width: 100%; }
+.impactHeader { padding-left: 160px; padding-right: 160px; }
+.heading { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #000; margin-bottom: 16px; }
+.description { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); color: #000; margin-top: 16px; display: block; }
+.tabsWrapper { width: 100%; margin-top: 32px; padding-left: 160px; padding-right: 160px; }
+.tabsWrapper :global(.MuiTabs-flexContainer) { padding-left: 0 !important; padding-right: 0 !important; }
+.impactGrid { display: flex; text-align: center; }
+.impactItem { flex-basis: 25%; max-width: 25%; padding-left: 16px; padding-right: 16px; box-sizing: border-box; }
+.impactText { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: 1.429; color: #000; display: block; margin-top: 16px; }
+.impactText span { font-weight: var(--pl-font-weight-semibold); }
+@media (max-width:900px) {
+  .impactHeader { padding-left: 20px; padding-right: 20px; }
+  .heading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-36); }
+  .description { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .tabsWrapper { padding-left: 0; padding-right: 20px; }
+}
+@media (max-width:600px) {
+  .heading { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-38); }
+  .description { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .impactGrid { margin-bottom: 0; text-align: left; flex-direction: column; }
+  .impactItem { padding-left: 0; padding-right: 0; flex-basis: 100%; max-width: 100%; margin-top: 32px; }
+  .impactItem:first-child { margin-top: 0; }
+  .impactText { font-size: var(--pl-font-size-14); }
+  .impactText span { font-weight: var(--pl-font-weight-semibold); }
+  .tabsWrapper { padding-left: 0; padding-right: 0; }
+  .impactHeader { padding-left: 20px; padding-right: 20px; }
+}

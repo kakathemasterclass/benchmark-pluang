@@ -1,0 +1,22 @@
+.container { width: 100%; padding-right: 16px; }
+.containerWithPadding { padding-top: 32px; }
+.headerRow { display: flex; align-items: center; }
+.title { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-semibold); margin: 0 12px 0 0; line-height: var(--pl-line-height-26); }
+.seeAllLink { text-decoration: none; display: flex; justify-content: flex-end; align-items: center; white-space: nowrap; }
+.seeAllText { font-size: var(--pl-font-size-16); color: #463cff; margin-right: 8px; white-space: nowrap; }
+@media (max-width:900px) {
+  .seeAllText { font-size: var(--pl-font-size-14); }
+}
+.arrowIcon { height: 8px; width: 11px; margin-top: 2px; }
+.description { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); color: #6f6f6f; padding-bottom: 8px; margin: 0; }
+.imageContainer { display: flex; align-items: center; }
+@media (min-width:900px) {
+  .containerWithPadding { padding-top: 32px; }
+}
+@media (max-width:900px) {
+  .containerWithPadding { padding-top: 24px; }
+}
+@media (max-width:600px) {
+  .container { padding: 0; }
+  .containerWithPadding { padding-top: 24px; }
+}

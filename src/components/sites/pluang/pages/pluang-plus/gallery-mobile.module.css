@@ -1,0 +1,32 @@
+.splideContainer { width: 100%; }
+.splideContainer :global(.splide__slide) { height: 270px; display: flex; align-items: center; justify-content: center; overflow: hidden; border-radius: 12px; }
+.headingWrapper { margin-bottom: 24px; }
+.heading { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); }
+@media (max-width:900px) {
+  .heading { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-28); }
+}
+.secondContainer { width: 100%; margin-top: 50px; }
+.imageWrapperRounded { width: 100%; }
+.imageWrapperRounded img { width: 100% !important; height: auto !important; border-radius: 12px; }
+.splideContainer :global(.splide__arrow) { width: 32px; height: 32px; background: transparent; border: none; opacity: 1; transition: transform .3s ease,opacity .3s ease; }
+.splideContainer :global(.splide__arrow):hover { transform: scale(1.1); }
+.splideContainer :global(.splide__arrow) svg { display: none; }
+.splideContainer :global(.splide__arrow):before { content: ""; display: block; width: 32px; height: 32px; background-image: url("/sites/pluang/pages/galleryRightArrow.webp"); background-size: contain; background-repeat: no-repeat; background-position: 50%; }
+.splideContainer :global(.splide__arrow--prev):before { transform: rotate(180deg); }
+.splideContainer :global(.splide__arrow--prev) { left: 16px; }
+.splideContainer :global(.splide__arrow--next) { right: 16px; }
+.splideContainer :global(.splide__arrow):disabled { opacity: .3; cursor: not-allowed; }
+.secondContainer :global(.splide__arrow) { width: 32px; height: 32px; background: transparent; border: none; opacity: 1; transition: transform .3s ease,opacity .3s ease; }
+.secondContainer :global(.splide__arrow):hover { transform: scale(1.1); }
+.secondContainer :global(.splide__arrow) svg { display: none; }
+.secondContainer :global(.splide__arrow):before { content: ""; display: block; width: 32px; height: 32px; background-image: url("/sites/pluang/pages/galleryRightArrow.webp"); background-size: contain; background-repeat: no-repeat; background-position: 50%; }
+.secondContainer :global(.splide__arrow--prev):before { transform: rotate(180deg); }
+.secondContainer :global(.splide__arrow--prev) { left: 16px; }
+.secondContainer :global(.splide__arrow--next) { right: 16px; }
+.secondContainer :global(.splide__arrow):disabled { opacity: .3; cursor: not-allowed; }
+.splideContainer :global(.splide__pagination) { bottom: -32px; }
+.splideContainer :global(.splide__pagination__page) { width: 8px; height: 8px; background: #d1d1d1; border: none; border-radius: 50%; opacity: 1; transition: background .3s ease; margin: 0 4px; }
+.splideContainer :global(.splide__pagination__page):global(.is-active) { background: #000; transform: none; }
+.secondContainer :global(.splide__pagination) { bottom: -32px; }
+.secondContainer :global(.splide__pagination__page) { width: 8px; height: 8px; background: #d1d1d1; border: none; border-radius: 50%; opacity: 1; transition: background .3s ease; margin: 0 4px; }
+.secondContainer :global(.splide__pagination__page):global(.is-active) { background: #000; transform: none; }

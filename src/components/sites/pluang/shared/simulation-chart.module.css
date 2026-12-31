@@ -1,0 +1,5 @@
+.chart { position: relative; width: 100%; min-width: 0; height: 400px; }
+.chart svg { position: absolute; top: 0; left: 0; }
+.chart text { fill: #666; font-size: 14px; }
+.tooltip { position: absolute; top: 0; left: 0; z-index: 2; width: max-content; padding: 4px 12px; border-radius: 5px; background: #000; box-shadow: 0 0 5px rgb(0 0 0 / 30%); color: #6b7073; font-size: 14px; line-height: 20px; pointer-events: none; transition: transform 400ms; }
+.tooltip strong { color: #02f690; font-weight: 400; }

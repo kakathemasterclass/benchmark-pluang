@@ -1,0 +1,84 @@
+.container { padding-right: 40px; }
+@media (max-width:600px) {
+  .container { padding-right: 16px; padding-right: 0; }
+}
+.tableContainer { width: 100%; overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; }
+.tableHead { display: table-header-group; }
+.tableHead th { font-size: var(--pl-font-size-12); font-weight: var(--pl-font-weight-regular); line-height: 1.429; color: #666; padding: 16px 0 8px; border: none; text-align: left; }
+@media (max-width:900px) {
+  .tableHead th { font-size: var(--pl-font-size-12); }
+}
+.tableBody td { border-bottom: 1px solid #e0e0e0; padding: 0; font-size: var(--pl-font-size-16); line-height: 1.429; font-weight: var(--pl-font-weight-regular); color: #1a1a1a; }
+@media (max-width:900px) {
+  .tableBody td { font-size: var(--pl-font-size-14); }
+}
+.tableBody td a { display: block; all: unset; cursor: pointer; }
+.tableRow { cursor: pointer; }
+.tableRow:hover { background-color: #f0f7ff; border-radius: 12px; }
+.nameCell { width: 266px; }
+@media (max-width:900px) {
+  .nameCell { width: auto; }
+}
+.assetInfo { display: flex; align-items: center; gap: 16px; padding: 12px 0; }
+.avatar { width: 40px; height: 40px; border-radius: 50%; background-color: #9e9e9e; object-fit: cover; flex-shrink: 0; }
+.assetName { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-ratio-1-5); color: #1a1a1a; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; }
+@media (max-width:900px) {
+  .assetName { padding-left: 8px; }
+}
+.priceCell { width: 170px; text-align: left; display: table-cell; }
+@media (max-width:1200px) {
+  .priceCell { display: none; }
+}
+.priceText { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-ratio-1-43); }
+@media (max-width:900px) {
+  .priceText { font-size: var(--pl-font-size-14); }
+}
+.oneYearReturnCell { width: 170px; text-align: left; display: table-cell; }
+@media (max-width:900px) {
+  .oneYearReturnCell { display: none; }
+}
+.oneYearReturnText { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-ratio-1-43); display: flex; align-items: center; }
+@media (max-width:900px) {
+  .oneYearReturnText { font-size: var(--pl-font-size-14); }
+}
+.aumCell { width: 120px; text-align: left; display: table-cell; }
+@media (max-width:1200px) {
+  .aumCell { display: none; }
+}
+.aumText { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-ratio-1-43); }
+@media (max-width:900px) {
+  .aumText { font-size: var(--pl-font-size-14); }
+}
+.priceMobileCell { display: none; text-align: right; }
+@media (max-width:900px) {
+  .priceMobileCell { display: table-cell; }
+}
+.priceMobileText { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-ratio-1-43); text-align: right; }
+@media (max-width:900px) {
+  .priceMobileText { font-size: var(--pl-font-size-14); }
+}
+.buyCell { width: 124px; padding: 0; text-align: right; display: table-cell; }
+@media (max-width:900px) {
+  .buyCell { display: none; }
+}
+.priceHeader { display: table-cell; }
+@media (max-width:1200px) {
+  .priceHeader { display: none; }
+}
+.oneYearReturnHeader { display: table-cell; }
+@media (max-width:900px) {
+  .oneYearReturnHeader { display: none; }
+}
+.aumHeader { display: table-cell; }
+@media (max-width:1200px) {
+  .aumHeader { display: none; }
+}
+.buyCellHeader { display: table-cell; }
+@media (max-width:900px) {
+  .buyCellHeader { display: none; }
+}
+.priceMobileHeader { display: none; text-align: right; }
+@media (max-width:900px) {
+  .priceMobileHeader { display: table-cell; }
+}

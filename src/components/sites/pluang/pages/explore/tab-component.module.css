@@ -1,0 +1,12 @@
+.tabsRoot { width: 100%; min-height: 48px; }
+.tabsScroller { display: flex; flex-direction: row; flex-wrap: nowrap; align-items: stretch; overflow-x: auto; overflow-y: hidden; width: 100%; box-sizing: border-box; -webkit-overflow-scrolling: touch; scrollbar-width: none; -ms-overflow-style: none; }
+.tabsScroller::-webkit-scrollbar { display: none; }
+.tabLink { flex-shrink: 0; display: inline-flex; align-items: stretch; text-decoration: none; color: inherit; box-sizing: border-box; }
+.tabInner { display: inline-flex; align-items: center; box-sizing: border-box; white-space: nowrap; cursor: pointer; }
+.tabLabelWrapper { display: inline-block; position: relative; }
+.tabLabelDesktop { display: inline; }
+.tabLabelMobile { display: none; }
+@media (max-width:899px) {
+  .tabLabelDesktop { display: none; }
+  .tabLabelMobile { display: inline; }
+}

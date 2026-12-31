@@ -1,0 +1,14 @@
+.featureSection { margin: 60px 0; border-bottom: 1px solid rgba(0,0,0,.12); border-top: 1px solid rgba(0,0,0,.12); flex-direction: row; }
+.goldGraphContainer { border-bottom: 1px solid rgba(0,0,0,.12); padding-bottom: 60px; }
+.bannerBackgroundColor { background: linear-gradient(-227deg,#f5bf57,#ffcb67 15%,#ffe1ab 28%,#ffc961 42%,#f5bf57 56%,#f8d79c 74%,#ffcb67 88%,#f5bf57); }
+.downloadButtonDesktop, .downloadButton { padding: 13px 24px 12px; height: 52px; }
+.downloadButtonDesktop, .downloadButtonDesktop:hover, .downloadButton, .downloadButton:hover { background: transparent !important; border: 1px solid var(--primary-main) !important; color: var(--primary-main) !important; }
+.downloadButton { display: none !important; }
+@media (max-width:900px) {
+  .featureSection { margin: 40px 0; display: flex; flex-direction: column; }
+  .goldGraphContainer { padding-bottom: 40px; }
+}
+@media (max-width:600px) {
+  .downloadButton { display: block !important; }
+  .downloadButtonDesktop { display: none !important; }
+}

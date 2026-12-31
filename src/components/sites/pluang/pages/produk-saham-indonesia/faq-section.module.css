@@ -1,0 +1,8 @@
+.faqBtn { display: flex; align-items: center; justify-content: center; margin-top: 40px; }
+.faqBtn .moreButton { height: 52px; border-radius: 32px; background-color: #463cff; color: #fff; font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); padding: 13px 24px 15px; }
+.faqSection a { color: #463cff; }
+.faqSection :global(.MuiAccordionSummary-content) { padding-top: 16px !important; padding-bottom: 16px !important; }
+.heading { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); text-align: center; margin: 0 0 40px; }
+@media (max-width:900px) {
+  .heading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); margin-bottom: 32px; }
+}

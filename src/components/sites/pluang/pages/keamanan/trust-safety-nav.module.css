@@ -1,0 +1,9 @@
+.safetyNav { width: 100%; position: -webkit-sticky; position: sticky; top: var(--pl-header-height); background-color: #fff; border-bottom: 1px solid #eee; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.ulList { display: flex; text-decoration: none; padding: 0; margin: 0; overflow: scroll; white-space: nowrap; scrollbar-width: none; -ms-overflow-style: none; }
+.ulList::-webkit-scrollbar { display: none; }
+.ulList li { padding: 14px 20px 18px; list-style-type: none; cursor: pointer; font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+.ulList li.active { border-bottom: 1px solid #463cff; }
+.ulList a { text-decoration: none; }
+.ulList a .navText { color: #000; }
+.ulList a.activeLink .navText { color: #463cff; font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }

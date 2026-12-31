@@ -1,0 +1,36 @@
+.headerWrapper { position: fixed; background-color: transparent; top: 61px; height: 56px; z-index: 1100; width: 100%; }
+.scrolled { background-color: #fff; transition: background-color .5s ease-out; }
+.container { margin: 0 auto; padding-left: 34px; padding-right: 34px; display: flex; align-items: center; justify-content: space-between; height: 56px; }
+.headerTabs { width: 75%; max-width: 1100px; }
+.tabsScrollWrapper { white-space: nowrap; overflow: auto; }
+.tabsScrollWrapper::-webkit-scrollbar { display: none; }
+.tabsList { display: flex; list-style-type: none; padding-left: 0; margin: 0; }
+.tabsItem { display: block; padding: 16px 20px; border: 0; background: none; color: inherit; font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); cursor: pointer; }
+.tabsItem.active { border-bottom: 2px solid #463cff; }
+.tabsItem.active .tabsText { color: #463cff; }
+.tabsText { font-size: var(--pl-font-size-16); line-height: 1.429; font-weight: var(--pl-font-weight-regular); }
+.searchJobWrapper { width: 25%; display: flex; justify-content: flex-end; }
+.searchJobLink { display: flex; align-items: center; text-decoration: none; }
+.searchJobTextDefault, .searchJobTextScrolled { font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-ratio-1-43); margin-right: 8px; font-weight: var(--pl-font-weight-regular); }
+@media (max-width:900px) {
+  .searchJobTextDefault, .searchJobTextScrolled { font-size: var(--pl-font-size-14); }
+}
+.searchJobTextScrolled { color: #463cff; }
+.searchJobTextDefault { color: #fff; }
+.searchJobIconBlue, .searchJobIconWhite { width: 20px; height: 20px; }
+.searchJobIconWhite { display: block; }
+.scrolled .searchJobIconWhite, .searchJobIconBlue { display: none; }
+.scrolled .searchJobIconBlue { display: block; }
+@media (max-width:900px) {
+  .headerWrapper { top: 56px; }
+  .tabsText { font-size: var(--pl-font-size-16); }
+  .searchJobTextDefault { color: #463cff; }
+  .searchJobIconWhite { display: none; }
+  .searchJobIconBlue { display: block; }
+}
+@media (max-width:600px) {
+  .container { padding-left: 20px; padding-right: 20px; }
+  .searchJobTextDefault { color: #463cff; }
+  .headerTabs { width: 60%; }
+  .searchJobWrapper { width: 40%; }
+}

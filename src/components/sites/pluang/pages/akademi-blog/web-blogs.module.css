@@ -1,0 +1,22 @@
+.rightBlogs { width: 100%; }
+.rightBlogs .rightTitleText { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-24); }
+.blogContainer { width: 100%; display: flex; flex-direction: row; justify-content: space-between; }
+.blogContainer .leftContainer { width: 65%; padding-bottom: 40px; }
+.blogContainer .rightContainer { width: 30%; border-left: 1px solid #e6e9e8; padding-left: 40px; }
+.blogsSection { margin-top: 24px; width: 100%; }
+.imageContainer { width: 80px !important; }
+.imageContainer img { width: 100% !important; height: auto !important; }
+.rightBlogContainer { width: calc(100% - 80px) !important; padding-right: 24px !important; }
+.paginationContainer { margin-top: 8px; }
+.recommendedArticlesSection { margin-top: 32px; margin-bottom: 56px; }
+.recommendedTagsSection { margin-bottom: 40px; padding-left: 0; padding-right: 0; }
+.recommendedTitle { margin-bottom: 24px; font-weight: var(--pl-font-weight-regular); font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); color: #000; }
+.popularArticlesSection { padding-left: 0; padding-right: 0; }
+.paginationContainer { margin: 8px 0; text-align: center; display: flex; justify-content: center; align-items: center; }
+@media (max-width:900px) {
+  .blogContainer { flex-direction: column; }
+  .blogContainer .leftContainer { width: 100%; }
+  .blogContainer .rightContainer { width: 100%; border-top: 1px solid #e6e9e8; border-left: 0; padding-left: 0; }
+  .blogsSection { margin-top: 16px; }
+  .rightBlogs .rightTitleText { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); }
+}

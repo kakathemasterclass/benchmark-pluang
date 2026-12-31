@@ -1,0 +1,32 @@
+.contentSection { display: flex; flex-direction: row; gap: 80px; width: 100%; }
+.leftContent { max-width: 470px; display: flex; padding-top: 20px; }
+.title { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #fff; text-align: left; margin-bottom: 0; display: block; }
+.title span { color: #c4ff00; font-weight: var(--pl-font-weight-medium); }
+.rightContent { flex-direction: row; }
+.cardsContainer { display: grid; grid-template-columns: repeat(2,1fr); grid-gap: 24px; gap: 24px; width: 100%; }
+.cardWrapper { width: 100%; }
+.card { background-color: #0d0d0d; border: 1px solid #2a2a2a; border-radius: 16px; padding: 32px 24px 24px; display: flex; flex-direction: column; height: 100%; }
+.cardContent { padding-right: 0; flex: 1 1; }
+.cardTitle { font-size: var(--pl-font-size-28); font-weight: var(--pl-font-weight-regular); line-height: 1.3; margin-bottom: 16px; color: #fff; display: block; }
+.cardDescription { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); color: #fff; display: block; }
+.cardImageWrapper { margin-top: 40px; display: flex; justify-content: center; align-items: center; }
+.cardImage { width: 180px; height: 180px; object-fit: contain; }
+@media (max-width:900px) {
+  .contentSection { flex-direction: column; gap: 16px; }
+  .leftContent { max-width: 100%; }
+  .title { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); text-align: center; }
+  .cardTitle { font-size: var(--pl-font-size-20); line-height: 1.3; margin-bottom: 12px; }
+  .cardDescription { font-size: var(--pl-font-size-18); line-height: 1.3; }
+  .cardImageWrapper { margin-top: 24px; }
+  .cardImage { width: 90px; height: 90px; }
+}
+@media (max-width:600px) {
+  .contentSection { flex-direction: column; gap: 32px; }
+  .leftContent { max-width: 100%; padding-top: 0; justify-content: center; }
+  .title { text-align: center; }
+  .cardsContainer { grid-template-columns: 1fr; gap: 16px; }
+  .card { flex-direction: row; padding: 24px; align-items: flex-start; gap: 16px; }
+  .cardContent { flex: 1 1; padding-right: 0; }
+  .cardImageWrapper { margin-top: 0; flex-shrink: 0; }
+  .cardImage { width: 100px; height: 100px; }
+}

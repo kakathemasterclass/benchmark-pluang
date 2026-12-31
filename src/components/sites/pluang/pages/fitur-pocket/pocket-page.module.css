@@ -1,0 +1,6 @@
+.heroBannerLeverage { padding-top: 32px !important; padding-bottom: 60px !important; background-color: #156557; }
+.heroTitle span { font-weight: var(--pl-font-weight-semibold); }
+@media (max-width:900px) {
+  .heroBannerLeverage { padding-top: 40px !important; padding-bottom: 0 !important; overflow: hidden; }
+  .heroImageSection { margin-bottom: -60px; }
+}

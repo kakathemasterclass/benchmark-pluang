@@ -1,0 +1,14 @@
+.page { width: 100%; background-color: #000; }
+.heroBannerPro { padding-top: 96px !important; padding-bottom: 115px !important; background-image: url("/sites/pluang/pages/proFeatureMainBanner.webp"); background-position: 50% 50%; background-size: cover; }
+.titleAccent { font-family: var(--font-family-display); font-size: 4.5rem; font-weight: var(--pl-font-weight-semibold); line-height: 86px; letter-spacing: 0; color: #cefe06; }
+@media (max-width:900px) {
+  .heroBannerPro { padding-top: 52px !important; padding-bottom: 0 !important; }
+  .titleAccent { font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-52); }
+}
+.featuresWrap { margin-top: 120px; }
+@media (max-width:900px) {
+  .featuresWrap { margin-top: 80px; }
+}
+@media (max-width:600px) {
+  .featuresWrap { margin-top: 60px; }
+}

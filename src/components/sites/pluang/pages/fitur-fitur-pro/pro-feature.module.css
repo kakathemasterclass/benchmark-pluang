@@ -1,0 +1,104 @@
+.proFooterBanner { width: 100%; padding-top: 60px; padding-bottom: 60px; background-position: 50% 50%; background-size: cover; }
+.proFooterBannerContainer { max-width: 1440px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding-left: 160px; padding-right: 160px; text-align: left; }
+.proFooterBannerTitle { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #fff; }
+.proFooterBannerTitle b { font-weight: var(--pl-font-weight-semibold); }
+@media (max-width:900px) {
+  .proFooterBanner { padding-top: 40px; padding-bottom: 40px; }
+  .proFooterBannerContainer { padding-left: 20px; padding-right: 20px; justify-content: space-between; text-align: left; }
+}
+@media (max-width:600px) {
+  .proFooterBanner { padding-top: 32px; padding-bottom: 32px; }
+  .proFooterBannerContainer { flex-direction: column; justify-content: center; text-align: center; padding-left: 20px; padding-right: 20px; }
+  .proFooterBannerTitle { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+}
+.faq { margin-top: 120px; margin-bottom: 120px; padding-left: 160px; padding-right: 160px; }
+.faqContainer { max-width: 1440px; margin: 0 auto; }
+.faqTitleWrap { text-align: center; }
+.faqTitle { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #fff; }
+.faqList { margin-top: 50px; }
+.faqItem { border-bottom: 1px solid #202224; }
+.faqItem:last-child { border-bottom: 0; }
+.faqSummary { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 28px 0; border: 0; background: transparent; cursor: pointer; list-style: none; text-align: left; font: inherit; color: inherit; }
+.faqSummary::-webkit-details-marker { display: none; }
+.faqSummaryTitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); color: #fff; margin: 0; }
+.faqSummaryIcon { flex-shrink: 0; width: 24px; height: 24px; margin-left: 12px; transition: transform .2s ease; }
+.faqSummaryIcon img { display: block; width: 100%; height: 100%; filter: brightness(0) invert(1); }
+.faqItem[open] .faqSummaryIcon { transform: rotate(180deg); }
+.faqDetails { padding: 0 0 24px; }
+.faqContent { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); color: #b3b3b3; }
+.faqContent a { color: #cefe06; }
+@media (max-width:900px) {
+  .faq { margin-top: 80px; margin-bottom: 80px; padding-left: 32px; padding-right: 32px; }
+  .faqList { margin-top: 32px; }
+}
+@media (max-width:600px) {
+  .faq { margin-top: 80px; margin-bottom: 80px; padding-left: 20px; padding-right: 20px; }
+  .faqSummary { padding-top: 16px; padding-bottom: 16px; }
+  .faqList { margin-top: 32px; }
+}
+.uplavelTrading { padding-top: 60px; width: 100%; }
+.uplavelTradingContainer { position: relative; max-width: 1440px; margin: 0 auto; padding-left: 160px; padding-right: 160px; padding-bottom: 60px; }
+.uplavelTradingContent { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; position: relative; z-index: 2; }
+.uplavelTradingTitle { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #fff; margin: 0 0 16px; }
+.uplavelTradingDescription { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); color: #fff; margin: 0; }
+.uplavelTradingActions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 32px; margin-bottom: 32px; width: 100%; }
+.uplavelTradingBtn { display: inline-flex; align-items: center; justify-content: center; height: 52px; font-size: var(--pl-font-size-16); padding-left: 24px; padding-right: 24px; box-shadow: none; border: 1px solid transparent; border-radius: 48px; cursor: pointer; text-decoration: none; transition: background-color .2s,border-color .2s,color .2s; }
+.uplavelTradingBtnPrimary { background-color: #cefe06; color: #000; border-color: #cefe06; }
+.uplavelTradingBtnPrimary:hover { background-color: #b4df03; border-color: #b4df03; color: #000; }
+.uplavelTradingBtnSecondary { border-radius: 48px; background-color: transparent; border-color: #cefe06; color: #cefe06; }
+.uplavelTradingBtnSecondary:hover { border-color: #b4df03; color: #b4df03; }
+.uplavelTradingBannerWrap { display: flex; justify-content: center; padding-left: 0; padding-right: 0; }
+.uplavelTradingBannerWrap img { width: 1038px; height: 598px; display: block; }
+.uplavelTradingGlow { position: absolute; width: 100%; left: 0; bottom: 0; z-index: 1; pointer-events: none; }
+.uplavelTradingGlow img { width: 100%; height: auto; display: block; }
+@media (max-width:900px) {
+  .uplavelTradingBannerWrap, .uplavelTradingContainer { padding-left: 32px; padding-right: 32px; }
+  .uplavelTradingBannerWrap img { width: 100%; height: auto; }
+}
+@media (max-width:600px) {
+  .uplavelTrading { padding-top: 40px; }
+  .uplavelTradingContainer { padding-left: 20px; padding-right: 20px; padding-bottom: 40px; }
+  .uplavelTradingBannerWrap { padding-left: 0; padding-right: 0; }
+  .uplavelTradingBannerWrap img { width: 100%; height: auto; }
+  .uplavelTradingTitle { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .uplavelTradingDescription { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+  .faqTitle { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+}
+.splitBanner { padding-top: 60px; padding-bottom: 60px; line-height: 0; background-position: 50% 50%; background-size: cover; width: 100%; }
+.splitTitleWrap { margin-bottom: 88px; text-align: center; }
+.splitTitle { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #fff; margin: 0; }
+.splitContainer { max-width: 1440px; margin-left: auto; margin-right: auto; }
+.splitCard { display: flex; align-items: center; flex-direction: row; }
+.splitCardReverse { flex-direction: row-reverse; }
+.splitContainer+.splitContainer { margin-top: 112px; }
+.splitContent { flex: 0 0 50%; text-align: left; padding: 0 40px 0 152px; min-height: 200px; box-sizing: border-box; }
+.splitCardReverse .splitContent { padding-left: 40px; padding-right: 152px; }
+.splitCardTitle { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); color: #cefe06; margin: 0 0 16px; }
+.splitCardDescription { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); color: #fff; margin: 0; }
+.splitCardAction { display: inline-flex; align-items: center; margin-top: 24px; font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); color: #cefe06; text-decoration: none; cursor: pointer; gap: 8px; }
+.splitCardAction:hover svg { opacity: 1; margin-left: 4px; transition: opacity .3s ease,margin-left .3s ease; }
+.splitCardAction svg { opacity: 0; margin-left: -12px; transition: opacity .3s ease,margin-left .3s ease; flex-shrink: 0; }
+.splitCardImage { flex: 0 0 50%; display: flex; justify-content: center; align-items: center; box-sizing: border-box; }
+.splitCardImage img { width: 280px; max-width: 100%; height: auto; display: block; }
+@media (max-width:900px) {
+  .splitBanner { padding-bottom: 120px; }
+  .splitTitleWrap { margin-bottom: 80px; }
+  .splitContainer+.splitContainer { margin-top: 96px; }
+  .splitContent { padding: 40px 32px 24px; }
+  .splitCardReverse .splitContent { padding-left: 32px; padding-right: 32px; }
+}
+@media (max-width:600px) {
+  .splitBanner { padding-top: 40px; padding-bottom: 80px; }
+  .splitTitleWrap { margin-bottom: 48px; }
+  .splitCardReverse, .splitCard { flex-direction: column-reverse; }
+  .splitContainer+.splitContainer { margin-top: 80px; }
+  .splitContent { flex: 0 0 auto; width: 100%; padding: 40px 20px 24px; min-height: auto; text-align: center; }
+  .splitCardReverse .splitContent { padding-left: 20px; padding-right: 20px; }
+  .splitCardAction { justify-content: center; }
+  .splitCardImage { flex: 0 0 auto; width: 100%; }
+  .splitCardImage img { width: 280px; max-width: 100%; }
+  .splitTitle { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .splitCardTitle { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-28); }
+  .splitCardDescription { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .splitContent { text-align: left; }
+}

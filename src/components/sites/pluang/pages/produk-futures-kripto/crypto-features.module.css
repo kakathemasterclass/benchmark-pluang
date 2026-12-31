@@ -1,0 +1,18 @@
+.bannerBackgroundColor { background: url("/sites/pluang/pages/bgFuturesCrypto.webp") no-repeat 50% 50%; background-size: cover; position: relative; width: 100%; overflow: hidden; box-sizing: border-box; padding-bottom: 0 !important; }
+.bannerContentSection h1 span { background: linear-gradient(90deg,#463cff,#fff); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; display: inline-block; font-family: var(--font-family-display); }
+.bannerContentSection p { margin-top: 12px; margin-bottom: 40px; font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); color: #fff; }
+.bannerImageSection { justify-content: center; display: flex; }
+.bannerImageSection img { width: 460px; height: auto; }
+.featurePage { display: block; width: 100%; background-color: #000; }
+.regulatedBox { margin-top: 60px; }
+.regulatedBox img { width: auto; height: 38px; }
+.licenseTitle { color: #b3b3b3; margin-bottom: 20px; font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: 1.75; }
+.whiteColor { color: #fff !important; background-color: #000 !important; }
+.termsApply { color: #fff; margin-top: -22px; margin-bottom: 40px; }
+@media (max-width:900px) {
+  .regulatedBox { margin-top: 32px; }
+  .regulatedBox img { height: 28px; }
+  .licenseTitle { font-size: var(--pl-font-size-16); margin-bottom: 20px; line-height: var(--pl-line-height-24); }
+  .bannerImageSection img { width: 360px; height: auto; }
+  .termsApply { margin-bottom: 24px; }
+}

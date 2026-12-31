@@ -1,0 +1,15 @@
+.demo { min-width: 0; }
+.promptBubble { margin-bottom: 18px; display: flex; align-items: flex-start; }
+.promptBubble .bubbleText { background: #16181a; border: 1px solid #202224; border-radius: 18px 18px 18px 4px; padding: 16px 22px; font-size: var(--pl-font-size-16); line-height: 1.35; color: #fff; margin: 0; }
+@media (max-width:900px) {
+  .promptBubble .bubbleText { font-size: var(--pl-font-size-18); }
+}
+.widget { background: linear-gradient(160deg,rgba(70,60,255,.32),#0c0a24 68%); border: 1px solid #202224; border-radius: 18px 18px 4px 18px; padding: 20px; position: relative; box-shadow: 0 34px 90px rgba(0,0,0,.5); }
+.fine { color: var(--content-80); font-size: var(--pl-font-size-11); margin-top: 16px; }
+@media (max-width:900px) {
+  .fine { font-size: var(--pl-font-size-12); }
+}
+@media (max-width:600px) {
+  .promptBubble { margin: 24px 0 14px; }
+  .promptBubble .bubbleText { font-size: var(--pl-font-size-16); }
+}

@@ -1,0 +1,33 @@
+.plusBtn button { background-color: #fff !important; color: #463cff !important; border: 1px solid #fff !important; border-radius: 50px !important; }
+.plusBtn button:hover { background-color: #eef2ff !important; }
+.carouselWrapper { width: 100%; max-width: 1440px; margin: 0 auto; }
+.bannerWrapper { background: #000; position: relative; }
+.carouselItem { position: relative; width: 100%; min-height: 768px; }
+.imageGradient { position: absolute; top: 0; left: 0; overflow: hidden; height: 100%; width: 100%; }
+.imageGradient:after { content: ""; position: absolute; left: 0; top: 0; width: 100%; height: calc(100% - 6px); background: linear-gradient(90deg,#000,rgba(0,0,0,.8) 25.99%,transparent 64.55%); }
+.bannerItemWrapper { width: 100%; position: absolute; top: 0; left: 0; display: flex; align-items: center; height: 100%; }
+.bannersWrapper { position: relative; padding: 0 160px; width: 100%; }
+.bannerContent { text-align: left; margin-bottom: 0; position: relative; max-width: 600px; }
+.bannerTitle { font-family: var(--font-family-display); color: #fff; font-size: 72px; font-weight: var(--pl-font-weight-regular); line-height: 86px; margin-bottom: 24px; }
+.bannerTitleHighlight { color: #cefe06; font-weight: var(--pl-font-weight-semibold); }
+.bannerDescription { color: #fff; font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); margin: 12px 0 40px; max-width: 450px; }
+.buttonContainer { display: flex; justify-content: flex-start; gap: 12px; position: relative; z-index: 99; }
+.buttonContainer button:hover { color: #463cff !important; }
+.exploreButton { border-radius: 50px; height: 52px; font-size: var(--pl-font-size-16); box-shadow: none; padding: 0 24px; background-color: transparent; border: 1px solid #fff; color: #fff; cursor: pointer; display: flex; align-items: center; }
+.exploreButton:hover { border-color: #7e8288; background-color: transparent; }
+.exploreLink { color: #fff; line-height: var(--pl-line-height-52); text-decoration: none; white-space: nowrap; }
+.exploreLink:hover { color: #fff; }
+.bannerSticker { position: absolute; z-index: 999; right: 33px; bottom: -140px; display: block; }
+.bannerSticker img { width: 302px !important; height: auto !important; }
+@media (max-width:900px) {
+  .carouselItem { min-height: 600px; }
+  .bannerTitle { font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-48); }
+  .bannerContent { width: 100%; max-width: 100%; text-align: center; }
+  .imageGradient { position: relative; top: -25px; }
+  .imageGradient:after { background: linear-gradient(180deg,transparent 25%,rgba(0,0,0,.8) 75%,#000); }
+  .bannerItemWrapper { top: 140px; bottom: auto; display: block; height: auto; }
+  .bannersWrapper { padding: 54px 10px 0; }
+  .bannerDescription { margin: 12px 0 40px; padding-right: 0; font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); max-width: 100%; }
+  .buttonContainer { justify-content: center; }
+  .bannerSticker { display: none; }
+}

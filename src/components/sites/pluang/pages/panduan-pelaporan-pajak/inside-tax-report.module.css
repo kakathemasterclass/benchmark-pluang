@@ -1,0 +1,9 @@
+.wrapper { width: 100%; border-top: 1px solid rgba(0,0,0,.12); padding-top: 60px; }
+.heading { font-family: var(--font-family-display); display: block; font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-52); letter-spacing: 1px; color: #000; text-align: center; }
+.tabsContainer { width: 100%; max-width: 100%; display: flex; justify-content: center; margin-top: 24px; }
+@media (max-width:900px) {
+  .wrapper { padding-top: 40px; }
+  .heading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .reportContainer { padding-left: 0; padding-right: 0; }
+  .reportContainer { padding-top: 0 !important; padding-bottom: 0 !important; }
+}

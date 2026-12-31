@@ -1,0 +1,30 @@
+.splitBanner { display: flex; flex-direction: row; align-items: center; width: 100%; }
+.bannerReverse { flex-direction: row-reverse; gap: 20px; }
+.contentSection { width: 60%; box-sizing: border-box; }
+.contentInner { display: flex; flex-direction: column; text-align: left; }
+.title { color: #fff; font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-52); font-family: var(--font-family-display); margin-bottom: 16px; }
+.description { color: #fff; font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); font-weight: var(--pl-font-weight-regular); }
+.regulationLogo { margin-top: 24px; }
+.regulationLogo img { width: 368px; height: auto; }
+.imageSection { width: 40%; display: flex; box-sizing: border-box; }
+.imageSectionEnd { justify-content: flex-end; }
+.imageSectionStart { justify-content: flex-start; }
+.imageSection img { width: 330px; height: auto; display: block; }
+@media (max-width:900px) {
+  .title { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .description { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+  .regulationLogo img { width: 280px; }
+  .imageSection img { width: 100%; max-width: 330px; }
+}
+@media (max-width:600px) {
+  .splitBanner { flex-direction: column-reverse; }
+  .bannerReverse { flex-direction: column-reverse; margin-top: 20px; }
+  .contentSection { flex: 0 0 100%; max-width: 100%; }
+  .contentInner { padding: 40px 0 24px; }
+  .title { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); margin-bottom: 8px; }
+  .description { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+  .regulationLogo { margin-top: 16px; }
+  .contentSection { width: 100%; }
+  .imageSectionEnd, .imageSectionStart { justify-content: center; }
+  .imageSection img { width: auto; max-width: 245px; }
+}

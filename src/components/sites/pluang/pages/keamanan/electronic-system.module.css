@@ -1,0 +1,17 @@
+.heading { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-52); color: #000; }
+.description { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); font-weight: var(--pl-font-weight-regular); color: #000; margin-top: 32px; }
+.gridContainer { display: flex; flex-wrap: wrap; margin-top: 100px; gap: 32px; }
+.gridItem { width: calc(25% - 24px); }
+.gridItem img { width: auto; height: 38px; }
+.itemName { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); font-weight: var(--pl-font-weight-semibold); color: #000; }
+.itemDetails { display: flex; }
+.itemDetail { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); font-weight: var(--pl-font-weight-regular); color: #000; }
+@media (max-width:900px) {
+  .heading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .description { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .gridContainer { margin-top: 64px; }
+  .gridItem { width: calc(50% - 16px); }
+  .gridItem img { height: 28px; }
+  .itemDetails { display: block; }
+  .itemDetail { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}

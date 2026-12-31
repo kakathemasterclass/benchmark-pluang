@@ -1,0 +1,12 @@
+.actionButtonWrapper { display: flex; width: -moz-fit-content; width: fit-content; }
+.actionButtonWrapper button { margin: 0 12px 0 0; text-transform: none; }
+.tradeButtonNeon button { background-color: #cefe06 !important; color: #000 !important; border-color: #cefe06 !important; }
+.downloadButtonNeon button { border-color: #cefe06 !important; color: #cefe06 !important; }
+@media (max-width:1024px) {
+  .actionButtonWrapper { justify-content: center; width: 100%; }
+}
+@media (max-width:600px) {
+  .tradeButtonNeon { display: none; }
+  .downloadButtonNeon { width: 100%; }
+  .downloadButtonNeon button, .downloadButtonNeon button:active, .downloadButtonNeon button:focus, .downloadButtonNeon button:hover { background-color: #cefe06 !important; color: #000 !important; width: 100%; }
+}

@@ -1,0 +1,35 @@
+.headerContainer { display: flex; align-items: center; margin-bottom: 16px; }
+.chartSection { margin-left: -40px; margin-right: -40px; }
+.goldIcon { width: 40px; height: 40px; }
+.priceTitle { margin: 0; color: #000; padding-left: 16px; font-size: var(--pl-font-size-28); font-weight: var(--pl-font-weight-regular); line-height: 1.6; }
+.calculatorFields { width: 100%; display: flex; align-items: center; margin-top: 24px; }
+.fieldsRow { flex-direction: row; display: flex; align-items: center; width: 100%; }
+.fieldWrapper { height: 72px; display: inline-block; padding: 8px 0; width: 33%; position: relative; flex-shrink: 0; }
+.iconWrapperDesktop { position: absolute; top: 24px; right: 6px; padding: 4px 8px; z-index: 999; display: block; }
+.equalIconBg { background-color: #fff; }
+.iconWrapperMobile { display: none; }
+.mathIcon { width: 20px; height: 20px; }
+.textField { position: relative; width: calc(100% - 45px); }
+.textFieldLabel { position: absolute; top: -8px; left: 12px; background-color: #fff; padding-left: 4px; padding-right: 4px; font-size: var(--pl-font-size-11); color: var(--content-80); line-height: var(--pl-line-height-ratio-1); z-index: 1; pointer-events: none; }
+@media (max-width:900px) {
+  .textFieldLabel { font-size: var(--pl-font-size-12); }
+}
+.textFieldInput { width: 100%; height: 56px; padding: 16px 14px; border: 1px solid var(--line-secondary); border-radius: 4px; font-size: var(--pl-font-size-14); color: var(--content-black); background-color: #fff; outline: none; box-sizing: border-box; font-family: inherit; }
+.textFieldInput:focus { border-color: var(--primary-main); border-width: 2px; padding: 15px 13px; }
+.textFieldInput.disabled { color: var(--content-80); background-color: transparent; cursor: default; }
+@media (max-width:900px) {
+  .textFieldInput { font-size: var(--pl-font-size-16); }
+}
+.goldBuyButton button { padding: 13px 24px 15px !important; height: 44px !important; width: 100% !important; }
+@media (max-width:900px) {
+  .chartSection { margin-left: -20px; margin-right: -20px; }
+  .fieldsRow { flex-wrap: wrap; margin-bottom: 24px; }
+  .fieldWrapper { width: 100%; }
+  .iconWrapperDesktop { display: none; }
+  .iconWrapperMobile { display: flex; margin-top: 8px; margin-bottom: 8px; width: 100%; justify-content: center; }
+  .textField { width: 100%; }
+  .calculatorFields { flex-direction: column; }
+  .headerContainer { margin-bottom: 10px; }
+  .priceTitle { font-size: var(--pl-font-size-20); }
+  .goldBuyButton { width: 100%; }
+}

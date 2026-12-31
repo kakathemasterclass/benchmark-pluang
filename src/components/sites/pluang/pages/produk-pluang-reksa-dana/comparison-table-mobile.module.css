@@ -1,0 +1,71 @@
+.tableContainer { width: 100%; }
+.gridContainer { width: 100%; margin: 0; padding: 0; }
+.table { width: 100%; border-collapse: collapse; display: table; }
+.tableHead { display: table-header-group; }
+.tableBody { display: table-row-group; }
+.tableRow { display: table-row; }
+.tableCell { display: table-cell; padding: 12px 16px; vertical-align: top; }
+.tableCellHeader { padding: 4px; width: 50%; }
+.tableCellBody { padding: 0; }
+.tableCellBodyPadded { padding-left: 0; }
+.tableCellBodyPaddedRight { padding-right: 0; }
+.fundSelector { background-color: #eef2ff; padding: 20px 12px; border-radius: 12px; cursor: pointer; }
+.fundHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.fundHeaderContent { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.fundImage { height: 40px; width: 40px; object-fit: cover; border-radius: 4px; }
+.fundDetails { margin-top: 8px; }
+.fundName { font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); text-overflow: ellipsis; overflow: hidden; white-space: nowrap; width: 100px; display: block; font-weight: var(--pl-font-weight-regular); }
+@media (max-width:900px) {
+  .fundName { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}
+.fundPrice { font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); color: #666; margin-top: 4px; display: block; font-weight: var(--pl-font-weight-regular); text-align: left; }
+@media (max-width:900px) {
+  .fundPrice { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}
+.rowLabel { font-size: var(--pl-font-size-11); line-height: var(--pl-line-height-18); color: #666; display: block; margin-bottom: 4px; }
+@media (max-width:900px) {
+  .rowLabel { font-size: var(--pl-font-size-12); }
+}
+.rowValue { font-size: var(--pl-font-size-11); line-height: var(--pl-line-height-18); display: block; }
+@media (max-width:900px) {
+  .rowValue { font-size: var(--pl-font-size-12); }
+}
+.rowValueParagraph { font-size: var(--pl-font-size-11); line-height: var(--pl-line-height-18); display: block; }
+@media (max-width:900px) {
+  .rowValueParagraph { font-size: var(--pl-font-size-12); }
+}
+.assetAllocationItem { margin-bottom: 4px; }
+.assetAllocationName { font-size: var(--pl-font-size-11); line-height: var(--pl-line-height-18); display: block; }
+@media (max-width:900px) {
+  .assetAllocationName { font-size: var(--pl-font-size-12); }
+}
+.assetAllocationPercentage { font-size: var(--pl-font-size-11); line-height: var(--pl-line-height-18); display: block; }
+@media (max-width:900px) {
+  .assetAllocationPercentage { font-size: var(--pl-font-size-12); }
+}
+.buttonContainer { display: flex; justify-content: space-between; align-items: center; }
+.buyButton { width: 100%; padding: 12px 24px; background-color: #463cff; color: #fff; border: none; border-radius: 50px; font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); font-weight: var(--pl-font-weight-semibold); cursor: pointer; transition: background-color .3s ease; margin-top: 10px; }
+.buyButton:hover { background-color: #3730db; }
+.buyButton:active { background-color: #2d26a8; }
+.tableRowBorder { border-bottom: 1px solid #ccc; }
+.tableRowBorder:last-of-type { border-bottom: none; }
+@media (max-width:900px) {
+  .fundName { width: 100px; }
+}
+@media (max-width:600px) {
+  .fundHeaderContent { flex-direction: column; align-items: flex-start; gap: 0; }
+  .fundHeader { align-items: flex-start; }
+  .arrowIconContainer { margin-top: 8px; }
+}
+.modalTitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); font-weight: var(--pl-font-weight-semibold); color: #000; text-align: center; margin-bottom: 16px; }
+.modalSection { height: 300px; overflow: auto; }
+.radioItem { padding: 12.8px 0; }
+.radioLabel { width: 100%; display: flex; justify-content: space-between; align-items: center; margin: 0; cursor: pointer; }
+.radioLabelContent { display: flex; align-items: center; }
+.optionImage { height: 40px; width: 40px; object-fit: cover; border-radius: 4px; }
+.optionName { margin-left: 16px; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; width: 190px; font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); }
+.radioInput { margin: 0; cursor: pointer; width: 20px; height: 20px; accent-color: #463cff; }
+@media (max-width: 900px) {
+  .modalTitle { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-32); }
+  .optionName { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}

@@ -1,0 +1,41 @@
+.section { position: relative; width: 100%; background-color: #000; }
+.section:before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(hsla(0,0%,100%,.12) 1px,transparent 0); background-size: 16px 16px; -webkit-mask-image: linear-gradient(180deg,transparent 0,#000 25%,#000 75%,transparent); mask-image: linear-gradient(180deg,transparent 0,#000 25%,#000 75%,transparent); pointer-events: none; }
+.section>:global(.body-container) { position: relative; padding-top: 80px; }
+.sectionTitle { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); text-align: center; color: #fff; margin: 0; }
+.sliderWrapper { display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 120px; margin-top: 60px; }
+.imageHolder { position: relative; display: flex; justify-content: center; align-items: center; width: 40%; max-width: 420px; }
+.sliderImage { width: 100%; height: auto; }
+.nav { display: none; }
+.stepsColumn { flex: var(--yield-steps-column-flex,0 1 auto); width: var(--yield-steps-column-width,45%); min-width: var(--yield-steps-column-min-width,auto); max-width: var(--yield-steps-column-max-width,480px); }
+.stepsList { display: flex; flex-direction: column; gap: 8px; }
+.stepCard { position: relative; display: flex; align-items: center; gap: var(--yield-step-gap,20px); width: 100%; padding: 24px; border: 0; border-radius: 8px; background: transparent; text-align: left; cursor: pointer; overflow: hidden; transition: background-color .3s ease; }
+.stepCard.active { background: #131415; }
+.stepCard.active .stepNumber { border-color: #fff; background: #fff; color: #000; }
+.stepCard.active .stepTitle { color: #fff; }
+.stepNumber { display: grid; flex-shrink: 0; place-items: center; width: 32px; height: 32px; border: 1px solid #2a2a2a; border-radius: 50%; font-size: var(--yield-step-number-size,var(--pl-font-size-18)); line-height: var(--yield-step-number-line,var(--pl-line-height-26)); font-weight: var(--pl-font-weight-semibold); color: #b3b3b3; transition: background-color .3s ease,color .3s ease; }
+.stepNumberMedium { font-weight: var(--pl-font-weight-medium); }
+.stepTitle { flex: var(--yield-step-title-flex,0 1 auto); max-width: var(--yield-step-title-max-width,none); font-size: var(--yield-step-title-size,var(--pl-font-size-18)); line-height: var(--yield-step-title-line,var(--pl-line-height-26)); color: #b3b3b3; transition: color .3s ease; }
+.progressBar { position: absolute; top: 0; left: 0; width: 100%; height: 3px; overflow: hidden; }
+.progressFill { display: block; height: 100%; width: 0; background: linear-gradient(90deg,#2f2fd6,#5b5bff); animation: yield-step-progress var(--step-duration) linear forwards; }
+@media (prefers-reduced-motion:reduce) {
+  .progressFill { animation: none; width: 100%; }
+}
+@media (max-width:900px) {
+  .section>:global(.body-container) { padding: 40px 0; }
+  .sectionTitle { margin-bottom: 32px; padding: 0 var(--yield-steps-gutter-mobile,20px); font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .sliderWrapper { flex-direction: column; align-items: stretch; gap: 0; }
+  .imageHolder { width: 100%; max-width: none; padding: 0 24px var(--yield-steps-image-gap-mobile,20px); }
+  .nav { position: absolute; top: 50%; z-index: 1; display: grid; place-items: center; width: 40px; height: 40px; padding: 8px; border: 0; border-radius: 50%; background: #1a1b1c; color: #fff; cursor: pointer; transform: translateY(-50%); }
+  .navPrev { left: 16px; }
+  .navNext { right: 16px; }
+  .stepsColumn { flex: var(--yield-steps-column-flex-mobile,0 1 auto); width: 100%; max-width: none; }
+  .stepCard { display: none; padding: 16px; border-radius: 0; }
+  .stepCard.active { display: flex; color: #b3b3b3; }
+  .stepCard.active .stepTitle { color: #b3b3b3; font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .stepNumber { width: 32px; height: 32px; font-size: var(--pl-font-size-16); }
+  .sliderImage { max-width: 240px; }
+}
+@keyframes yield-step-progress {
+  0% { width: 0; }
+  to { width: 100%; }
+}

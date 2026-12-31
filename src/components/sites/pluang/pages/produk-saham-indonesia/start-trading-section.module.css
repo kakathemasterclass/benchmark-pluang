@@ -1,0 +1,24 @@
+.stepsContainer { display: flex; align-items: center; }
+.stepsList { width: 50%; }
+.stepsList .heading { margin: 0; font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); }
+.stepsList ul { list-style: none; padding: 0; margin-top: 40px; }
+.stepsList .steps { cursor: pointer; padding: 20px; transition: all .3s ease; display: flex; margin-top: 16px; }
+.stepsList .steps.active { background-color: #eef2ff; border: 1px solid #463cff; border-radius: 8px; height: 140px; }
+.stepsList .title { font-size: var(--pl-font-size-20); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-28); color: #000; }
+.stepsList .title span { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-24); color: #7e8288; display: block; margin-top: 12px; }
+@media (max-width:900px) {
+  .stepsList .title { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-30); }
+}
+.imageHolder { display: flex; justify-content: center; align-items: center; width: 50%; margin-left: 40px; background-image: url("/sites/pluang/pages/ellipseBg.webp"); background-size: contain; background-repeat: no-repeat; background-position: 50%; }
+@media (max-width:900px) {
+  .stepsContainer { flex-direction: column; }
+  .stepsList { width: 100%; }
+  .stepsList .heading { text-align: center; font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .stepsList .steps .title, .stepsList .steps .title span { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .stepsList .steps.active { height: auto; }
+  .imageHolder { width: 100%; margin-left: 0; padding-top: 40px; }
+  .mainContainer { padding-top: 72px; }
+}
+@media (max-width:600px) {
+  .imageHolder img { width: 200px; height: auto; }
+}

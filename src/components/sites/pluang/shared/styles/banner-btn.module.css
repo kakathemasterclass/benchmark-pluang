@@ -1,0 +1,7 @@
+.buttonWrapper { display: flex; }
+@media (max-width:600px) {
+  .tradeButton { display: none; }
+}
+@media (max-width:999px) {
+  .buttonWrapper { justify-content: center; }
+}

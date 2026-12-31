@@ -17,6 +17,7 @@ const lora = localFont({
   src: [
     { path: "../../public/sites/pluang/fonts/Lora-Regular.woff2", weight: "400" },
     { path: "../../public/sites/pluang/fonts/Lora-Medium.woff2", weight: "500" },
+    { path: "../../public/sites/pluang/fonts/Lora-SemiBold.woff2", weight: "600" },
   ],
 });
 

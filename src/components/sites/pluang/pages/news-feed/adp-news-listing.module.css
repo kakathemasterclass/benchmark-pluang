@@ -1,0 +1,44 @@
+.filterWrapOpen { z-index: 3; }
+.filterDropdownItemSelected { background: #eef2ff; color: #463cff; }
+.filterDropdownItemSelected:hover { background: #eef2ff; }
+.listContainer { display: flex; flex-direction: column; gap: 24px; margin-top: 16px; }
+.listContainer .listItem { display: flex; flex-direction: column; }
+.listContainer .listItem .title { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); font-weight: var(--pl-font-weight-regular); margin: 0 0 4px; }
+.listContainer .listItem .description { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); color: #7e8288; margin: 0 0 8px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; text-overflow: ellipsis; word-break: break-word; }
+.listContainer .listItem .tags { display: flex; flex-wrap: wrap; align-items: center; column-gap: 0; row-gap: 8px; min-width: 0; }
+.listContainer .listItem .tags .tagSeparator { flex-shrink: 0; padding: 0 4px; font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); color: #a0a4ac; -webkit-user-select: none; -moz-user-select: none; user-select: none; }
+@media (max-width:900px) {
+  .listContainer .listItem .tags .tagSeparator { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}
+.listContainer .listItem .tags .time { font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); color: #a0a4ac; }
+@media (max-width:900px) {
+  .listContainer .listItem .tags .time { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}
+.listContainer .listItem .tags .signalContainer { display: flex; align-items: center; }
+.listContainer .listItem .tags .signalContainer .signal { font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); }
+@media (max-width:900px) {
+  .listContainer .listItem .tags .signalContainer .signal { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}
+.listContainer .listItem .tags .technical { padding: 1px 8px; border: 1px solid #e6e9e8; border-radius: 4px; font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); margin-right: 8px; }
+@media (max-width:900px) {
+  .listContainer .listItem .tags .technical { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}
+.listContainer .listItem:hover .title { color: #463cff; cursor: pointer; }
+.listContainer .listItem:hover .description { cursor: pointer; }
+.listContainer .newsContainer { display: flex; align-items: flex-start; gap: 24px; width: 100%; min-width: 0; box-sizing: border-box; }
+.listContainer .newsContainer .listItem { flex: 1 1; min-width: 0; }
+.listContainer .newsContainer .newsImage { flex-shrink: 0; width: 180px; min-width: 180px; aspect-ratio: 2/1; align-self: flex-start; border-radius: 8px; overflow: hidden; }
+.listContainer .newsContainer .newsImage img { display: block; border-radius: 8px; width: 100% !important; height: 100% !important; aspect-ratio: 2/1; max-width: 100%; box-sizing: border-box; object-fit: cover !important; }
+.listContainer .detailLink { text-decoration: none; color: inherit; display: block; min-width: 0; max-width: 100%; box-sizing: border-box; }
+@media (max-width:768px) {
+  .listContainer .listItem .technical { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .listContainer .listItem .time { flex-shrink: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .listContainer .listItem .description, .listContainer .listItem .title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; text-overflow: ellipsis; word-break: break-word; }
+  .listContainer .listItem .title { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+  .listContainer .listItem .description { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+  .listContainer .listItem .tags { row-gap: 6px; font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); }
+  .listContainer .listItem .signal, .listContainer .listItem .technical, .listContainer .listItem .time { font-size: var(--pl-font-size-12) !important; line-height: var(--pl-line-height-18) !important; }
+  .listContainer .listItem .signalContainer { flex-shrink: 0; min-width: 0; }
+  .listContainer .newsContainer { gap: 12px; padding-right: 0; }
+  .listContainer .newsContainer .newsImage { width: clamp(112px,32vw,160px); min-width: 0; }
+}

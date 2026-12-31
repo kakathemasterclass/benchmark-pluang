@@ -1,0 +1,38 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  box-sizing: border-box;
+  outline: 0;
+  border: 0;
+  margin: 0;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  vertical-align: middle;
+  text-decoration: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  font-family: inherit;
+  font-size: var(--pl-type-button-lg-font-size);
+  line-height: var(--pl-type-button-lg-line-height);
+  letter-spacing: 0;
+  padding: 6px 16px;
+  border-radius: 32px;
+  min-width: 64px;
+  transition: background-color .25s cubic-bezier(.4,0,.2,1),box-shadow .25s cubic-bezier(.4,0,.2,1),border-color .25s cubic-bezier(.4,0,.2,1);
+  background-color: var(--primary-main);
+  color: var(--content-white);
+}
+.button:hover { background-color: var(--primary-main-dark); }
+.button:disabled { background-color: var(--primary-disable); color: var(--content-60); cursor: default; box-shadow: none; pointer-events: none; }
+.buttonOutlined { background-color: transparent; border: 1px solid var(--primary-main); color: var(--primary-main); padding: 5px 15px; }
+.buttonOutlined:hover { background-color: rgba(70,60,255,.04); border-color: var(--primary-dark); }
+.buttonOutlined:active { background-color: rgba(70,60,255,.08); }
+.buttonOutlined:disabled { border-color: var(--primary-disable); color: var(--content-60); background-color: transparent; }
+@media (max-width:899.98px) {
+  .buttonSmallMobile { font-size: var(--pl-type-button-sm-font-size); line-height: var(--pl-type-button-sm-line-height); }
+}

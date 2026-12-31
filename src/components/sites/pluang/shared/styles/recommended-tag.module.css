@@ -1,0 +1,5 @@
+.tagLink { background-color: #fff; border: 1px solid #e6e9e8; color: #000; padding-left: 12px; padding-right: 12px; height: 34px; border-radius: 100px; margin-right: 8px; margin-bottom: 8px; display: inline-flex; text-decoration: none; align-items: center; font-size: var(--pl-font-size-14); text-transform: capitalize; }
+.tagLink:hover { border-color: #463cff; color: #463cff; }
+@media (min-width:900px) {
+  .tagLink { font-size: var(--pl-font-size-12); }
+}

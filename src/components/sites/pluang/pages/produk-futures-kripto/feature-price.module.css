@@ -1,0 +1,54 @@
+.itemWrapper { padding-top: 80px; line-height: 0; }
+.container { max-width: 1440px; margin: 0 auto; padding-left: 160px; padding-right: 160px; padding-bottom: 80px; display: flex; flex-direction: column; justify-content: center; }
+.title { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #fff; text-align: center; display: flex; justify-content: center; }
+.priceTableContainer { margin-top: 50px; text-align: center; display: flex; flex-wrap: wrap; justify-content: center; }
+.priceTableBox { width: 50%; padding: 16px; }
+.priceTableBox:hover { background-color: #18191a; }
+.priceTableBox a { margin-bottom: 0; display: flex; justify-content: space-between; align-items: center; }
+.priceTableBox a:nth-child(odd) { padding-right: 75px; }
+.priceTableBox a:nth-child(2n) { padding-left: 75px; }
+.priceBoxContent { width: 100%; display: flex; align-items: center; justify-content: space-between; }
+.coinInfoWrapper, .coinInfo { display: flex; align-items: center; }
+.coinInfo { flex-direction: row; text-align: left; padding-left: 0; }
+.textWrapper { margin-left: 20px; }
+.coinSymbol { color: #fff; white-space: nowrap; width: 200px; overflow: hidden; text-overflow: ellipsis; }
+.coinName, .coinSymbol { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); display: block; }
+.coinName { color: #b3b3b3; }
+.coinPriceInfo { display: flex; flex-direction: column; align-items: flex-end; }
+.priceValue { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); color: #fff; }
+.priceChangeWrapper { display: flex; justify-content: center; }
+.previousPriceTypography { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-26); }
+.previousPrice { color: #fff; }
+.previousPrice.priceDown { color: #ff5252; }
+.previousPrice.priceUp { color: #4ecc79; }
+.percentageWrapper { display: flex; color: #fff; align-items: center; padding-left: 6px; }
+.percentageTypography { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-26); }
+.percentageValue { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); }
+.percentageValue.percentDown { color: #ff5252; }
+.percentageValue.percentUp { color: #4ecc79; }
+@media (max-width:1144px) {
+  .container { padding-left: 60px; padding-right: 60px; }
+  .priceTableBox a:nth-child(odd) { padding-right: 20px; }
+  .priceTableBox a:nth-child(2n) { padding-left: 20px; }
+}
+@media (max-width:900px) {
+  .itemWrapper { padding-top: 52px; }
+  .container { padding-left: 20px; padding-right: 20px; padding-bottom: 80px; }
+  .title { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .priceTableContainer { margin-top: 40px; }
+  .priceTableBox { width: 50%; padding: 8px; }
+  .priceTableBox a:nth-child(odd) { padding-right: 32px; }
+  .priceTableBox a:nth-child(2n) { padding-left: 32px; }
+  .textWrapper { margin-left: 8px; }
+  .coinSymbol { width: 115px; letter-spacing: 0; }
+  .coinName, .coinSymbol, .percentageTypography, .previousPriceTypography, .priceValue { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .percentageValue { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}
+@media (max-width:600px) {
+  .itemWrapper { padding-top: 40px; }
+  .container { padding-bottom: 40px; }
+  .priceTableBox { width: 100%; padding: 0; }
+  .priceTableBox a { margin-bottom: 20px; }
+  .priceTableBox a:nth-child(odd) { padding-right: 0; }
+  .priceTableBox a:nth-child(2n) { padding-left: 0; }
+}

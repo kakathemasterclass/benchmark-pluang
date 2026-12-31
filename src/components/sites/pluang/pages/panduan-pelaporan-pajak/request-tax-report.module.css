@@ -1,0 +1,14 @@
+.sectionWrapper { width: 100%; border-top: 1px solid rgba(0,0,0,.12); }
+.container { padding-bottom: 0 !important; }
+.title { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-52); color: #000; }
+.subtitle { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); color: #000; margin-top: 8px; }
+.tabsWrapper { width: 100%; justify-content: center; margin-top: 24px; }
+.downloadContainer { display: flex; flex-wrap: wrap; }
+.downloadWrapper { width: 100%; text-align: center; display: flex; justify-content: center; }
+.downloadButtonTax button { background-color: var(--primary-main) !important; color: var(--content-white) !important; border: 1px solid var(--primary-main) !important; border-radius: 50px; padding: 13px 24px 15px !important; }
+.downloadButtonTax button:hover { background-color: var(--primary-main-dark) !important; border-color: var(--primary-main) !important; }
+@media (max-width:900px) {
+  .title { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); letter-spacing: 0; }
+  .subtitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .wrapperContent { padding-left: 0; padding-right: 0; padding-top: 0 !important; }
+}

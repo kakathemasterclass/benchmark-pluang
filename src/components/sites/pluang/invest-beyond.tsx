@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import { AssetImage } from "./asset-image";
 import { ArrowIcon } from "./icons";
-import { sourceUrl } from "./links";
+import { PageLink } from "./shared/page-link";
 import styles from "./invest-beyond.module.css";
 
 interface ProductCard {
@@ -74,9 +74,9 @@ function CardShell({ card, className, tabbable = true }: { card: ProductCard; cl
     );
   }
   return (
-    <a href={sourceUrl(card.path)} className={className} tabIndex={tabbable ? undefined : -1}>
+    <PageLink href={card.path} className={className} tabIndex={tabbable ? undefined : -1}>
       <CardContent card={card} />
-    </a>
+    </PageLink>
   );
 }
 

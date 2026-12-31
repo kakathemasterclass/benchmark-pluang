@@ -1,0 +1,52 @@
+.section { width: 100%; border-bottom: 1px solid #131314; }
+.container { display: grid; grid-template-columns: 440px 1fr; grid-column-gap: 40px; column-gap: 40px; border-left: 1px solid #131314; border-right: 1px solid #131314; color: #fff; }
+.section>:global(.body-container) { padding: 80px 24px; }
+.title { margin: 0; font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); padding-bottom: 28px; white-space: nowrap; }
+.field { position: relative; display: flex; align-items: center; height: 44px; padding: 0 12px; border: 1px solid #3a3a3a; border-radius: 4px; }
+.field:focus-within { border-color: #fff; }
+.fieldLabel { position: absolute; top: -8px; left: 10px; padding: 0 4px; background: #000; font-size: var(--pl-font-size-11); line-height: var(--pl-line-height-14); color: #b3b3b3; }
+.fieldInput { flex: 1 1; min-width: 0; border: 0; outline: 0; background: transparent; font-size: var(--pl-font-size-15); color: #fff; }
+.fieldSuffix { font-size: var(--pl-font-size-12); color: #b3b3b3; }
+.resultLead { margin-top: 48px; font-size: 24px; line-height: 34px; }
+.resultValue { font-family: var(--font-family-display); font-size: 48px; font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-52); color: #02f690; word-break: break-all; padding: 16px 0; }
+.resultNote { font-size: 24px; line-height: var(--pl-line-height-30); color: #02f690; }
+.graph { min-width: 0; margin-top: 12px; }
+.dot { fill: #000; stroke: #6ee79b; stroke-width: 2; }
+.dotMobile { fill: #d9d9d9; }
+.edge { stroke: #6ee79b; stroke-width: 2; }
+.drop { stroke: #4d4d4d; stroke-width: 1; stroke-dasharray: 3 3; }
+.pointLabel { font-size: var(--pl-font-size-12); font-weight: var(--pl-font-weight-semibold); fill: #6ee79b; }
+.guide { stroke: #e6e6e6; stroke-width: 1; }
+.pillBox { display: flex; justify-content: center; height: 100%; }
+.pillBox.pillBoxStart { justify-content: flex-start; }
+.pill { display: inline-flex; align-items: center; height: 100%; padding: 0 10px; border-radius: 13px; background: #02f690; font-size: var(--pl-font-size-12); white-space: nowrap; color: #000; }
+.years { padding-top: 12px; }
+.yearsTrack { position: relative; height: 46px; }
+.yearZero, .year { position: absolute; top: 0; transform: translateX(-50%); }
+.yearZero { left: 0; font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); white-space: nowrap; color: #b3b3b3; }
+.year { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.yearRadio { position: relative; width: 18px; height: 18px; border: 1.5px solid #b3b3b3; border-radius: 50%; }
+.yearActive .yearRadio { border: 2px solid #fff; }
+.yearActive .yearRadio:before { content: ""; position: absolute; inset: 2px; border-radius: 50%; background: #fff; }
+.yearActive .yearRadio:after { content: ""; position: absolute; left: 50%; bottom: calc(100% + 2px); width: 1px; height: 13px; transform: translateX(-50%); background: #e6e6e6; }
+.yearLabel { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); white-space: nowrap; color: #b3b3b3; }
+.yearActive .yearLabel { color: #fff; }
+.footnotes { grid-column: 1/-1; margin-top: 40px; }
+.footnotes p { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-16); color: gray; margin: 0; padding: 0 0 8px; }
+.footnotes a { color: gray; text-decoration: none; border-bottom: 1px dotted gray; }
+@media (max-width:900px) {
+  .container { grid-template-columns: 1fr; }
+  .graph { margin-top: 16px; }
+  .section>:global(.body-container) { padding: 40px 16px; }
+  .title { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-36); padding-bottom: 16px; white-space: normal; }
+  .field { height: 52px; }
+  .resultLead { margin-top: 16px; font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-28); }
+  .resultValue { font-size: var(--pl-font-size-36); line-height: 44px; }
+  .resultNote { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-28); }
+  .yearsTrack { height: 52px; }
+  .year { gap: 8px; }
+  .yearLabel { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+  .hideMobile, .yearZero { display: none; }
+  .footnotes { margin-top: 32px; }
+  .footnotes p { font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-20); }
+}

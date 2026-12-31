@@ -1,0 +1,13 @@
+.cryptoFaqsTitle { margin: 0; font-size: var(--pl-font-size-34); font-weight: var(--pl-font-weight-regular); line-height: 42px; font-family: var(--font-family-display); color: #000; text-align: center; }
+.cryptoFaqsContentWrapper { max-width: 1440px; margin-left: auto; margin-right: auto; margin-top: 50px; padding-left: 0; padding-right: 0; }
+.cryptoFaqsButtonWrapper { width: 100%; margin-top: 40px; }
+.cryptoFaqsLinkContainer { display: flex; flex-wrap: nowrap; justify-content: center; }
+.cryptoFaqsLink { text-decoration: none; color: inherit; }
+.cryptoFaqsButton { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); color: #fff; background-color: #463cff; border: 1px solid #463cff; border-radius: 32px; transition: background-color .2s ease,border-color .2s ease; min-width: 64px; height: 52px; padding: 13px 24px 15px; cursor: pointer; }
+.cryptoFaqsButton:hover { background-color: #342dbf; color: #fff; }
+@media (max-width:900px) {
+  .cryptoFaqsTitle { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-36); }
+  .cryptoFaqsContentWrapper { margin-top: 32px; }
+  .cryptoFaqsButton { height: 48px; font-size: var(--pl-font-size-13); line-height: var(--pl-line-height-24); }
+  .cryptoFaqsButtonWrapper { margin-top: 32px; }
+}

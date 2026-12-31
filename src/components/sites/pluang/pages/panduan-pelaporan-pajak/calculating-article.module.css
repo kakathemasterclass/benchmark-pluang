@@ -1,0 +1,6 @@
+.outerWrapper { border-top: 1px solid rgba(0,0,0,.12); }
+.heading { display: block; font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-52); color: #000; }
+@media (max-width:900px) {
+  .outerWrapper { margin-top: 40px; }
+  .heading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+}

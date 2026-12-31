@@ -1,0 +1,9 @@
+.heroBannerTrading { padding-top: 96px !important; padding-bottom: 96px !important; background-image: url("/sites/pluang/pages/tradeBgImage.webp"); background-position: 50% 50%; background-size: cover; }
+@media (max-width:900px) {
+  .heroBannerTrading { padding-top: 52px !important; padding-bottom: 0 !important; }
+}
+.heroBannerTrading :global(.title-light) { font-weight: var(--pl-font-weight-regular); }
+.heroBannerTrading :global(.title-hero) { font-size: 4.5rem; font-weight: var(--pl-font-weight-semibold); line-height: 86px; letter-spacing: 1px; }
+@media (max-width:900px) {
+  .heroBannerTrading :global(.title-hero) { font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-52); }
+}

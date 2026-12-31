@@ -1,0 +1,56 @@
+.wrapper { background-color: #4f46e5; border-radius: 12px; padding: 32px 48px; margin-top: 24px; }
+.container { display: flex; flex-wrap: wrap; align-items: center; margin: 0 -12px; }
+.contentSection { flex-basis: 54.17%; max-width: 54.17%; padding: 0 12px; }
+.buttonSection { flex-basis: 45.83%; max-width: 45.83%; padding: 0 12px; display: flex; justify-content: flex-end; }
+.headerWrapper { display: flex; flex-direction: row; text-align: left; align-items: left; }
+.iconImage { width: 80px; height: 80px; }
+.textContent { margin-left: 32px; }
+.title { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-48); }
+.subtitle, .title { font-weight: var(--pl-font-weight-regular); color: #fff; }
+.subtitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+.buttonContainer { display: flex; flex-direction: row; width: auto; }
+.buttonPrimary button { padding: 15px 24px; font-size: var(--pl-font-size-16); white-space: nowrap; }
+.buttonPrimary button, .buttonPrimary button:hover { background-color: #fff; border: 1px solid #4f46e5; color: #4f46e5; }
+.buttonSecondary button { padding: 15px 24px; font-size: var(--pl-font-size-16); margin-left: 16px; white-space: nowrap; }
+.buttonSecondary button, .buttonSecondary button:hover { background-color: transparent; border: 1px solid #fff; color: #fff; }
+.modalWrapper { padding-top: 16px; }
+.modalHeader { text-align: center; }
+.modalTitle { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-26); color: #000; }
+.modalContent { margin-top: 16px; padding: 0 16px; max-height: 300px; overflow-y: auto; }
+.modalDescription { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); letter-spacing: .5px; }
+@media (max-width:900px) {
+  .modalDescription { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}
+.tipsList { padding-left: 25px; margin: 0; list-style-type: disc; }
+.tipsItem { margin-top: 20px; }
+.tipsItemTitle { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-20); letter-spacing: .5px; margin: 0; }
+@media (max-width:900px) {
+  .tipsItemTitle { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}
+.tipsItemDescription { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); letter-spacing: .5px; }
+@media (max-width:900px) {
+  .tipsItemDescription { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}
+.modalFooter { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); letter-spacing: .5px; margin-top: 24px; }
+@media (max-width:900px) {
+  .modalFooter { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+  .title { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-36); }
+  .subtitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-24); }
+  .contentSection { flex-basis: 49%; max-width: 49%; }
+  .buttonSection { flex-basis: 51%; max-width: 51%; }
+  .wrapper { padding: 20px; }
+}
+@media (max-width:768px) {
+  .wrapper { padding: 32px 16px; }
+  .modalTitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .buttonSection, .contentSection { flex-basis: 100%; max-width: 100%; }
+  .headerWrapper { flex-direction: column; text-align: center; align-items: center; }
+  .textContent { margin-left: 0; margin-top: 16px; margin-bottom: 16px; }
+  .buttonContainer { flex-direction: column; width: 100%; }
+  .buttonPrimary button { width: 100%; }
+  .buttonSecondary button { width: 100%; margin-left: 0; margin-top: 12px; }
+  .modalWrapper { padding-top: 24px; }
+  .modalContent { margin-top: 20px; padding: 0 24px; }
+  .title { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-36); }
+  .subtitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+}

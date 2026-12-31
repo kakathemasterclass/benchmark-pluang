@@ -1,0 +1,14 @@
+.container { width: 100%; }
+.container :global(.splide) :global(.splide__arrows) { position: absolute; top: -28px; width: 70px; right: 0; }
+.container :global(.splide) :global(.splide__arrows) button { width: 24px; height: 24px; background-image: var(--right-icon-url); background-position: 50%; background-repeat: no-repeat; background-size: cover; border: none; cursor: pointer; padding: 0; }
+.container :global(.splide) :global(.splide__arrows) button svg { display: none; }
+.container :global(.splide) :global(.splide__arrows) button:global(.splide__arrow--next) { margin-right: 0; }
+.container :global(.splide) :global(.splide__arrows) button:global(.splide__arrow--prev) { transform: rotate(180deg); top: -12px; margin-left: 0; background-image: var(--right-icon-url); background-position: 50%; background-repeat: no-repeat; background-size: cover; width: 24px; height: 24px; }
+.container :global(.splide) ul:global(.splide__pagination) { bottom: -22px; align-items: flex-start; justify-content: flex-start; padding: 0; }
+.container :global(.splide) ul:global(.splide__pagination) :global(.splide__pagination__page) { width: 6px; height: 6px; background: #d5d7dc; border-radius: 50%; margin: 0 4px; opacity: 1; transition: background .2s ease; }
+.container :global(.splide) ul:global(.splide__pagination) :global(.splide__pagination__page):global(.is-active) { background: #000; transform: scale(1); }
+.card { padding-right: 0; padding-left: 0; }
+@media (min-width:600px) {
+  .container :global(.splide) :global(.splide__arrows) { top: -36px; right: -12px; }
+  .container :global(.splide) :global(.splide__arrows) ul:global(.splide__pagination) { left: 0; bottom: -20px; }
+}

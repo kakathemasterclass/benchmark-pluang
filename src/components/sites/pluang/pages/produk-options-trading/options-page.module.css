@@ -1,0 +1,16 @@
+.optionsContainer { background-color: #000; }
+.whiteColor { color: #fff !important; background-color: #000 !important; }
+.bannerBackgroundColor { background: url("/sites/pluang/pages/optionslaunchedBg.webp") no-repeat 50%/cover; background-position: 50% 50%; background-size: cover; position: relative; width: 100%; overflow: hidden; box-sizing: border-box; padding-bottom: 0 !important; }
+.bannerImageSection { width: 450px !important; height: auto !important; }
+.significantContent { padding: 60px 0 120px; border-bottom: 1px solid #202224; }
+.significantTitle { font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #fff; letter-spacing: 0; text-align: center; font-family: var(--font-family-display); }
+.bannerContentSection { justify-content: center !important; display: flex !important; }
+@media (max-width:900px) {
+  .bannerContentSection { justify-content: center !important; display: flex !important; }
+  .bannerImageSection { width: 340px !important; height: auto !important; }
+  .significantContent { padding: 40px 0 80px; }
+  .significantTitle { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+}
+@media (max-width:600px) {
+  .bannerImageSection { width: 290px !important; height: auto !important; }
+}

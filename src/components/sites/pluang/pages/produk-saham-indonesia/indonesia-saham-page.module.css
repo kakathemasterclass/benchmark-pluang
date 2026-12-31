@@ -1,0 +1,11 @@
+.titleSection { color: #000 !important; }
+.cardSection { border: 1px solid #e6e9e8 !important; }
+.cardSection:hover { border: 1px solid #463cff !important; background-color: #ecebff !important; }
+.cardText, .cardText p { color: #000 !important; }
+.learnMore { color: #463cff !important; }
+.sliderWrapper :global(.splide__arrow) { background-color: #fff !important; border: 1px solid #e6e9e8 !important; }
+.sliderWrapper :global(.splide__arrow):hover { background-color: #ecebff !important; }
+@media (max-width:900px) {
+  .textCenter { text-align: center; }
+  .iconCenter { margin: 0 auto; }
+}

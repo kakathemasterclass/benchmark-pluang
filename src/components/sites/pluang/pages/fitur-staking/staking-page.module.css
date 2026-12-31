@@ -1,0 +1,5 @@
+.backgroundWrapper { background: #000; min-height: 100vh; width: 100%; }
+.whiteColor { color: #fff !important; background-color: #000 !important; }
+.articleTitle { color: #fff !important; }
+.cardContaner { background-color: transparent !important; border-radius: 12px; }
+.cardContaner:hover:before { content: ""; position: absolute; inset: 0; padding: 2px; border-radius: inherit; background: linear-gradient(135deg,#6a13bd,#8f3fe6 30%,#b56df4 60%,#f3d5ef) !important; -webkit-mask: linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0) !important; -webkit-mask-composite: xor; mask-composite: exclude !important; }

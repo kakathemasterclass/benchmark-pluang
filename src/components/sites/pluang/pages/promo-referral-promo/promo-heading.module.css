@@ -1,0 +1,11 @@
+.headingBlock { margin-top: 136px; margin-bottom: 24px; }
+.title { margin: 0; font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); letter-spacing: -.00833em; color: #000; }
+.subheading { margin: 8px 0 0; font-family: var(--font-family-default); font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); letter-spacing: .00938em; color: #000; }
+@media (min-width:600px) {
+  .headingBlock { margin-top: 124px; }
+}
+@media (min-width:900px) {
+  .headingBlock { margin-top: 100px; margin-bottom: 40px; }
+  .title { font-size: 4.5rem; line-height: 86px; }
+  .subheading { margin-top: 16px; font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+}

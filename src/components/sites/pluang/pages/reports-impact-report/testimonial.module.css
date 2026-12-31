@@ -1,0 +1,29 @@
+.heading { font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); font-family: var(--font-family-display); line-height: var(--pl-line-height-52); text-align: center; color: #dcbe91; margin-bottom: 50px; padding-top: 60px; }
+.testimonialSection { white-space: nowrap; margin-bottom: 60px; }
+.testimonialSection::-webkit-scrollbar { display: none; }
+.card { border-radius: 12px; border: 1px solid #202224; background-color: #000; padding: 24px; }
+.card .seeMoreBtn { background: none; border: none; color: #cefe06; padding: 0; cursor: pointer; }
+.content { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); white-space: normal; color: #fff; }
+.content { display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; }
+.userSay { display: flex; justify-content: space-between; margin-top: 40px; }
+.userSay .userName { display: flex; }
+.userSay .userName .name { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-24); color: #fff; margin-left: 12px; white-space: normal; }
+.userSay .userName .name span { color: gray; display: block; }
+.gradientBackground { position: relative; width: 100%; }
+.gradientBackground:before { content: ""; background: #000; background: linear-gradient(1turn,rgba(0,0,0,.93),transparent); height: 50px; position: absolute; top: -50px; left: 0; width: 100%; z-index: 99; }
+@media (max-width:900px) {
+  .heading { margin-bottom: 32px; font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .card { padding: 16px; position: relative; }
+  .card .content { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+  .commaIcon { position: absolute; bottom: 70px; right: 14px; }
+  .userSay { margin-top: 32px; }
+  .userSay .userName .name span { font-size: var(--pl-font-size-14); }
+  .testimonialSection { margin-bottom: 32px; }
+}
+.content2 { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); white-space: normal; color: #000; }
+.userSay .userName .name2 { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-24); color: #000; margin-left: 12px; white-space: normal; }
+.userSay .userName .name2 span { color: gray; display: block; }
+@media (max-width: 900px) {
+  .content2 { margin-top: 16px; font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+  .userSay .userName .name2 span { font-size: var(--pl-font-size-14); }
+}

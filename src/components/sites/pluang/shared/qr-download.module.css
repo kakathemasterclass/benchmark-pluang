@@ -1,0 +1,12 @@
+.content { display: flex; flex-direction: column; width: 100%; height: 100%; text-align: center; }
+.title { font-size: var(--pl-font-size-28); font-weight: var(--pl-font-weight-regular); color: #000; margin-top: 24px; margin-bottom: 16px; }
+.code { width: 240px; height: 240px; margin: 0 auto; }
+.text { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); color: #000; margin-bottom: 24px; }
+.stores a { display: inline-block; }
+.download { display: none; }
+@media (max-width: 899.98px) {
+  .title, .code, .stores { display: none; }
+  .text { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-32); font-weight: var(--pl-font-weight-semibold); margin-top: 12px; }
+  .download { display: block; }
+  .download a { display: flex; align-items: center; justify-content: center; width: 100%; height: 52px; margin-bottom: 20px; border-radius: 50px; background: #463cff; color: #fff; font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-semibold); }
+}

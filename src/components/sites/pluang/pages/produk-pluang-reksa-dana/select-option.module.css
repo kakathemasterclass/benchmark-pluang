@@ -1,0 +1,32 @@
+.dropdownContainer { position: relative; }
+.dropdownToggle { cursor: pointer; display: flex; align-items: center; justify-content: space-between; }
+.dropdownIcon { color: rgba(0,0,0,.8); }
+.fundInfo { display: flex; flex-direction: row; align-items: center; cursor: pointer; width: calc(100% - 40px); }
+.fundIcon { height: 40px; width: 40px; object-fit: cover; }
+.fundDetails { margin-left: 12px; display: grid; }
+.fundName { text-overflow: ellipsis; overflow: hidden; white-space: nowrap; width: 150px; font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); color: #000; }
+@media (max-width:900px) {
+  .fundName { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}
+.fundPrice { color: #666; margin-top: 4px; display: block; font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); color: #000; }
+@media (max-width:900px) {
+  .fundPrice { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}
+@media (max-width:1024px) {
+  .fundName { width: 100px; }
+}
+@media (max-width:900px) {
+  .fundName { width: 100px; }
+  .fundDetails { margin-left: 8px; margin-top: 12.8px; }
+  .fundInfo { flex-direction: column; }
+  .showOnMobile { display: block; }
+}
+.dropdownContent { background-color: #fff; border-radius: 12px; border: 1px solid #e0e0e0; padding: 8px; width: 280px; position: absolute; left: 0; top: 80px; overflow: auto; height: 380px; z-index: 1000; }
+.customSelect { display: flex; align-items: center; padding: 12.8px 16px; cursor: pointer; border-bottom: 1px solid #e0e0e0; }
+.optionContent { display: flex; justify-content: space-between; padding-left: 8px; width: calc(100% - 40px); }
+.optionIcon { height: 40px; width: 40px; object-fit: cover; }
+.deleteButton, .deleteButton:hover { background-color: transparent; box-shadow: none; }
+.deleteButton { padding: 0; min-width: 0; line-height: 0; margin-left: 16px; border: none; cursor: pointer; }
+@media (max-width: 900px) {
+  .dropdownContent { width: 226px; }
+}

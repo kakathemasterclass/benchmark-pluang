@@ -1,0 +1,5 @@
+.searchContainer { display: flex; align-items: center; cursor: pointer; background-color: #f0f0f0; height: 40px; border-radius: 8px; padding: 0 16px; width: 100%; font-size: var(--pl-font-size-14); z-index: 111; }
+.searchText { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); margin-left: 12px; color: #6f6f6f; min-width: 0; text-overflow: ellipsis; overflow: hidden; text-wrap: nowrap; }
+@media (max-width:768px) {
+  .searchText { margin-left: 8px; }
+}

@@ -1,0 +1,13 @@
+.mainWrapper { background-color: var(--primary-main); overflow: hidden; width: 100%; }
+.heroImage { width: 240px !important; height: 240px !important; }
+.contentWrapper { width: 70% !important; }
+.heroContent h2, .heroContent h5 { color: var(--content-white) !important; }
+.heroContent h1 { margin-bottom: 40px !important; }
+.heroContent h1 span { font-weight: var(--pl-font-weight-semibold) !important; }
+.heroContent { padding: 60px 60px 0 !important; width: 100% !important; overflow: hidden !important; max-width: 1160px !important; margin: 0 auto !important; display: flex !important; }
+.imageWrapper { width: 30% !important; display: flex !important; justify-content: flex-end !important; }
+@media (max-width:900px) {
+  .heroImage { width: 180px !important; height: 180px !important; }
+  .contentWrapper, .imageWrapper { width: 100% !important; }
+  .imageWrapper { justify-content: center !important; }
+}

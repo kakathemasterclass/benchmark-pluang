@@ -1,0 +1,11 @@
+.topMargin { margin-top: 32px; }
+.breadcrumbContainer { display: flex; flex-wrap: wrap; font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); font-weight: var(--pl-font-weight-regular); margin-bottom: 14px; overflow: hidden; }
+.breadcrumbContainer a { color: #a0a4ab; }
+.breadcrumbContainer .currentPage, .breadcrumbContainer a { text-transform: capitalize; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; display: inline-block; }
+.breadcrumbContainer>span { display: inline-flex; align-items: center; flex-shrink: 0; max-width: 100%; }
+.breadcrumbContainer .separator { color: #a0a4ab; margin: 0 4px; flex-shrink: 0; }
+@media (max-width:599px) {
+  .breadcrumbContainer { font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); margin-bottom: 12px; }
+  .breadcrumbContainer a { max-width: 120px; }
+  .breadcrumbContainer .currentPage { max-width: 150px; }
+}

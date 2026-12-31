@@ -4,7 +4,7 @@ import { useState } from "react";
 import { cn } from "@/lib/utils";
 import { AssetImage } from "./asset-image";
 import { ArrowIcon } from "./icons";
-import { sourceUrl } from "./links";
+import { PageLink } from "./shared/page-link";
 import { PriceChart, type PriceSeries } from "./price-chart";
 import prices from "./prices.json";
 import styles from "./investment-assets.module.css";
@@ -78,9 +78,9 @@ export function InvestmentAssets() {
                   {money(series.price, asset.currency)}
                   {unit}
                 </span>
-                <a href={sourceUrl(asset.path)} className={styles.open} aria-label={`Buka ${asset.name}`}>
+                <PageLink href={asset.path} className={styles.open} aria-label={`Buka ${asset.name}`}>
                   <ArrowIcon />
-                </a>
+                </PageLink>
               </div>
               {change}
             </div>
@@ -107,9 +107,9 @@ export function InvestmentAssets() {
           </div>
         </div>
       </div>
-      <a href={sourceUrl("/explore")} className={styles.explore}>
+      <PageLink href="/explore" className={styles.explore}>
         Eksplor Aset Lainnya
-      </a>
+      </PageLink>
     </section>
   );
 }

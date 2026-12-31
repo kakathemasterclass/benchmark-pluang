@@ -1,0 +1,29 @@
+.picker { position: relative; z-index: 10000; background: #fff; border: 1px solid #e6e9e8; border-radius: 12px; box-shadow: 0 16px 44px rgba(0,0,0,.12); overflow: hidden; }
+.search { width: 100%; border: none; border-bottom: 1px solid #e6e9e8; padding: 13px 16px; font-size: var(--pl-font-size-12); font-family: inherit; outline: none; }
+.search::placeholder { color: #a0a4ab; }
+@media (max-width:900px) {
+  .search { font-size: var(--pl-font-size-16); }
+}
+.chips { display: flex; gap: 7px; padding: 12px 16px 4px; flex-wrap: wrap; }
+.chip { display: inline-flex; align-items: center; gap: 5px; border: none; background: #f3f4f5; color: #7e8288; font-family: inherit; font-size: var(--pl-font-size-11); font-weight: var(--pl-font-weight-semibold); padding: 6px 13px; border-radius: 999px; cursor: pointer; }
+.chip.chipLocked, .chip:disabled { opacity: .45; cursor: not-allowed; }
+.chipActive { background: #463cff; color: #fff; font-weight: var(--pl-font-weight-semibold); }
+.list { list-style: none; margin: 0; padding: 8px 6px 6px; max-height: 320px; overflow-y: auto; }
+.row { display: flex; align-items: center; gap: 11px; width: 100%; padding: 10px 12px; border: none; border-radius: 8px; background: transparent; font-family: inherit; text-align: left; cursor: pointer; }
+.row:hover { background: #f3f4f5; }
+.row img { border-radius: 999px; }
+.rowText { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.rowName { font-weight: var(--pl-font-weight-semibold); font-size: var(--pl-font-size-12); color: #000; }
+.rowMeta { font-size: 11.5px; color: #a0a4ab; }
+.hint { display: flex; align-items: center; gap: 6px; margin: 0; padding: 10px 16px; border-top: 1px solid #e6e9e8; font-size: var(--pl-font-size-11); color: #a0a4ab; }
+@media (max-width:620px) {
+  .search { padding: 11px 14px; }
+  .chips { gap: 6px; padding: 10px 14px 2px; }
+  .chip { padding: 5px 11px; font-size: 11.5px; }
+  .list { padding: 6px 6px 4px; max-height: 50vh; }
+  .row { gap: 9px; padding: 8px 10px; }
+  .row img { width: 30px; height: 30px; }
+  .rowName { font-size: 13.5px; }
+  .rowMeta { font-size: var(--pl-font-size-11); }
+  .hint { padding: 9px 14px; font-size: 11.5px; }
+}

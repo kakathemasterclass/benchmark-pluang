@@ -1,0 +1,21 @@
+.appSection { width: 100%; background-color: #eef2ff; border-radius: 24px 24px 0 0; padding-top: 32px; padding-left: 32px; padding-right: 32px; line-height: 0; margin-bottom: 50px; }
+.container { display: flex; flex-wrap: wrap; gap: 48px; justify-content: center; }
+.gridItem { width: calc(25% - 36px); box-sizing: border-box; }
+.itemContent { display: flex; align-items: center; flex-direction: column; }
+.badge { color: #fff; width: 24px; height: 24px; background-color: #463cff; border-radius: 50px; text-align: center; line-height: var(--pl-line-height-24); font-size: var(--pl-font-size-12); font-weight: var(--pl-font-weight-semibold); }
+@media (max-width:900px) {
+  .badge { font-size: var(--pl-font-size-14); }
+}
+.description { margin-top: 8px; text-align: center; min-height: 84px; width: 100%; font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-28); }
+@media (max-width:900px) {
+  .description { font-size: var(--pl-font-size-16); }
+}
+.imageWrapper { margin-top: 24px; }
+@media (max-width:900px) {
+  .container { gap: 40px; }
+  .gridItem { width: calc(50% - 36px); }
+  .appSection { border-radius: 0; }
+}
+@media (max-width:600px) {
+  .gridItem { width: 100%; }
+}

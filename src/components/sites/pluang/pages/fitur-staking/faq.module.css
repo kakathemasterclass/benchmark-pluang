@@ -1,0 +1,16 @@
+.faqsTitle { font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); font-family: var(--font-family-display); color: #fff; text-align: center; }
+.faqsButtonWrapper { width: 100%; margin-top: 40px; }
+.faqsLinkContainer { display: flex; flex-wrap: nowrap; justify-content: center; }
+.faqsLinkContainer button { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); color: #000; background-color: #cefe06; border: 1px solid #cefe06; border-radius: 32px; transition: background-color .2s ease,border-color .2s ease; min-width: 64px; height: 52px; padding: 13px 24px 15px; cursor: pointer; }
+.faqsLinkContainer button:hover { background-color: #b4df03; color: #000; }
+.faqsLink { text-decoration: none; color: inherit; }
+.arrowIcon { filter: brightness(.5) invert(1); }
+.faqBackgroundColor { background-color: #000 !important; border-bottom: 1px solid #202224 !important; }
+.faqBackgroundColor .title { color: #fff; }
+.faqBackgroundColor .descriptionColor { color: #b3b3b3; }
+.faqBackgroundColor .descriptionColor a { color: #cefe06 !important; }
+@media (max-width:900px) {
+  .faqsTitle { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .faqsButtonWrapper { margin-top: 32px; }
+  .faqsButton { height: 48px; font-size: var(--pl-font-size-13); line-height: var(--pl-line-height-20); }
+}

@@ -1,0 +1,36 @@
+.tabActive { color: var(--primary-main,#463cff); border: 1px solid var(--primary-main,#463cff); background-color: var(--primary-light,#f5f5ff) !important; }
+.slideItem { width: 100%; position: relative; }
+.bannerWrapper { border-bottom: 1px solid rgba(0,0,0,.12); border-top: 1px solid rgba(0,0,0,.12); }
+.bannerContainer { display: flex; align-items: center; flex-direction: row; width: 100%; }
+.bannerContainerReverse { flex-direction: row-reverse; }
+.leftColumn { width: 100%; box-sizing: border-box; padding-top: 24px; padding-bottom: 24px; }
+.contentWrapper { min-height: auto; width: 100%; text-align: left; padding-left: 140px; padding-right: 140px; }
+.slideTitle { font-size: var(--pl-font-size-40); font-family: var(--font-family-display); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #000; width: 100%; margin: 0 0 8px; }
+.slideTitle span { color: #463cff; font-weight: var(--pl-font-weight-semibold); }
+.description { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: 1.57; color: #000; width: 100%; }
+.rightColumn { width: 100%; box-sizing: border-box; }
+.bannerImageWrapper, .bannerImage { width: 100%; max-width: 100%; height: auto; display: flex; }
+.bannerWrapperBorderNone { border-bottom: none; border-top: none; }
+.linkWrapper { margin-top: 10px; }
+.linkWrapper a { color: #463cff; text-decoration: none; font-size: var(--pl-font-size-12); }
+@media (max-width:900px) {
+  .linkWrapper a { font-size: var(--pl-font-size-14); }
+}
+.linkWrapper img { width: 12px; height: 12px; margin-left: 4px; }
+@media (max-width:1124px) {
+  .leftColumn { padding-left: 80px; padding-right: 80px; }
+  .contentWrapper { padding-left: 40px; padding-right: 40px; }
+}
+@media (max-width:900px) {
+  .leftColumn { padding-left: 80px; padding-right: 80px; }
+  .contentWrapper { padding-left: 40px; padding-right: 40px; }
+  .leftColumn { padding: 0; }
+  .slideTitle { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-36); }
+  .description { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}
+@media (max-width:600px) {
+  .bannerContainer { flex-direction: column-reverse; padding-bottom: 20px; }
+  .description { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .leftColumn { width: 100%; padding: 0; }
+  .contentWrapper { text-align: center; padding: 24px 22px; }
+}

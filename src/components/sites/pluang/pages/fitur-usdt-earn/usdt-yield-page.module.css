@@ -1,0 +1,43 @@
+.hero { position: relative; isolation: isolate; overflow: hidden; background: #0a0824; }
+.usdtEarnPage { width: 100%; overflow-x: hidden; background-color: #000; color: #fff; }
+.usdtEarnPage .heroBannerWrapper { position: relative; z-index: 1; padding-top: 60px; padding-bottom: 0; }
+.usdtEarnPage .heroContent>p { margin-top: 16px; margin-bottom: 16px; font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); color: #b3b3b3; }
+.usdtEarnPage .heroImage { display: flex; justify-content: center; }
+.usdtEarnPage .heroImage img { -webkit-mask-image: linear-gradient(180deg,#000 81%,rgba(0,0,0,.8) 82%,transparent 98%); mask-image: linear-gradient(180deg,#000 81%,rgba(0,0,0,.8) 82%,transparent 98%); }
+.usdtEarnPage .heroBannerImage { width: 100%; height: auto; }
+.usdtEarnPage .heroDownload { display: inline-block; }
+.usdtEarnPage .heroDownloadButton { display: inline-flex; align-items: center; justify-content: center; height: 52px; margin: 0; padding: 0 32px; border: 0; border-radius: 999px; background: #cefe06; box-shadow: none; font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); color: #0b0b0b; }
+.usdtEarnPage .heroDownloadButton:hover { background: #c4ec00; }
+.faq { --yield-faq-padding: 60px 16px; --yield-faq-title-size-mobile: var(--pl-font-size-32); --yield-faq-title-line-mobile: var(--pl-line-height-38); }
+.steps {
+  --yield-steps-column-flex: 0 1 520px;
+  --yield-steps-column-width: auto;
+  --yield-steps-column-min-width: 0;
+  --yield-steps-column-max-width: none;
+  --yield-steps-column-flex-mobile: none;
+  --yield-step-gap: 24px;
+  --yield-step-number-size: var(--pl-font-size-20);
+  --yield-step-number-line: var(--pl-line-height-28);
+  --yield-step-title-flex: 1;
+  --yield-step-title-max-width: 416px;
+  --yield-step-title-size: 24px;
+  --yield-step-title-line: 34px;
+  --yield-steps-gutter-mobile: 16px;
+  --yield-steps-image-gap-mobile: 16px;
+}
+.otherFeatures { --yield-cta-color: #cefe06; --yield-gutter-mobile: 16px; --yield-heading-line-mobile: var(--pl-line-height-38); }
+@media (min-width:901px) {
+  .usdtEarnPage :global(.body-container) { max-width: 1280px; }
+}
+@media (max-width:999px) {
+  .usdtEarnPage .heroBannerWrapper { padding-top: 52px; }
+  .usdtEarnPage .heroContent { text-align: left; }
+  .usdtEarnPage .heroContent>p { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+  .usdtEarnPage .heroImage { justify-content: center; }
+  .usdtEarnPage .heroBannerImage { width: 100%; }
+  .usdtEarnPage .heroDownload, .usdtEarnPage .heroDownload a { display: block; width: 100%; }
+}
+@media (max-width:600px) {
+  .usdtEarnPage .heroDownloadButtonPc { display: none; }
+  .usdtEarnPage .heroDownloadButton { width: 100%; }
+}

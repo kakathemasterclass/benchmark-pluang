@@ -1,0 +1,10 @@
+.gallerySection { width: 100%; }
+.sectionHeader { margin-bottom: 32px; }
+.sectionTitle { font-size: var(--pl-font-size-28); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-36); color: #000; }
+.imageContainer { display: flex; gap: 16px; flex-wrap: nowrap; height: auto; overflow: hidden; margin-bottom: 0; }
+.imageItem img { width: 100%; height: auto; border-radius: 16px; }
+.secondSection { margin-top: 50px; }
+@media (max-width:600px) {
+  .imageContainer { gap: 8px; }
+  .sectionTitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+}

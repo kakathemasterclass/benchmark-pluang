@@ -1,0 +1,12 @@
+.tabsContainer { width: 100%; display: flex; justify-content: center; }
+.tabsWrapper { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 0 20px; }
+.tab { height: 48px; font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-18); border: 1px solid #9ba2a8; background-color: #fff; color: #000; border-radius: 50px; padding: 14px 20px; cursor: pointer; white-space: nowrap; }
+.tabActive, .tab:hover { border: 1px solid #463cff; color: #463cff; }
+.tabActive { background-color: #f5f5ff !important; }
+@media (max-width:900px) {
+  .tabsWrapper { gap: 8px; }
+  .tab { height: 36px; font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-14); padding: 10px 16px; }
+  .tabsContainer { margin-bottom: 24px; }
+  .tabsWrapper { padding: 0 12px; overflow-x: auto; justify-content: flex-start; flex-wrap: nowrap; -webkit-overflow-scrolling: touch; -ms-overflow-style: none; scrollbar-width: none; }
+  .tabsWrapper::-webkit-scrollbar { display: none; }
+}

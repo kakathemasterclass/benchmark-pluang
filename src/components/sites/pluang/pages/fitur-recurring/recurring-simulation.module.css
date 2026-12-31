@@ -1,0 +1,27 @@
+.simulationTitle { text-align: center; width: 100%; margin: 60px 0; }
+.simulationDescription { text-align: center; width: 100%; }
+.expandIcon { position: absolute; right: 0; display: none; }
+.simulationContainer { width: 100%; max-width: 1160px; padding: 0 20px; margin: 0 auto; }
+.simulationCardContainer { display: flex; gap: 50px; flex-direction: row; padding: 56px 0; }
+.simulationImageWrapper { width: 76%; position: relative; }
+.simulationImage { width: 100%; height: auto; }
+.simulationContent { display: flex; flex-direction: column; gap: 20px; width: 24%; }
+.simulationCard { border-radius: 20px; border: 1px solid #e6e6e6; overflow: hidden; background: #fff; }
+.simulationCardHighlight .cardHeader { background: linear-gradient(90deg,#4f46e5,#4338ca); color: #fff; }
+.cardHeader { padding: 8px 16px; background: #cfe0da; text-align: center; }
+.cardBody { padding: 24px; }
+.cardBody .cardRow { margin-bottom: 8px; }
+.cardBody .cardRow:last-child { margin-bottom: 0; }
+.value { font-weight: var(--pl-font-weight-semibold); }
+.positive { color: #1fc62a; }
+@media (max-width:900px) {
+  .simulationCardContainer { gap: 32px; padding: 24px 0; }
+  .simulationImageWrapper { width: 65%; }
+  .simulationContent { width: 35%; }
+}
+@media (max-width:600px) {
+  .simulationTitle { margin: 40px 0; }
+  .expandIcon { display: block; }
+  .simulationCardContainer { gap: 42px; flex-direction: column; padding: 40px 0; }
+  .simulationContent, .simulationImageWrapper { width: 100%; }
+}

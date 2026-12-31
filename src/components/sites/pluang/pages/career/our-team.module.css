@@ -1,0 +1,13 @@
+.wrapper { position: relative; width: 100%; }
+.bgImageWrapper { position: absolute; bottom: 36%; z-index: -1; left: 0; width: 100%; display: block; }
+.contentWrapper { width: 100%; }
+.header { display: block; }
+.heading { font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); font-family: var(--font-family-display); }
+.description { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); margin-top: 16px; }
+@media (max-width:768px) {
+  .container { padding-left: 20px; padding-right: 20px; }
+  .bgImageWrapper { bottom: 49%; }
+}
+@media (max-width:600px) {
+  .bgImageWrapper { display: none; }
+}

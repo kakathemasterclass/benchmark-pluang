@@ -1,0 +1,12 @@
+.oneDayPrice { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; height: 100%; box-sizing: border-box; }
+.priceRow { display: flex; justify-content: center; font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); font-weight: var(--pl-font-weight-semibold); letter-spacing: 1px; color: #000; }
+.goldWeight { margin-left: 2px; }
+.changeRow { display: flex; align-items: center; justify-content: center; min-height: 38px; padding-top: 4px; font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+.changeRow.profit > span:first-child { color: #00c333; }
+.changeRow.loss > span:first-child { color: #ff4c25; }
+.changeRow.neutral > span:first-child { color: #7e8288; }
+.durationTitle { margin-left: 8px; color: #000; }
+@media (max-width: 900px) {
+  .priceRow { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-30); }
+  .changeRow { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}

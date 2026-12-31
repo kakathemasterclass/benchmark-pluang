@@ -1,0 +1,7 @@
+.sparkline { width: 80px; height: 36px; }
+@media (max-width:900px) {
+  .sparkline { width: 63.5px; height: 19.5px; }
+}
+@media (max-width:600px) {
+  .sparkline { width: 64px; height: 36px; }
+}

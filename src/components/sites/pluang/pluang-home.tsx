@@ -2,6 +2,7 @@ import { AnytimeAnywhere } from "./anytime-anywhere";
 import { AwardsPartners } from "./awards-partners";
 import { DiscoverUpdates } from "./discover-updates";
 import { DownloadWidget } from "./download-widget";
+import { HOME_SEO } from "./footer-content";
 import { HeroBanner } from "./hero-banner";
 import { InvestBeyond } from "./invest-beyond";
 import { InvestmentAssets } from "./investment-assets";
@@ -30,7 +31,7 @@ export function PluangHome() {
         <AwardsPartners />
         <SuperApp />
       </main>
-      <SiteFooter />
+      <SiteFooter seo={HOME_SEO} />
       <DownloadWidget />
     </>
   );

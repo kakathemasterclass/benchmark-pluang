@@ -1,0 +1,10 @@
+.container { width: 100%; }
+.cardContent { display: flex; flex-direction: column; cursor: pointer; }
+.cardContent .description { color: #6f6f6f; }
+.cardContent:hover .title { color: var(--primary-main); }
+.cardContent .title { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-28); font-weight: var(--pl-font-weight-semibold); color: var(--content-black); margin-bottom: 8px; }
+.description { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); font-weight: var(--pl-font-weight-regular); color: var(--additional-primary); }
+@media (max-width:900px) {
+  .title { margin-bottom: 4px; font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .description { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}

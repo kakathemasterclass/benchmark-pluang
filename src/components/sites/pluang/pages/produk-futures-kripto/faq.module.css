@@ -1,0 +1,31 @@
+.faqsTitle { font-size: var(--pl-font-size-34); font-weight: var(--pl-font-weight-regular); line-height: 42px; font-family: var(--font-family-display); color: #fff; text-align: center; }
+.faqsButtonWrapper { width: 100%; margin-top: 40px; }
+.faqsLinkContainer { display: flex; flex-wrap: nowrap; justify-content: center; }
+.faqsLinkContainer button { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); color: #000; background-color: #cefe06; border: 1px solid #cefe06; border-radius: 32px; transition: background-color .2s ease,border-color .2s ease; min-width: 64px; height: 52px; padding: 13px 24px 15px; cursor: pointer; }
+.faqsLinkContainer button:hover { background-color: #b4df03; color: #000; }
+.faqsLink { text-decoration: none; color: inherit; }
+.arrowIcon { filter: brightness(.5) invert(1); }
+.faqBackgroundColor { border-bottom: 1px solid #2c2e30 !important; }
+.faqBackgroundColor .title { color: #fff; }
+.faqBackgroundColor .descriptionColor { color: #b3b3b3; }
+.faqBackgroundColor .descriptionColor a { color: #cefe06 !important; }
+.faqBackgroundColor .descriptionColor :global(.listBox_main) { width: 100%; max-width: 672px; display: flex; flex-direction: row; margin-top: 16px; }
+.faqBackgroundColor .descriptionColor :global(.listBox_main) :global(.listBox) { width: 50%; border: 1px solid #202224; border-radius: 12px; padding: 24px; margin-right: 16px; }
+.faqBackgroundColor .descriptionColor :global(.listBox_main) :global(.listBox) ul { padding-left: 16px; margin: 8px 0 0; }
+.faqBackgroundColor .descriptionColor :global(.listBox_main) :global(.listBox) ul:global(.dFlex) { padding: 0; margin: 0; list-style-type: none; }
+.faqBackgroundColor .descriptionColor :global(.listBox_main) :global(.listBox) ul:global(.dFlex) li { display: flex; justify-content: space-between; line-height: var(--pl-line-height-26); margin-bottom: 8px; margin-top: 0; }
+.faqBackgroundColor .descriptionColor :global(.listBox_main) :global(.listBox) ul:global(.dFlex) li:global(.mainTitleList) { margin-top: 16px; margin-bottom: 0; padding-top: 16px; border-top: 1px solid #202224; }
+.faqBackgroundColor .descriptionColor :global(.listBox_main) :global(.listBox) ul:global(.dFlex) li:global(.mainTitleList) label, .faqBackgroundColor .descriptionColor :global(.listBox_main) :global(.listBox) ul:global(.dFlex) li:global(.mainTitleList) span { color: #fff; font-size: var(--pl-font-size-18); }
+.faqBackgroundColor .descriptionColor :global(.listBox_main) :global(.listBox) p { margin: 0; }
+.faqBackgroundColor .descriptionColor :global(.listBox_main) :global(.listBox):last-of-type { margin-right: 0; margin-bottom: 0; }
+@media (max-width:900px) {
+  .faqBackgroundColor .descriptionColor :global(.listBox_main) { width: 100%; flex-direction: column; }
+  .faqBackgroundColor .descriptionColor :global(.listBox_main) :global(.listBox) { width: 100%; padding: 16px; margin-right: 0; margin-bottom: 16px; }
+  .faqBackgroundColor .descriptionColor :global(.listBox_main) :global(.listBox):last-of-type { margin-bottom: 0; }
+}
+.faqBackgroundColor { background-color: #000 !important; }
+@media (max-width:900px) {
+  .faqsTitle { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-36); }
+  .faqsButton { height: 48px; font-size: var(--pl-font-size-13); line-height: var(--pl-line-height-20); }
+  .faqsButtonWrapper { margin-top: 32px; }
+}

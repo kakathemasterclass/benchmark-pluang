@@ -1,0 +1,4 @@
+.cardsContainer { display: grid; grid-template-columns: repeat(2,1fr); grid-gap: 24px; gap: 24px; }
+@media (max-width:900px) {
+  .cardsContainer { grid-template-columns: 1fr; gap: 12px; }
+}

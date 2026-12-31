@@ -1,0 +1,9 @@
+.heading { font-size: 72px; font-weight: var(--pl-font-weight-regular); font-family: var(--font-family-display); line-height: 86px; text-align: center; color: #dcbe91; padding-top: 60px; }
+.startTrading { width: 100%; display: flex; justify-content: center; }
+.startTrading .btnTrading { width: auto; padding: 13px 24px 15px; background-color: #cefe06; border-radius: 100px; display: inline-block; font-size: var(--pl-font-size-16); color: #000; cursor: pointer; justify-content: center; align-items: center; display: flex; margin: 40px 0; border: none; }
+.impactGraphic { text-align: center; display: flex; margin-top: 60px; }
+.impactGraphic img { width: 100%; height: auto; }
+@media (max-width:900px) {
+  .heading { padding-top: 32px; font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-52); }
+  .startTrading .btnTrading { margin: 32px 0 0; }
+}

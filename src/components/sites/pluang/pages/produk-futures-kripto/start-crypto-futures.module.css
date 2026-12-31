@@ -1,0 +1,37 @@
+.wrapper { line-height: 0; background-image: url("/sites/pluang/pages/backgroundCryptoFutures.webp"); background-position: 50% 50%; background-size: cover; position: relative; padding-top: 48px; padding-bottom: 48px; }
+.container { padding-left: 160px; padding-right: 160px; width: 100%; max-width: 1440px; margin: 0 auto; display: flex; gap: 24px; }
+.contentSection { flex: 1 1; }
+.headingWrapper { margin-bottom: 40px; text-align: left; }
+.heading { font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #fff; letter-spacing: 0; font-family: var(--font-family-display); }
+.tabItem { border: 1px solid transparent; border-radius: 8px; padding: 20px; margin-bottom: 16px; cursor: pointer; transition: all .3s ease-in-out; }
+.tabItemActive { border: 1px solid #cefe06; border-radius: 8px; padding: 20px; margin-bottom: 16px; cursor: pointer; background-color: #131415; transition: all .3s ease-in-out; }
+.tabHeader { display: flex; flex-wrap: nowrap; margin-bottom: 12px; }
+.tabNumber { font-weight: var(--pl-font-weight-regular); padding-right: 8px; }
+.tabNumber, .tabTitle { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-28); color: #fff; }
+.tabTitle { font-weight: var(--pl-font-weight-semibold); }
+.tabDescription { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-24); color: #b3b3b3; letter-spacing: 0; }
+.imageSection { flex: 1 1; }
+.imageWrapper { display: flex; justify-content: flex-end; margin-top: 0; }
+.imageWrapper img { width: 300px; height: auto; }
+@media (max-width:900px) {
+  .wrapper { padding-top: 40px; padding-bottom: 40px; }
+  .container { padding-left: 20px; padding-right: 20px; gap: 0; }
+  .contentSection { height: inherit; }
+  .headingWrapper { text-align: center; }
+  .tabItemActive, .tabItem { margin-bottom: 8px; }
+  .imageSection { margin-top: 16px; }
+  .imageWrapper { justify-content: flex-end; }
+  .heading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); text-align: left; }
+  .tabNumber, .tabTitle { font-size: var(--pl-font-size-19); line-height: var(--pl-line-height-28); }
+  .tabDescription { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+  .imageWrapper img { width: 200px; }
+}
+@media (max-width:600px) {
+  .wrapper { padding-top: 40px; padding-bottom: 40px; }
+  .container { flex-direction: column; gap: 0; }
+  .heading { text-align: center; }
+  .tabItemActive, .tabItem { margin-bottom: 8px; }
+  .imageSection { margin-top: 16px; }
+  .imageWrapper { justify-content: center; }
+  .imageWrapper img { width: 240px; }
+}

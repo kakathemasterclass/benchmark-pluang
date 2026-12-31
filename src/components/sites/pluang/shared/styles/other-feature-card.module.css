@@ -1,0 +1,34 @@
+.section { width: 100%; max-width: 1440px; margin: 60px auto 120px; padding-left: 160px; padding-right: 160px; }
+.titleWrap { text-align: center; }
+.title { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); margin: 0; }
+.titleLight { color: #fff; }
+.titleDark { color: #000; }
+.grid { display: flex; flex-wrap: wrap; justify-content: center; text-align: center; margin-top: 50px; }
+.gridDefault { --col-md: 20; --col-sm: 25; }
+.gridPro { --col-md: 33.33; --col-sm: 50; }
+.card { flex: 0 0 calc(var(--col-md, 20)*1%); min-width: 0; margin-bottom: 32px; padding: 16px; box-sizing: border-box; }
+.card img { width: auto; height: auto; }
+.card a { text-decoration: none; }
+.cardImage { display: block; margin-left: auto; margin-right: auto; }
+.cardImage, .cardImage img { width: 80px !important; height: 80px !important; }
+.cardBody { justify-content: center; margin-top: 8px; }
+.cardBody, .cardInner { display: flex; align-items: center; flex-direction: row; }
+.cardLabel { font-size: var(--pl-font-size-18); margin: 0 8px 0 0; text-decoration: none; white-space: nowrap; }
+.cardLabelLight { color: #fff; }
+.cardLabelDark { color: #000; }
+.cardArrow { margin-top: 4px; display: flex; align-items: center; }
+.cardArrow img { width: 24px; height: 24px; display: block; }
+@media (max-width:900px) {
+  .section { margin-bottom: 80px; padding-left: 32px; padding-right: 32px; }
+  .card { flex: 0 0 calc(var(--col-sm, 25)*1%); }
+}
+@media (max-width:600px) {
+  .section { margin-top: 40px; margin-bottom: 56px; padding-left: 20px; padding-right: 20px; }
+  .grid { margin-top: 32px; }
+  .card { flex: 0 0 50%; margin-bottom: 24px; }
+  .cardBody, .cardInner { flex-direction: column; }
+  .title { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .cardLabel { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); white-space: normal; text-align: center; }
+  .cardArrow { margin-top: 8px; }
+  .cardArrow img { width: 24px; height: 24px; }
+}

@@ -1,0 +1,12 @@
+.faqsTitle { margin: 0; font-size: var(--pl-font-size-34); font-weight: var(--pl-font-weight-regular); line-height: 42px; font-family: var(--font-family-display); color: #000; text-align: center; }
+.faqsButtonWrapper { width: 100%; margin-top: 40px; }
+.faqsLinkContainer { display: flex; flex-wrap: nowrap; justify-content: center; }
+.faqsLink { text-decoration: none; color: inherit; }
+.faqsButton { font-size: var(--pl-font-size-16) !important; line-height: var(--pl-line-height-24) !important; color: #fff; background-color: #463cff; border: 1px solid #463cff; border-radius: 32px; transition: background-color .2s ease,border-color .2s ease; min-width: 64px; padding: 13px 24px 15px; cursor: pointer; }
+.faqsButton:hover { background-color: #342dbf; color: #fff; }
+.faqsButton { padding: 13px 24px 15px !important; height: 52px; }
+@media (max-width:900px) {
+  .faqsTitle { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-36); }
+  .faqsButton { height: 48px; }
+  .faqsButtonWrapper { margin-top: 32px; }
+}

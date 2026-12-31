@@ -1,0 +1,8 @@
+.signupLoginButton { border-radius: 48px; font-size: var(--pl-font-size-16); box-shadow: none; height: 52px; padding: 15px 24px; margin-right: 16px; background-color: var(--content-white); color: var(--primary-main); border-color: var(--content-white); white-space: nowrap; }
+.signupLoginButton:hover { background-color: var(--primary-background); border-color: var(--content-white); box-shadow: none; }
+.signupLoginButton svg { margin-left: 4px; }
+.signupLoginContainer { display: flex; justify-content: flex-start; gap: 12px; }
+.signupLoginItem a { text-decoration: none; }
+@media (max-width:999px) {
+  .signupLoginContainer { justify-content: center; }
+}

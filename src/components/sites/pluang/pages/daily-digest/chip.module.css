@@ -1,0 +1,19 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: -moz-fit-content;
+  width: fit-content;
+  background-color: var(--content-white);
+  border: 1px solid var(--line-secondary,#e6e9e8);
+  color: var(--content-black,#000);
+  font-size: var(--pl-font-size-14);
+  line-height: var(--pl-line-height-20);
+  font-weight: var(--pl-font-weight-regular);
+  white-space: nowrap;
+  text-decoration: none;
+}
+.chipLabel { padding: 1px 8px; border-radius: 4px; }
+a.chip { transition: background-color .15s ease,border-color .15s ease; }
+a.chip:hover { background-color: var(--light-grey,#f3f4f5); }

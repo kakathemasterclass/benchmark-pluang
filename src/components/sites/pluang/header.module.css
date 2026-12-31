@@ -1,5 +1,11 @@
-.shell { position: fixed; top: 0; left: 0; z-index: 100; width: 100%; color: #fff; }
-.shell::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: 0; background: rgb(0 0 0 / 80%); backdrop-filter: blur(24px); pointer-events: none; }
+.shell { --fg: #fff; --surface: rgb(0 0 0 / 80%); --accent: #cefe06; --on-accent: #000; --chip: rgb(255 255 255 / 14%); --chip-hover: rgb(255 255 255 / 22%); --trade: #fff; --trade-hover: #9ba2a8; --rule: rgb(255 255 255 / 12%); position: fixed; top: 0; left: 0; z-index: 100; width: 100%; color: var(--fg); }
+.shell:is([data-theme="overlay"], [data-theme="solid"]) { --surface: rgb(255 255 255 / 80%); --accent: #463cff; --on-accent: #fff; --rule: rgb(0 0 0 / 12%); }
+.shell[data-theme="solid"], .shell[data-theme="overlay"]:is(.scrolled, :has(.panel)) { --fg: #000; --chip: rgb(0 0 0 / 14%); --chip-hover: rgb(0 0 0 / 22%); --trade: #463cff; }
+.shell[data-theme="overlay"]:has(.panel):not(.scrolled), .shell[data-theme="solid"]:has(.desktop .panel) { --trade: #000; }
+.shell[data-theme="solid"] { border-bottom: 1px solid var(--rule); background: #fff; }
+.shell[data-theme="solid"]:is(.scrolled, :has(.panel)) { background: none; }
+.shell[data-opaque] { --surface: #fff; }
+.shell::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: 0; background: var(--surface); backdrop-filter: blur(24px); pointer-events: none; }
 .scrolled::before { opacity: 1; }
 .desktop { display: flex; align-items: center; min-height: 64px; padding: 0 24px; }
 .mobile { display: none; }
@@ -11,21 +17,21 @@
 .chevron { width: 14px; height: 8px; margin: 4px 0 0 6px; transition: transform 0.1s ease-in-out; }
 .open { transform: rotate(-180deg); }
 .link { margin-right: 24px; font-size: 16px; line-height: 24px; }
-.plus { height: 29px; padding: 0 12px; border-radius: 32px; background: #25282b; font-size: 16px; line-height: 29px; }
+.plus { height: 29px; padding: 0 12px; border-radius: 32px; background: #25282b; color: #fff; font-size: 16px; line-height: 29px; }
 .actions { display: flex; align-items: center; gap: 12px; }
-.chip { position: relative; display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%; background: rgb(255 255 255 / 14%); transition: background-color 0.2s ease; }
-.chip:hover { background: rgb(255 255 255 / 22%); }
+.chip { position: relative; display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%; background: var(--chip); transition: background-color 0.2s ease; }
+.chip:hover { background: var(--chip-hover); }
 .language { position: relative; display: block; width: 32px; height: 32px; }
 .flagActive { position: absolute; top: 4px; left: 4px; z-index: 1; width: 18px; height: 18px; }
 .flag { position: absolute; top: 13px; left: 13px; width: 15px; height: 15px; }
 .scan { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; cursor: pointer; }
 .scan svg { width: 22px; height: 22px; }
-.qrCard { position: absolute; top: 60px; left: 50%; display: flex; flex-direction: column; align-items: center; width: 186px; padding: 16px; border-radius: 8px; background: rgb(19 20 21 / 80%); backdrop-filter: blur(2px); transform: translateX(-50%); animation: qr-in 0.16s ease-out; }
+.qrCard { position: absolute; top: 60px; left: 50%; display: flex; flex-direction: column; align-items: center; width: 186px; padding: 16px; border-radius: 8px; background: rgb(19 20 21 / 80%); color: #fff; backdrop-filter: blur(2px); transform: translateX(-50%); animation: qr-in 0.16s ease-out; }
 .qrFrame { padding: 6px; border-radius: 6px; background: #fff; }
 .qrText { margin-top: 4px; font-size: 12px; line-height: 18px; text-align: center; }
 @keyframes qr-in { from { opacity: 0; transform: translateX(-50%) translateY(-4px) scale(0.96); } }
-.trade { display: flex; align-items: center; height: 44px; padding: 0 16px; border: 1px solid #fff; border-radius: 100px; font-size: 14px; letter-spacing: 0.02857em; white-space: nowrap; transition: border-color 0.2s ease; }
-.trade:hover, .trade:focus-visible { border-color: #9ba2a8; }
+.trade { display: flex; align-items: center; height: 44px; padding: 0 16px; border: 1px solid var(--trade); border-radius: 100px; color: var(--trade); font-size: 14px; letter-spacing: 0.02857em; white-space: nowrap; transition: border-color 0.2s ease; }
+.trade:hover, .trade:focus-visible { border-color: var(--trade-hover); }
 
 .panel { width: 100%; font-size: 14px; }
 .inner { display: flex; flex-direction: column; gap: 28px; }
@@ -37,16 +43,16 @@
 .entryIcon { flex-shrink: 0; width: 32px; height: 32px; }
 .entryText { display: flex; flex-direction: column; min-width: 0; }
 .entryTitle { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; font-size: 18px; font-weight: 600; line-height: 26px; transition: color 0.15s ease-in-out; }
-a.entry:hover .entryTitle { color: #cefe06; }
+a.entry:hover .entryTitle { color: var(--accent); }
 .titled .entryTitle { line-height: 24px; }
 .detailed .entryTitle { font-size: 14px; line-height: 20px; }
 .panel[data-menu="more"] .plain .entryTitle { font-size: 16px; line-height: 22px; }
 .description { font-size: 12px; line-height: 18px; color: #7e8288; }
 .badge { font-size: 12px; font-weight: 400; line-height: 16px; color: #7e8288; white-space: nowrap; }
-.new { align-self: center; padding: 0 8px; border-radius: 999px; background: #cefe06; color: #000; font-size: 12px; font-weight: 500; line-height: 20px; white-space: nowrap; }
+.new { align-self: center; padding: 0 8px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-size: 12px; font-weight: 500; line-height: 20px; white-space: nowrap; }
 
 @media (min-width: 1024px) {
-  .panel { position: absolute; top: 64px; left: 0; background: rgb(0 0 0 / 80%); backdrop-filter: blur(24px); }
+  .panel { position: absolute; top: 64px; left: 0; background: var(--surface); backdrop-filter: blur(24px); }
   .shell:has(.panel)::before { opacity: 1; bottom: 4px; }
   .inner { flex-direction: row; align-items: flex-start; gap: 80px; padding: 32px 24px 40px; }
   .groupLabel { margin-bottom: 20px; font-size: 14px; line-height: 20px; }
@@ -74,14 +80,15 @@ a.entry:hover .entryTitle { color: #cefe06; }
   .trade { height: 36px; font-size: 14px; line-height: 20px; letter-spacing: 0; }
   .toggle { width: 24px; height: 24px; cursor: pointer; }
   .toggle svg { filter: brightness(0) invert(1); }
-  .drawer { position: absolute; top: 60px; left: 0; width: 100%; height: calc(100dvh - 60px); padding: 0 16px 68px; overflow: auto; background: rgb(0 0 0 / 80%); backdrop-filter: blur(24px); visibility: hidden; transform: translateX(100%); transition: transform 0.3s ease-out, visibility 0.3s ease-out; }
+  .shell[data-theme="solid"] .toggle svg, .shell[data-theme="overlay"].scrolled .toggle svg { filter: brightness(0); }
+  .drawer { position: absolute; top: 60px; left: 0; width: 100%; height: calc(100dvh - 60px); padding: 0 16px 68px; overflow: auto; background: var(--surface); backdrop-filter: blur(24px); visibility: hidden; transform: translateX(100%); transition: transform 0.3s ease-out, visibility 0.3s ease-out; }
   .drawerClip { position: absolute; top: 0; left: 0; width: 100%; height: 100dvh; overflow: hidden; pointer-events: none; }
   .drawerClip > * { pointer-events: auto; }
   .drawerOpen { visibility: visible; transform: none; }
   .drawerRow { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 8px 0; font-size: 18px; line-height: 26px; cursor: pointer; }
   .drawerRow svg { width: 24px; height: auto; padding: 6px; transition: transform 0.1s ease-in-out; }
-  .submenu { padding: 8px 0 0 24px; border-left: 1px solid rgb(255 255 255 / 12%); }
-  .download { display: flex; align-items: center; justify-content: center; gap: 4px; margin-top: 12px; padding: 14.4px 24px; border-radius: 100px; background: #cefe06; color: #000; font-size: 16px; line-height: 24px; }
+  .submenu { padding: 8px 0 0 24px; border-left: 1px solid var(--rule); }
+  .download { display: flex; align-items: center; justify-content: center; gap: 4px; margin-top: 12px; padding: 14.4px 24px; border-radius: 100px; background: var(--accent); color: var(--on-accent); font-size: 16px; line-height: 24px; }
   .download svg { width: 20px; height: 20px; }
 }
 @media (min-width: 1024px) { .drawerClip { display: none; } }

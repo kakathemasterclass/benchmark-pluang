@@ -1,0 +1,22 @@
+.title { font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-48); width: 100%; text-align: center; font-family: var(--font-family-display); padding-bottom: 50px; }
+.founderWrapper { border-bottom: 1px solid rgba(0,0,0,.12); }
+.mainContainer { display: flex; flex-direction: row; }
+.contentSection { width: 60%; box-sizing: border-box; display: flex; flex-direction: column; }
+.imageSection { width: auto; box-sizing: border-box; display: flex; flex-direction: column; align-items: flex-end; padding-left: 50px; }
+.imageSection img { object-fit: cover; }
+.founderName { font-size: var(--pl-font-size-28); font-weight: var(--pl-font-weight-regular); line-height: 40px; margin-bottom: 16px; }
+.founderDescription { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); margin-bottom: 20px; }
+.reverseContainer { flex-direction: row-reverse; }
+.reverseContainer .imageSection { width: auto; display: flex; flex-direction: column; align-items: flex-start; padding-right: 50px; padding-left: 0; box-sizing: border-box; }
+.reverseContainer .imageSection img { object-fit: cover; }
+.founderContainer { padding-left: 20px; padding-right: 20px; }
+@media (max-width:900px) {
+  .mainContainer { flex-direction: column-reverse; }
+  .contentSection { width: 100%; }
+  .imageSection { padding-left: 0; align-items: center; width: 100%; margin-top: 32px; }
+  .imageSection img { width: 100%; height: 250px; object-fit: cover; }
+  .founderName { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-32); margin-bottom: 16px; margin-top: 24px; text-align: center; }
+  .founderDescription { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-24); margin-bottom: 16px; }
+  .title { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-32); text-align: center; padding-bottom: 0; }
+  .reverseContainer .imageSection { width: 100%; padding-right: 0; margin-top: 0; }
+}

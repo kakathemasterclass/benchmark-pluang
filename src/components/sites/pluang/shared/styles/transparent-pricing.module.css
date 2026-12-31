@@ -1,0 +1,44 @@
+.cardContainer { width: 100%; display: flex; flex-direction: row; align-items: center; justify-content: center; }
+.cardContainer.singleItem .leftCard { width: 50%; }
+.cardContainer.singleItem .rightSection { width: 50%; display: flex; flex-direction: row; align-items: stretch; }
+.cardContainer.singleItem .itemCard { flex: 1 1; display: flex; flex-direction: column; justify-content: space-between; }
+.cardLink { display: flex; flex: 1 1; }
+.leftCard { width: 35%; padding: 0; }
+.card { display: flex; flex-direction: column; align-items: center; background-color: transparent; border-radius: 0; padding: 0; box-shadow: none; }
+.mainImage { width: 120px; height: 120px; display: none; object-fit: contain; }
+.cardTitle { margin: 0; font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: 40px; text-align: left; color: rgba(0,0,0,.87); width: 100%; display: flex; flex-direction: column; padding-right: 50px; }
+.rightSection { width: 60%; display: flex; flex-direction: row; gap: 16px; }
+.itemCard { flex-direction: column; background-color: #fff; border-radius: 12px; min-height: auto; text-align: left; transition: background-color .25s cubic-bezier(.4,0,.2,1) 0ms,box-shadow .25s cubic-bezier(.4,0,.2,1) 0ms,border-color .25s cubic-bezier(.4,0,.2,1) 0ms; max-width: 100%; margin-right: 16px; box-sizing: border-box; border: 1px solid #e6e9e8; cursor: pointer; padding: 16px 24px; }
+.itemCard:last-child { margin-right: 0 !important; }
+.itemCard:hover { border-color: #463cff; background-color: #ecebff; }
+.itemImage { width: 48px; height: 48px; object-fit: contain; }
+.itemContent { display: flex; flex-direction: column; width: 100%; }
+.itemTitle { margin-top: 20px; font-size: var(--pl-font-size-28); font-weight: var(--pl-font-weight-regular); line-height: 34px; letter-spacing: 0; display: block; color: rgba(0,0,0,.87); }
+.itemDescription { margin-top: 12px; font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); letter-spacing: 0; display: block; min-height: auto; color: #000; }
+.itemLink { align-items: center; text-decoration: none; cursor: pointer; position: relative; display: flex; margin-top: 20px; }
+.linkText { font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); color: #463cff; }
+.arrowIcon { margin-left: 4px; height: 8px; object-fit: contain; transition: transform .25s cubic-bezier(.4,0,.2,1) 0ms; }
+.itemCard:hover .arrowIcon { transform: translateX(4px); }
+@media (max-width:900px) {
+  .mainImage { display: none; }
+  .cardTitle { margin-top: 0; margin-bottom: 0; text-align: left; font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-32); text-align: center; padding-right: 0; }
+  .cardContainer { flex-direction: column; }
+  .leftCard, .rightSection { width: 100%; margin-bottom: 32px; }
+  .itemTitle { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-28); }
+  .itemDescription { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+  .itemLink { margin-top: 16px; }
+  .linkText { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-16); }
+  .wrapper:has(.singleItem) { padding-left: 0 !important; padding-right: 0 !important; }
+  .cardContainer.singleItem .leftCard, .cardContainer.singleItem .rightSection { width: 100%; }
+  .cardContainer.singleItem .itemCard { border-radius: 0; border: 0; border-bottom: 1px solid #e6e9e8; margin: 0; text-align: center; width: 100%; }
+  .cardContainer.singleItem .itemLink { justify-content: center; }
+  .cardLink .itemCard { width: 100%; align-items: center; }
+}
+@media (max-width:600px) {
+  .wrapper { padding-left: 0 !important; padding-right: 0 !important; }
+  .cardContainer, .rightSection { flex-direction: column; }
+  .itemCard { border-radius: 0; border: 0; border-bottom: 1px solid #e6e9e8; text-align: center; margin: 0; padding: 16px; }
+  .itemLink { justify-content: center; }
+  .cardContainer.singleItem .leftCard, .cardContainer.singleItem .rightSection { width: 100%; }
+  .cardContainer.singleItem .itemCard { border-radius: 0; border-bottom: 1px solid #e6e9e8; }
+}

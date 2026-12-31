@@ -1,0 +1,8 @@
+.videoSection { width: 750px; margin: auto; }
+.video { width: 100%; }
+.videoContainer { padding-top: 120px; }
+@media (max-width:900px) {
+  .videoContainer { padding-top: 80px; padding-bottom: 60px; }
+  .videoSection { width: 100%; }
+  .video img { width: 100%; height: auto; }
+}

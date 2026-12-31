@@ -1,0 +1,6 @@
+.layer { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.aurora { position: absolute; inset: 0; display: block; width: 100%; height: 100%; transform: scale(1.2); filter: blur(30px) saturate(125%); opacity: .72; }
+.veil { position: absolute; inset: 0; background: linear-gradient(100deg,rgba(0,0,0,.9),rgba(0,0,0,.66) 32%,rgba(0,0,0,.2) 60%,transparent),linear-gradient(180deg,rgba(0,0,0,.28) 0,transparent 28%,rgba(0,0,0,.1) 62%,rgba(0,0,0,.8) 92%,#000); }
+@media (max-width:999px) {
+  .veil { background: linear-gradient(180deg,rgba(0,0,0,.82) 0,rgba(0,0,0,.46) 26%,rgba(0,0,0,.12) 52%,rgba(0,0,0,.3) 76%,rgba(0,0,0,.82) 93%,#000); }
+}

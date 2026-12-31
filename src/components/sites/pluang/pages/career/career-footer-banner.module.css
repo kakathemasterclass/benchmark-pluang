@@ -1,0 +1,25 @@
+.bannerWrapper { width: 100%; background-color: #463cff; overflow: hidden; }
+.bannerContainer { max-width: 1440px; margin-left: auto; margin-right: auto; }
+.bannerContent { display: flex; flex-wrap: wrap; position: relative; }
+.imageSection { width: 41.666%; height: 379px; }
+.imageSection img { width: auto; height: 379px; }
+.imageSection .mobileImage { display: none; }
+.imageSection .desktopImage { display: block; }
+.textSection { width: 58.333%; }
+.textContent { display: flex; flex-wrap: wrap; align-items: center; text-align: initial; height: 100%; padding: 60px 160px; }
+.contentInner { text-align: left; }
+.title { display: block; font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #fff; }
+.description { display: block; font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); color: #fff; margin-top: 24px; }
+.emailLink { margin-top: 16px; }
+.emailLink a { color: inherit; text-decoration: none; }
+.emailText { display: block; font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-semibold); line-height: var(--pl-line-height-24); color: #fff; text-decoration: underline; }
+@media (max-width:900px) {
+  .imageSection, .imageSection img { width: 100%; height: auto; }
+  .imageSection .mobileImage { display: block; }
+  .imageSection .desktopImage { display: none; }
+  .textSection { width: 100%; }
+  .textContent { padding: 40px 20px; text-align: center; }
+  .title { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .description { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+  .emailText { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}

@@ -1,0 +1,15 @@
+.tableHeader { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(0,0,0,.12); padding: 16px 0; font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); color: #6f6f6f; margin-top: 40px; }
+@media (max-width:900px) {
+  .tableHeader { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}
+.colTier { width: 20%; }
+.colAnnual, .colTax { width: 40%; }
+.tableRow { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(0,0,0,.12); padding: 16px 0; font-size: var(--pl-font-size-14); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); color: #000; }
+.heading { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); color: #000; margin-top: 40px; }
+.footerText { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-28); color: #9ba2a8; padding: 50px 0; }
+@media (max-width:600px) {
+  .heading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); margin-top: 32px; }
+  .tableRow { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+  .footerText { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+  .colTax { text-align: right; }
+}

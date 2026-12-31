@@ -1,0 +1,10 @@
+.cardHeadingWrapper { margin-bottom: 50px; }
+.titleContainer { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-48); }
+.titleBold { font-weight: var(--pl-font-weight-semibold); }
+.description { font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); margin-top: 16px; }
+.description b { font-weight: var(--pl-font-weight-semibold); }
+@media (max-width:900px) {
+  .cardHeadingWrapper { margin-bottom: 32px; }
+  .titleContainer { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .description { margin-top: 8px; }
+}

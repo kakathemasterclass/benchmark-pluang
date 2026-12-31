@@ -1,0 +1,60 @@
+.marketSection { color: #fff; position: relative; padding: 120px 0 60px; }
+.marketSection .container { display: flex; justify-content: space-between; position: relative; gap: 120px; max-width: 1160px; width: 100%; padding: 0 20px; margin: 0 auto; }
+.marketSection .leftWrapper { max-width: 31%; position: relative; }
+.marketSection .leftWrapper .title { font-family: var(--font-family-display); font-size: 72px; font-style: normal; font-weight: var(--pl-font-weight-regular); line-height: 86px; margin: 0; position: relative; }
+.marketSection .leftWrapper .description { font-family: var(--font-family-display); font-size: var(--pl-font-size-40); font-style: normal; font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-52); margin: 0; position: relative; }
+.marketSection .leftWrapper .description span { color: #5ab5ff; }
+.marketSection .leftWrapper img { position: absolute; opacity: .7; }
+.marketSection .leftWrapper img.applIcon { right: -25%; top: -10%; width: 110px; height: auto; }
+.marketSection .leftWrapper img.msftIcon { right: -25%; bottom: 15%; width: 110px; height: auto; }
+.marketSection .leftWrapper img.googIcon { left: -30%; bottom: 0; }
+.marketSection .rightWrapper { flex: 1 1; }
+.marketSection .rightWrapper .stockTable { width: 100%; border-collapse: collapse; margin-bottom: 30px; }
+.marketSection .rightWrapper .stockTable th { text-align: left; padding: 12px 0; border-bottom: 1px solid #202224; font-size: var(--pl-font-size-12); font-style: normal; font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-18); color: #b3b3b3; }
+@media (max-width:900px) {
+  .marketSection .rightWrapper .stockTable th { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}
+.marketSection .rightWrapper .stockTable td { padding: 12px 0; border-bottom: 1px solid #202224; font-size: var(--pl-font-size-14); font-style: normal; font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); color: #fff; }
+.marketSection .rightWrapper .stockTable td:last-child { text-align: right; width: 120px; }
+.marketSection .rightWrapper .stockTable td a { color: #fff; }
+.marketSection .rightWrapper .stockTable td.changeValue { padding-left: 40px; }
+.marketSection .rightWrapper .stockTable td.negative a { color: #ff4b25; }
+.marketSection .rightWrapper .stockTable .stockInfo { display: flex; align-items: center; gap: 12px; }
+.marketSection .rightWrapper .stockTable .stockInfo img { width: 40px; height: 40px; }
+.marketSection .rightWrapper .stockTable .stockInfo p { font-size: var(--pl-font-size-16); font-style: normal; font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-24); margin: 0; color: #fff; }
+.marketSection .rightWrapper .stockTable .stockInfo p.stockName { font-size: var(--pl-font-size-14); font-style: normal; font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-20); color: #b3b3b3; }
+.marketSection .rightWrapper .stockTable .buyBtn a { background-color: #cefe06; border: none; border-radius: 100px; padding: 0 16px; color: #000; cursor: pointer; transition: all .2s; height: 44px; width: 84px; display: inline-flex; justify-content: center; align-items: center; }
+.marketSection .rightWrapper .stockTable .buyBtn a:hover { background-color: #b4df03; }
+.marketSection .rightWrapper .viewAll { text-align: center; }
+.marketSection .rightWrapper .viewAll a { display: inline-block; padding: 13px 24px 15px; border: 1px solid #cefe06; border-radius: 24px; color: #cefe06; text-decoration: none; transition: all .2s; height: 52px; display: flex; justify-content: center; font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+@media (max-width:900px) {
+  .marketSection .rightWrapper .viewAll a { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}
+.mobileView { display: none; }
+@media (max-width:900px) {
+  .marketSection { padding: 80px 0 40px; }
+  .marketSection .container { gap: 40px; padding: 0 20px; align-items: center; flex-direction: column; }
+  .marketSection .leftWrapper { max-width: 38%; }
+  .marketSection .leftWrapper .title { font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-52); margin-bottom: 8px; }
+  .marketSection .leftWrapper .description { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-38); }
+  .marketSection .rightWrapper .stockTable th:last-child { text-align: right; }
+  .marketSection .rightWrapper .stockTable td { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+  .marketSection .rightWrapper .stockTable td.changeValue { padding-left: 0; }
+  .marketSection .rightWrapper .stockTable .stockInfo p { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-20); }
+  .marketSection .rightWrapper .stockTable .stockInfo p.stockName { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+  .desktopView, .floatingIcon { display: none; }
+  .mobileView { display: inline-block; }
+  .columnList { width: 100%; }
+  .columnList a { flex-direction: column; display: flex; }
+  .columnList a .negative { color: #ff4b25; }
+  .marketSection { padding-top: 0; }
+  .marketSection .leftWrapper { max-width: 100%; text-align: center; }
+  .marketSection .leftWrapper img.applIcon { right: 0; top: -40px; width: 70px; height: auto; }
+  .marketSection .leftWrapper img.msftIcon { right: 0; bottom: -30px; width: 70px; height: auto; }
+  .marketSection .leftWrapper img.googIcon { left: -25px; bottom: 23%; width: 90px; height: auto; }
+  .marketSection .rightWrapper .stockTable { margin-bottom: 24px; }
+  .floatingIcon { display: block; }
+}
+@media (max-width:767px) {
+  .container { justify-content: center !important; }
+}

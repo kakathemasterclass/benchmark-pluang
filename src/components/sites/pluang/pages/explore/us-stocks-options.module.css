@@ -1,0 +1,43 @@
+.contractsList { padding-right: 40px; padding-top: 16px; }
+.tableContainer { padding-right: 40px; width: 100%; border-collapse: collapse; }
+.tableContainer thead { display: table-header-group; }
+.tableContainer tbody { display: table-row-group; }
+.tableHeader th { color: #7e8288; font-weight: var(--pl-font-weight-regular); font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); text-align: left; padding: 0 0 12px; border: none; }
+.tableData { transition: background-color .2s ease; }
+.tableData:hover { background-color: #eef2ff; border-radius: 12px; }
+.tableData td { padding: 12px 0; border-bottom: 1px solid #e6e9e8; font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); font-weight: var(--pl-font-weight-regular); color: #000; }
+.tableData td:first-child { width: 296.79px; }
+.tableData td:last-child { text-align: right; }
+.buyButton button { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+.tableDataName { display: flex; align-items: center; gap: 16px; }
+.tableDataName img { border-radius: 50%; width: 40px; height: 40px; object-fit: cover; }
+.tableDataName .nameContainer { display: flex; flex-direction: column; }
+.tableDataName .nameContainer .symbol { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); font-weight: var(--pl-font-weight-regular); color: #000; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; line-clamp: 1; -webkit-line-clamp: 1; max-width: 140px; }
+.tableDataPriceMb, .tableDataPrice { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); font-weight: var(--pl-font-weight-regular); color: #000; }
+.tableDataPriceMb { display: none; }
+@media (min-width:600px)and (max-width:900px) {
+  .contractsList, .tableContainer { padding-right: 16px; }
+  .tableHeader th { font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); }
+  .tableHeader .tableHeaderPrice { text-align: right !important; }
+  .buyButton, .tableHeaderVolume { display: none; }
+  .tableData td { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-18); }
+  .tableDataPrice { display: none; }
+  .tableDataPriceMb { display: block; margin: 0; text-align: right; }
+  .tableDataPriceMb .priceChange, .tableDataPriceMb .price { font-size: var(--pl-font-size-14); line-height: 1.429; }
+  .tableDataName img { width: 32px; height: 32px; }
+  .tableDataName .nameContainer .symbol { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}
+@media (max-width:900px) {
+  .contractsList { padding-right: 0; margin: 24px 0; }
+  .tableContainer { padding-right: 0; width: 100%; }
+  .tableHeader th { font-size: var(--pl-font-size-12); line-height: var(--pl-line-height-18); padding-bottom: 8px; }
+  .tableHeader .tableHeaderPrice { text-align: right !important; }
+  .buyButton, .tableHeaderVolume { display: none; }
+  .tableData td { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-18); padding: 10px 0; }
+  .tableDataPrice { display: none; }
+  .tableDataPriceMb { display: block; margin: 0; text-align: right; }
+  .tableDataPriceMb .price { font-size: var(--pl-font-size-14); line-height: 1.429; color: #000; }
+  .tableDataPriceMb .priceChange { font-size: var(--pl-font-size-14); line-height: 1.429; }
+  .tableDataName img { width: 32px; height: 32px; }
+  .tableDataName .nameContainer .symbol { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}

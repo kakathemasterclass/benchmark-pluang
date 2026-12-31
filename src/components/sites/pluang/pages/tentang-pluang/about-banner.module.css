@@ -1,0 +1,15 @@
+.bannerWrapper { width: 100%; background: #000; padding-top: var(--pl-header-height); }
+.bannerContainer { padding-bottom: 0; }
+.bannerImageWrapper { width: 100vw; margin-left: calc(-50vw + 50%); margin-top: 50px; display: flex; background-image: url("/sites/pluang/pages/aboutBG.webp"); background-size: cover; padding-bottom: 80px; justify-content: center; }
+.bannerImage { width: 843px; padding-left: 20px; padding-right: 20px; height: 510px; }
+.bannerContent { width: 100%; text-align: center; padding-left: 100px; padding-right: 100px; }
+.bannerHeading { color: #fff; font-size: var(--pl-font-size-40); font-weight: var(--pl-font-weight-regular); line-height: 44px; font-family: var(--font-family-display); }
+.bannerHeading span { font-weight: var(--pl-font-weight-semibold); }
+.bannerDescription { color: #fff; margin-top: 12px; font-size: var(--pl-font-size-18); font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); }
+@media (max-width:900px) {
+  .bannerContent { padding-left: 0; padding-right: 0; }
+  .bannerHeading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-32); }
+  .bannerDescription { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .bannerImageWrapper { margin-top: 32px; padding-bottom: 40px; }
+  .bannerImage { width: 100%; height: auto; }
+}

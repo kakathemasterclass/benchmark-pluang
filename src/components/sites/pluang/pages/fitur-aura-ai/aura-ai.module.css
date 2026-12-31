@@ -1,0 +1,50 @@
+.heroSection { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding: 96px 0 110px; background-image: url("/sites/pluang/pages/auraBg.webp"); line-height: 0; background-position: 50% 50%; background-size: cover; position: relative; width: 100%; height: auto; overflow: hidden; }
+.mobileImage { width: 324px; height: auto; }
+.contentWrapper { position: absolute; bottom: 55px; z-index: 2; }
+.contentContainer { width: 100%; display: flex; justify-content: center; padding-top: 0; flex-direction: column; max-width: 1120px; }
+.bullTitle { font-size: var(--pl-font-size-28); font-style: normal; font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-38); color: #fff; text-align: center; margin: 0 0 4px; }
+.buttonHero button { justify-content: center; align-items: center; margin-left: auto; margin-right: auto; font-size: var(--pl-font-size-16); border-radius: 50px; border: 2px solid transparent; color: #fff; background: linear-gradient(#0b0c10,#0b0c10) padding-box,linear-gradient(90deg,#73f1d6,#73d1e2,#7287fd,#ff9787,#cc1cbe,#6cdaeb) border-box; display: flex; }
+.heroTitle { font-size: 72px; font-style: normal; font-weight: var(--pl-font-weight-regular); line-height: 86px; color: #fff; text-align: center; margin: 0; }
+.heroTitle span img { margin: 0 8px; }
+.heroDescription { font-size: var(--pl-font-size-18); font-style: normal; font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-26); color: #fff; text-align: center; margin: 20px 0 40px; }
+.simplifiedWrapper { width: 100%; position: relative; padding: 0; }
+.orbitCenter { display: flex; flex-direction: column; align-items: center; position: relative; z-index: 1; }
+.orbitWrapper { position: -webkit-sticky; position: sticky; top: 20px; height: 700px; width: 100%; margin-bottom: 0; z-index: 10; }
+.orbit { position: absolute; top: calc(50% - 55px); left: 50%; transform: translate(-50%,-50%); width: 700px; height: 700px; z-index: 0; pointer-events: none; }
+.orbit video { width: 100%; height: auto; object-fit: contain; }
+.orbitCardWrapper { position: absolute; padding: 225px 0 0; z-index: 10; display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; max-width: 1120px; margin: 0 auto; width: 100%; }
+.orbitCard { border-radius: 12px; background: linear-gradient(180deg,hsla(0,0%,100%,0),hsla(0,0%,100%,.08)),rgba(0,0,0,.4); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); display: flex; flex-direction: column; align-items: flex-start; padding: 24px; width: 31%; min-height: 300px; }
+.orbitCardActive { opacity: 1; transform: scale(1.02); border: 2px solid rgba(115,241,214,.5); box-shadow: 0 8px 32px rgba(115,241,214,.2); }
+.orbitCard p { margin: 0; color: #fff; letter-spacing: 0; }
+.orbitCard .cardTitle { font-size: var(--pl-font-size-22); font-weight: var(--pl-font-weight-semibold); margin: 20px 0 10px; line-height: var(--pl-line-height-30); letter-spacing: 0; color: #fff; }
+.orbitCard .cardDescription { font-size: var(--pl-font-size-16); font-weight: var(--pl-font-weight-regular); color: #b3b3b3; line-height: var(--pl-line-height-24); letter-spacing: 0; }
+.marketNotes { padding: 0; z-index: 10; background-color: #000; }
+.marketNotes .notes { font-size: var(--pl-font-size-12); font-style: normal; font-weight: var(--pl-font-weight-regular); line-height: var(--pl-line-height-18); color: gray; margin-bottom: 80px; text-align: center; }
+.marketNotes .notes:last-of-type { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); margin: 0; }
+.blackTransparent { position: absolute; left: 0; width: 100%; height: auto; bottom: 0; border-radius: 0; background-image: url("/sites/pluang/pages/eclipseGradient.webp"); background-repeat: no-repeat; background-position: 50%; background-size: cover; z-index: 1; padding: 230px 0; }
+@media (max-width:900px) {
+  .contentWrapper { padding: 0 24px; }
+  .bullTitle { font-size: var(--pl-font-size-20); line-height: var(--pl-line-height-28); }
+  .heroTitle { font-size: var(--pl-font-size-40); line-height: 42px; width: 350px; margin: 0 auto; }
+  .heroTitle span img { width: 38px !important; height: auto !important; }
+  .heroDescription { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .orbitCardWrapper { padding: 80px 24px 0; }
+  .orbitCard { width: 100%; min-height: auto; }
+  .orbitCard img { width: 48px; height: auto; }
+  .orbitWrapper { overflow: hidden; }
+  .orbit { width: 100%; }
+  .marketNotes { padding-left: 20px; padding-right: 20px; }
+  .marketNotes .notes { text-align: left; margin: 8px 0 32px; }
+  .marketNotes .notes:last-of-type { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+}
+@media (max-width:600px) {
+  .contentWrapper, .orbitCardWrapper { padding: 0 20px; }
+  .orbit { width: 175%; }
+  .orbitCard { width: 320px; }
+  .mobileImage { width: 250px; }
+  .heroSection { padding-bottom: 170px; }
+  .orbitCenter { margin-top: 80px; }
+}
+@media (max-width:480px) {
+  .orbitCard { width: 100%; }
+}

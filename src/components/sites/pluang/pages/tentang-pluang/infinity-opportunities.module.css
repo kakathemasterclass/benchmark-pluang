@@ -1,0 +1,21 @@
+.infinityContent { width: 100%; }
+.heading { font-size: var(--pl-font-size-40); line-height: var(--pl-line-height-52); font-weight: var(--pl-font-weight-semibold); font-family: var(--font-family-display); }
+.description { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); font-weight: var(--pl-font-weight-regular); margin-top: 16px; }
+.grid { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 40px; }
+.gridItem { flex-grow: 0; flex-shrink: 0; flex-basis: calc(33.333% - 10.667px); display: flex; align-items: stretch; }
+.opportunititesBox { border: 1px solid #e6e9e8; padding: 24px; border-radius: 12px; width: 100%; }
+.headingHeight { height: 165px; }
+.subtitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); font-weight: var(--pl-font-weight-semibold); }
+.subtitleDescription { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-28); font-weight: var(--pl-font-weight-regular); margin-top: 16px; }
+.opportunititesImage { width: auto; display: flex; justify-content: center; padding: 32px 0 0; }
+.opportunititesImage img { width: auto; height: 180px; object-fit: contain; }
+@media (max-width:900px) {
+  .grid { overflow: auto; flex-wrap: nowrap; }
+  .grid::-webkit-scrollbar { display: none; }
+  .gridItem { flex: 0 0 280px; min-width: 280px; }
+  .subtitle { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+  .subtitleDescription { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+  .opportunititesImage img { width: auto; height: 180px; object-fit: contain; }
+  .heading { font-size: var(--pl-font-size-28); line-height: var(--pl-line-height-36); }
+  .description { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+}

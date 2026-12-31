@@ -1,0 +1,82 @@
+.tableContainerWrapper { padding-right: 40px; }
+.tableContainer { width: 100%; border-collapse: collapse; }
+.tableContainer thead tr th { font-size: var(--pl-font-size-12); line-height: 1.429; font-weight: var(--pl-font-weight-regular); text-align: left; color: #6f6f6f; padding: 16px 0 8px; border: none; }
+.tableContainer thead tr th.chartMobileHeading { display: none; }
+.tableContainer thead tr th.priceHeading { text-align: left; display: none; }
+.tableContainer thead tr th.buyButtonHeading, .tableContainer thead tr th.changingHeading, .tableContainer thead tr th.chartHeading { display: none; }
+.tableContainer tbody tr { cursor: pointer; }
+.tableContainer tbody tr td { padding: 0; font-size: var(--pl-font-size-16); line-height: 1.429; font-weight: var(--pl-font-weight-regular); color: #000; border-bottom: 1px solid #e6e9e8; width: auto; }
+.tableContainer tbody tr td a { all: unset; }
+.tableContainer tbody tr td .assetNameContainer { display: flex; align-items: center; gap: 16px; padding: 12px 0; }
+.tableContainer tbody tr td .assetNameContainer .assetAvatar { width: 40px; height: 40px; border-radius: 50%; background-color: #9e9e9e; object-fit: cover; flex-shrink: 0; }
+.tableContainer tbody tr td .assetNameContainer .assetNameTextContainer { display: flex; flex-direction: column; width: 90px; }
+.tableContainer tbody tr td .assetNameContainer .assetNameTextContainer .assetSymbolContainer { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.tableContainer tbody tr td .assetNameContainer .assetNameTextContainer .assetSymbol { font-weight: var(--pl-font-weight-regular); font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); letter-spacing: .00938em; color: #000; }
+@media (max-width:900px) {
+  .tableContainer tbody tr td .assetNameContainer .assetNameTextContainer .assetSymbol { font-size: var(--pl-font-size-18); line-height: var(--pl-line-height-26); }
+}
+.tableContainer tbody tr td .assetNameContainer .assetNameTextContainer .assetName { font-weight: var(--pl-font-weight-regular); font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); letter-spacing: .01071em; color: #6f6f6f; margin: 0; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; line-clamp: 1; -webkit-line-clamp: 1; }
+@media (max-width:900px) {
+  .tableContainer tbody tr td .assetNameContainer .assetNameTextContainer .assetName { font-size: var(--pl-font-size-16); line-height: var(--pl-line-height-24); }
+}
+.tableContainer tbody tr td.buyButton { text-align: right; width: 124px; display: none; }
+.tableContainer tbody tr td.assetPrice { color: #000; width: 170px; display: none; }
+.tableContainer tbody tr td.assetChartMobile { display: table-cell; width: auto; text-align: center; }
+.tableContainer tbody tr td.assetPriceMobileCell { display: table-cell; width: 170px; }
+.tableContainer tbody tr td.assetChart { display: none; width: 94px; }
+.tableContainer tbody tr td.assetPriceChange { width: 170px; display: none; }
+.tableContainer tbody tr td.assetPriceChange.green { color: #00c333; }
+.tableContainer tbody tr .assetPriceMobile { display: flex; align-items: flex-end; flex-direction: column; justify-content: flex-end; }
+.tableContainer tbody tr .assetPriceMobile.green .assetPricePercentage { color: #00c333; }
+.tableContainer tbody .tableRowHover:hover { background-color: #eef2ff; border-radius: 3px; }
+.assetPricePercentage.green { color: #00c333; }
+@media (min-width:900px) {
+  .tableContainer thead tr th.chartMobileHeading { display: none; }
+  .tableContainer thead tr th.changingHeading, .tableContainer thead tr th.priceHeading { display: table-cell; }
+  .tableContainer tbody tr td:first-child { width: 266px; }
+  .tableContainer tbody tr td .assetNameContainer .assetNameTextContainer { width: 140px; }
+  .tableContainer tbody tr td .assetNameContainer .assetNameTextContainer .assetSymbol { font-size: var(--pl-font-size-16) !important; line-height: var(--pl-line-height-24) !important; }
+  .tableContainer tbody tr td .assetNameContainer .assetNameTextContainer .assetName { font-size: var(--pl-font-size-14) !important; line-height: var(--pl-line-height-20) !important; }
+  .tableContainer tbody tr td.assetPriceChange, .tableContainer tbody tr td.assetPrice, .tableContainer tbody tr td.buyButton { display: table-cell; }
+  .tableContainer tbody tr .assetPriceMobile, .tableContainer tbody tr td.assetChartMobile, .tableContainer tbody tr td.assetPriceMobileCell { display: none; }
+}
+@media (min-width:900px)and (max-width:1199px) {
+  .tableContainer thead tr th.chartHeading { display: none; }
+  .tableContainer thead tr td .assetName { font-size: var(--pl-font-size-12) !important; line-height: var(--pl-line-height-18) !important; }
+  .tableContainer thead tr td .assetSymbol { font-size: var(--pl-font-size-14) !important; line-height: var(--pl-line-height-20) !important; }
+}
+@media (min-width:1200px) {
+  .tableContainer tbody tr td.assetChart, .tableContainer thead tr th.chartHeading { display: table-cell; }
+}
+@media (min-width:600px)and (max-width:899px) {
+  .tableContainerWrapper { padding-right: 16px; }
+  .tableContainer thead tr th { font-size: var(--pl-font-size-12); }
+  .tableContainer thead tr th.chartMobileHeading { display: table-cell; }
+  .tableContainer thead tr th.priceHeading { display: table-cell; text-align: right; }
+  .tableContainer tbody tr td { padding: 0; font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-20); }
+  .tableContainer tbody tr td .assetName { font-size: var(--pl-font-size-14) !important; line-height: var(--pl-line-height-20) !important; }
+  .tableContainer tbody tr td .assetSymbol { font-size: var(--pl-font-size-16) !important; line-height: var(--pl-line-height-24) !important; }
+  .tableContainer tbody tr td:first-child { width: auto; }
+  .tableContainer tbody tr td .assetNameContainer { width: 212.5px; }
+  .tableContainer tbody tr td .assetPriceMobile { display: flex; align-items: flex-end; flex-direction: column; justify-content: flex-end; }
+  .tableContainer tbody tr td .assetPriceMobile .assetPricePercentage { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-ratio-1-43); }
+  .tableContainer tbody tr td.assetChartMobile { display: table-cell; }
+  .tableContainer tbody tr td.assetPriceMobileCell { display: table-cell; text-align: right; }
+  .tableContainer tbody tr td.assetChart, .tableContainer tbody tr td.assetPriceChange, .tableContainer tbody tr td.assetPrice, .tableContainer tbody tr td.buyButton { display: none; }
+}
+@media (max-width:599px) {
+  .tableContainerWrapper { padding-right: 0; }
+  .tableContainer thead tr th { font-size: var(--pl-font-size-12); }
+  .tableContainer thead tr th.chartMobileHeading { display: table-cell; }
+  .tableContainer thead tr th.priceHeading { display: table-cell; text-align: right; }
+  .tableContainer tbody tr td { padding: 0; }
+  .tableContainer tbody tr td .assetName { font-size: var(--pl-font-size-14) !important; line-height: var(--pl-line-height-20) !important; }
+  .tableContainer tbody tr td .assetSymbol { font-size: var(--pl-font-size-16) !important; line-height: var(--pl-line-height-24) !important; }
+  .tableContainer tbody tr td:first-child { width: auto; }
+  .tableContainer tbody tr td .assetNameContainer { width: 184px; }
+  .tableContainer tbody tr td .assetPriceMobile { display: flex; align-items: flex-end; flex-direction: column; justify-content: flex-end; font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-ratio-1-43); }
+  .tableContainer tbody tr td .assetPriceMobile .assetPricePercentage { font-size: var(--pl-font-size-14); line-height: var(--pl-line-height-ratio-1-43); }
+  .tableContainer tbody tr td.assetChartMobile { display: table-cell; }
+  .tableContainer tbody tr td.assetPriceMobileCell { display: table-cell; text-align: right; }
+  .tableContainer tbody tr td.assetChart, .tableContainer tbody tr td.assetPriceChange, .tableContainer tbody tr td.assetPrice, .tableContainer tbody tr td.buyButton { display: none; }
+}
