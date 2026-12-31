@@ -1,0 +1,35 @@
+.section { width: 100%; margin: 40px 0; }
+.header { display: flex; justify-content: space-between; padding: 0 20px 0 16px; }
+.title { font-family: var(--font-lora), serif; font-size: 28px; line-height: 38px; color: #fff; }
+.nav { display: none; }
+.navMobile { display: flex; justify-content: center; gap: 20px; margin-top: 24px; }
+.nav button, .navMobile button { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #131314; border-radius: 50%; cursor: pointer; transition: border-color 0.3s ease-in-out; }
+.nav button:hover, .navMobile button:hover { border-color: #232323; }
+.nav svg, .navMobile svg { width: 16px; height: 16px; }
+.nav button:first-child svg, .navMobile button:first-child svg { transform: rotate(180deg); }
+.scroller { display: flex; margin-top: 32px; padding-left: 16px; overflow-x: auto; scrollbar-width: none; }
+.card { position: relative; flex: none; width: 220px; min-height: 510px; padding: 24px 16px; border: 1px solid #131314; border-left: 0; }
+.card:first-child { border-left: 1px solid #131314; }
+.media { display: block; width: 100px; height: 100px; margin: 0 auto 12px; object-fit: contain; }
+.name { display: block; font-size: 18px; line-height: 26px; color: #fff; }
+.description { display: block; margin-top: 12px; font-size: 16px; line-height: 26px; color: #fff; }
+.action { position: absolute; bottom: 24px; display: flex; align-items: center; font-size: 16px; line-height: 24px; color: #cefe06; }
+.action img { width: auto; height: 8px; margin: 2px 0 0 4px; opacity: 0; transform: translateX(-10px); transition: opacity 0.1s ease-out, transform 0.1s ease-out; }
+.card:hover .action img, .card:focus-visible .action img { opacity: 1; transform: none; }
+
+@media (max-width: 600px) { .title { width: 200px; } }
+@media (min-width: 900px) {
+  .section { margin: 60px 0; }
+  .header { padding: 0 80px 0 124px; }
+  .title { font-size: 40px; line-height: 52px; }
+  .nav { display: flex; gap: 16px; }
+  .nav button { width: 56px; height: 56px; }
+  .navMobile { display: none; }
+  .scroller { margin-top: 50px; padding-left: 124px; }
+  .scroller::after { content: ""; flex: 0 0 152px; }
+  .card { width: 280px; min-height: 390px; padding: 24px; }
+  .media { width: calc(100% - 64px); height: 120px; }
+  .name { display: -webkit-box; height: 56px; overflow: hidden; font-size: 20px; line-height: 28px; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+  .description { font-size: 14px; line-height: 20px; }
+  .action { font-size: 14px; line-height: 20px; }
+}

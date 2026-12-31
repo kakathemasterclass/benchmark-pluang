@@ -1,0 +1,36 @@
+.section { width: 100%; margin: 32px 0; }
+.header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding: 0 20px; text-align: center; }
+.title { font-family: var(--font-lora), serif; font-size: 28px; line-height: 38px; color: #fff; }
+.badges { display: flex; gap: 32px; }
+.badge { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.rating { display: flex; align-items: center; gap: 2px; font-family: var(--font-lora), serif; font-size: 28px; line-height: 33px; color: #fff; }
+.rating svg { width: 36px; height: 36px; }
+.stars { display: flex; gap: 4px; }
+.stars svg { width: 12px; height: 12px; }
+.store { font-size: 12px; line-height: 16px; letter-spacing: 1px; color: #fff; text-transform: uppercase; }
+.viewport { --per-view: 3; --gap: 16px; width: 100%; overflow: hidden; cursor: grab; touch-action: pan-y; container-type: inline-size; user-select: none; }
+.viewport:active { cursor: grabbing; }
+.track { display: flex; width: max-content; will-change: transform; }
+.card { width: calc((100cqw - (var(--per-view) - 1) * var(--gap)) / var(--per-view)); height: fit-content; margin: 0 var(--gap) 24px 0; padding: 24px; border-radius: 12px; background: rgb(19 20 21 / 60%); }
+.quote { min-height: 100px; font-size: 16px; line-height: 24px; color: #b3b3b3; }
+.name { margin-top: 16px; padding-top: 16px; border-top: 1px solid #202224; font-size: 16px; line-height: 24px; color: #fff; }
+
+@media (min-width: 900px) {
+  .section { margin: 60px 0; }
+  .header { max-width: 1280px; margin: 0 auto 56px; }
+  .title { font-size: 40px; line-height: 52px; }
+  .badges { gap: 48px; }
+  .rating { font-size: 36px; line-height: 40px; }
+  .rating svg { width: 40px; height: 40px; }
+  .store { font-size: 11px; }
+}
+@media (max-width: 1024px) { .viewport { --per-view: 2; } }
+@media (max-width: 900px) {
+  .card { margin-block: 32px; padding: 16px; }
+  .quote { min-height: 120px; font-size: 14px; line-height: 20px; }
+  .name { font-size: 14px; line-height: 20px; }
+}
+@media (max-width: 600px) {
+  .header { justify-content: center; }
+  .card { width: 75cqw; }
+}

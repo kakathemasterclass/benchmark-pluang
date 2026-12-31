@@ -1,0 +1,51 @@
+.hero { position: relative; width: 100%; padding-top: 60px; overflow: hidden; }
+.canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; animation: fade-in 0.8s ease both; }
+@keyframes fade-in { from { opacity: 0; } }
+.content { position: relative; margin-top: 62px; }
+.copy { display: flex; flex-direction: column; align-items: center; max-width: 1440px; margin: 0 auto; padding: 0 160px; text-align: center; }
+.rating { display: flex; align-items: center; justify-content: center; color: #b3b3b3; font-size: 11px; line-height: 16px; letter-spacing: 1px; text-transform: uppercase; }
+.rank { display: flex; align-items: center; margin-left: 12px; padding-left: 12px; border-left: 1px solid #6b7073; }
+.rank svg { width: 16px; height: 16px; margin-right: 4px; }
+.title { font-family: var(--font-lora), serif; font-size: 64px; font-weight: 500; line-height: 74px; color: #fff; }
+.subtitle { margin-top: 8px; font-size: 18px; line-height: 26px; color: #b3b3b3; }
+.ctas { margin: 32px 0 40px; }
+.cta { display: flex; align-items: center; justify-content: center; gap: 12px; min-width: 180px; height: 52px; padding: 0 25px; border-radius: 100px; background: #cefe06; color: #000; font-size: 16px; line-height: 24px; }
+.cta svg { width: 20px; height: 20px; }
+.ctaMobile { display: none; }
+.stageWrap { position: relative; }
+.stage { position: relative; width: 100%; max-width: 1440px; margin: 0 auto; aspect-ratio: 2000 / 800; }
+.stage img { position: absolute; max-width: none; height: auto; }
+.stage .macbook { top: 6.93%; left: 25.05%; width: 49.8%; }
+.stage .phone { top: 17%; left: 17.53%; width: 15.9%; }
+.stage .agent { top: 36.6%; left: 50.35%; z-index: 4; width: 32.05%; }
+.fade { position: absolute; inset: auto 0 0; z-index: 3; height: 55%; background: linear-gradient(0deg, #000 0, rgb(0 0 0 / 85%) 20%, rgb(0 0 0 / 5%) 70%, transparent); pointer-events: none; }
+
+.licences { width: 100%; margin: 20px 0 60px; }
+.licences h2 { font-size: 14px; font-weight: 400; line-height: 20px; color: #808080; text-align: center; }
+.logos { justify-content: center; margin-top: 16px; }
+.logos img { width: auto; height: 40px; margin: 0 10px 6px; object-fit: contain; }
+
+@media (max-width: 900px) {
+  .hero { margin-bottom: 20px; padding-top: 40px; }
+  .copy { padding: 0 20px; }
+  .rating { flex-direction: column; }
+  .rank { margin: 4px 0 0; padding-left: 0; border-left: 0; }
+  .title { margin: 12px 0; font-size: 40px; line-height: 44px; }
+  .title br { display: none; }
+  .subtitle { margin: 0; font-size: 16px; line-height: 24px; }
+  .ctas { margin: 24px 0 40px; }
+  .ctaDesktop { display: none; }
+  .ctaMobile { display: flex; gap: 4px; }
+  .ctaMobile svg { margin-top: 3px; }
+  .stage { width: calc(100% - 40px); aspect-ratio: 2000 / 1300; }
+  .stage .macbook { top: 4%; left: 12%; width: 82%; }
+  .stage .phone { top: 22%; left: 0; width: 24%; }
+  .stage .agent { top: 44%; left: 47%; width: 53%; }
+  .fade { height: 32%; }
+}
+@media (max-width: 899px) {
+  .licences { margin: 0 0 40px; padding: 0 20px; }
+  .licences h2 { font-size: 12px; line-height: 18px; }
+  .logos img { height: 32px; margin: 0 8px 7px; }
+}
+@media (prefers-reduced-motion: reduce) { .canvas { animation: none; } }

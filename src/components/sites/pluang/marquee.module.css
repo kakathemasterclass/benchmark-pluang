@@ -1,0 +1,15 @@
+.marquee { width: calc(100% + 40px); margin: 0 -20px; overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.track { display: flex; width: max-content; animation: marquee 24s linear infinite; }
+.copy { display: flex; flex: none; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (min-width: 900px) {
+  .marquee { width: 100%; margin: 0; overflow: visible; mask-image: none; }
+  .track { width: auto; animation: none; }
+  .copy { flex: 1 1 auto; flex-wrap: wrap; width: 100%; }
+  .clone { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee { overflow-x: auto; }
+  .track { animation: none; }
+  .clone { display: none; }
+}
